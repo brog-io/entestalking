@@ -4,7 +4,31 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Fri, 27 Nov 2026 16:18:07 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:11:20 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Nov 28, 2026 - 11 shipped, 4 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-11-28</guid>
+      <pubDate>Sat, 28 Nov 2026 15:11:20 +0000</pubDate>
+      <description>&lt;p&gt;Today’s activity focused on improving Ente Auth across phones and watches, while laying groundwork for Locker and strengthening shared Rust sync infrastructure. Server-side changes also prepare safer metadata versioning and request limits.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Auth and watches:&lt;/strong&gt; Auth users can now switch tags by swiping across the code list, with the selected chip kept in view (&lt;a href="https://github.com/ente/ente/pull/15021"&gt;#15021&lt;/a&gt;). Apple Watch and Wear OS show a single countdown around the list when codes share a period (&lt;a href="https://github.com/ente/ente/pull/15025"&gt;#15025&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;Watch settings are more self-contained: Hide codes is now managed on the watch, and Wear OS gains a dedicated Manage screen (&lt;a href="https://github.com/ente/ente/pull/15028"&gt;#15028&lt;/a&gt;). Independent Android builds now support Wear OS and attach standalone watch APKs to releases (&lt;a href="https://github.com/ente/ente/pull/15032"&gt;#15032&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;Saved watch tag filters are cleared when a watch is erased or retired, avoiding stale selections (&lt;a href="https://github.com/ente/ente/pull/15033"&gt;#15033&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Account settings:&lt;/strong&gt; Photos, Auth, and Locker now share the same Rust-backed Active Sessions page for viewing and ending sessions; user-facing behavior is unchanged (&lt;a href="https://github.com/ente/ente/pull/15027"&gt;#15027&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Locker and sync foundations:&lt;/strong&gt; Rust now includes the Locker read model and more robust collection/file diff paging and tombstone handling, enabling upcoming Flutter Locker download and decryption work (&lt;a href="https://github.com/ente/ente/pull/15030"&gt;#15030&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15019"&gt;#15019&lt;/a&gt;). vecdb file locks are also released reliably after compaction (&lt;a href="https://github.com/ente/ente/pull/15020"&gt;#15020&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Server:&lt;/strong&gt; Collection metadata updates now record stale, current, and future version usage before stricter checks are enforced (&lt;a href="https://github.com/ente/ente/pull/15026"&gt;#15026&lt;/a&gt;). Routine database autovacuum settings were reset after cleanup (&lt;a href="https://github.com/ente/ente/pull/15023"&gt;#15023&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Server:&lt;/strong&gt; Public magic-metadata updates would be limited to 1,000 files per request, matching the private endpoint; deployment is intended after the corresponding mobile release (&lt;a href="https://github.com/ente/ente/pull/15029"&gt;#15029&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; Add a custom TheraLume issuer icon (&lt;a href="https://github.com/ente/ente/pull/15034"&gt;#15034&lt;/a&gt;) and replace the StartMail icon with a corrected color SVG (&lt;a href="https://github.com/ente/ente/pull/15024"&gt;#15024&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Docs:&lt;/strong&gt; Clarify that public album links do not preserve the original folder hierarchy (&lt;a href="https://github.com/ente/ente/pull/15031"&gt;#15031&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Nov 27, 2026 - 18 shipped, 4 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -672,30 +696,6 @@
 &lt;li&gt;&lt;strong&gt;Locker outreach:&lt;/strong&gt; A server change would send eligible new Photos users a one-time Locker introduction email (&lt;a href="https://github.com/ente/ente/pull/14248"&gt;PR #14248&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;Duplicate cleanup:&lt;/strong&gt; Duplicate removal is being wired through shared Rust for web and future mobile use, including planning, key handling, album preservation, and progress updates (&lt;a href="https://github.com/ente/ente/pull/14241"&gt;#14241&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14240"&gt;#14240&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;Password updates are being separated from SRP refreshes so a confirmed password change can succeed even if the refresh fails (&lt;a href="https://github.com/ente/ente/pull/14242"&gt;#14242&lt;/a&gt;). A Watch Folders FAQ is also in progress to clarify safe local deletion after upload (&lt;a href="https://github.com/ente/ente/pull/14221"&gt;#14221&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Oct 29, 2026 - 39 shipped, 15 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 12:27:14 +0000</pubDate>
-      <description>&lt;p&gt;Ente shipped a concentrated set of Photos performance, reliability, and security improvements, alongside safer Locker and web flows. Development is continuing on Rust-backed people features, gallery UX, Space protections, and an internal Photos cleanup tool.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Photos memories and ML:&lt;/strong&gt; Calendar-based memories now have a Rust implementation covering On This Day, time-based, filler, and simple memories (&lt;a href="https://github.com/ente/ente/pull/14223"&gt;#14223&lt;/a&gt;), while mobile fixes make date windows and photo ordering consistent (&lt;a href="https://github.com/ente/ente/pull/14206"&gt;#14206&lt;/a&gt;). Internal users now exercise the Rust ML database, including Rust-based bulk face clustering and safer index switching and recovery (&lt;a href="https://github.com/ente/ente/pull/14217"&gt;#14217&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14214"&gt;#14214&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14204"&gt;#14204&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos security and reliability:&lt;/strong&gt; Web downloads now reject truncated authenticated streams, hidden files only target collections owned by the signed-in user, and server-supplied passkey and billing URLs are restricted to HTTP(S) (&lt;a href="https://github.com/ente/ente/pull/14220"&gt;#14220&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14208"&gt;#14208&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14216"&gt;#14216&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Locker:&lt;/strong&gt; Web shared items are schema-validated and unauthenticated file-link downloads are rejected; mobile Important removals now remain in owned collections (&lt;a href="https://github.com/ente/ente/pull/14219"&gt;#14219&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14222"&gt;#14222&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14207"&gt;#14207&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Mobile and desktop:&lt;/strong&gt; Locker launches correctly with the iOS 27 SDK (&lt;a href="https://github.com/ente/ente/pull/14210"&gt;#14210&lt;/a&gt;), Android album-share notifications began rolling out with encrypted key enrollment (&lt;a href="https://github.com/ente/ente/pull/14165"&gt;#14165&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14166"&gt;#14166&lt;/a&gt;), and desktop temporary media files are now private from other local users (&lt;a href="https://github.com/ente/ente/pull/14199"&gt;#14199&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photobook and web:&lt;/strong&gt; Mobile previews, import improvements, and public-album import compatibility shipped (&lt;a href="https://github.com/ente/ente/pull/14184"&gt;#14184&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14186"&gt;#14186&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Upcoming Rust face workflows:&lt;/strong&gt; Removing photos from people or splitting clusters will run regrouping inside the Rust ML store instead of moving embeddings through Dart (&lt;a href="https://github.com/ente/ente/pull/14224"&gt;#14224&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos improvements:&lt;/strong&gt; A CLI file-listing upgrade adds filters and sorting (&lt;a href="https://github.com/ente/ente/pull/14212"&gt;#14212&lt;/a&gt;), while web work moves deduplication rules into shared Rust code and replaces blocking gallery overlays with a loading bar (&lt;a href="https://github.com/ente/ente/pull/14190"&gt;#14190&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14187"&gt;#14187&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Upcoming internal feature:&lt;/strong&gt; “Review old photos” adds month-by-month cleanup to Free up space (&lt;a href="https://github.com/ente/ente/pull/14176"&gt;#14176&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Space access protections and family storage-count fixes are also in review (&lt;a href="https://github.com/ente/ente/pull/14182"&gt;#14182&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14181"&gt;#14181&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14215"&gt;#14215&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
