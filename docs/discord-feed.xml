@@ -4,7 +4,23 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Fri, 27 Nov 2026 16:55:13 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 28 Nov 2026 15:45:45 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Nov 28, 2026 - 15 messages in 3 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-11-28</guid>
+      <pubDate>Sat, 28 Nov 2026 15:45:45 +0000</pubDate>
+      <description>&lt;p&gt;Activity was light, with 15 messages from 10 participants across three channels. Discussion centered on Ente Photos feature ideas and coordination around a community event.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;With 8 messages from 5 participants, members shared links about &lt;a href="https://www.linkedin.com/in/tomblomfield/"&gt;Tom Blomfield&lt;/a&gt; and &lt;a href="https://daringfireball.net/linked/2026/11/27/nvidia-shanghai-alice-huang"&gt;Nvidia and Shanghai&lt;/a&gt;. They also coordinated moving an announcement out of off-topic and created a &lt;a href="https://discord.gg/qsfZZxYZ?event=1576236726131761362"&gt;Discord event&lt;/a&gt; so members could get reminders.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;Four messages from two participants covered missing features for using Ente as a Flickr replacement, questions about what “Device limits” means for shared albums, and an idea for a more appealing, open-source photo app.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;Three participants introduced themselves, including new users praising Ente Auth’s design while calling for more attention to Ente Photos; the channel also included a brief wave.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Nov 27, 2026 - 13 messages in 2 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -603,31 +619,6 @@
 
 &lt;h3&gt;#off-topic&lt;/h3&gt;
 &lt;p&gt;A single message shared a &lt;a href="https://www.theguardian.com/world/live/2026/oct/28/spain-train-crash-toledo-europe-latest-news-updates"&gt;Guardian link&lt;/a&gt; in a brief comment about a TGV.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Oct 28, 2026 - 150 messages in 6 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-10-28</guid>
-      <pubDate>Wed, 28 Oct 2026 13:25:02 +0000</pubDate>
-      <description>&lt;p&gt;Activity was concentrated in &lt;strong&gt;#off-topic&lt;/strong&gt; and &lt;strong&gt;#photos&lt;/strong&gt;, with additional product discussions in &lt;strong&gt;#auth&lt;/strong&gt; and &lt;strong&gt;#locker&lt;/strong&gt;. The main updates included a new Ente Photos release announcement and ongoing feedback about app behavior and product limits.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;With 69 messages from 8 participants, discussion covered community moderation and channel design, along with a detailed exchange about a UEFI firmware vulnerability. The conversation included a link to &lt;a href="https://arstechnica.com/security/2026/10/code-execution-flaw-in-uefi-firmware-threatens-most-servers-on-planet-earth/"&gt;an Ars Technica report&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;Fifty-three messages from 18 participants covered feature requests, event photos, guest view and biometric access, and troubleshooting. Users also reported Android scrollbar behavior and a possible sync issue between mobile and desktop, with staff directing users to support for device-specific details.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;Seventeen messages from 3 participants focused on whether Ente Auth could be used with the Steam Frame. The discussion centered on QR-code scanning, browser-based sign-in, and the inconvenience of authenticating while wearing the headset.&lt;/p&gt;
-
-&lt;h3&gt;#locker&lt;/h3&gt;
-&lt;p&gt;Eight messages from 6 participants discussed Locker’s 1,000-item cap and why it is not intended to replace a full cloud drive. A new improvement was also noted: secrets can now be created without a username.&lt;/p&gt;
-
-&lt;h3&gt;#memes&lt;/h3&gt;
-&lt;p&gt;Two participants shared image attachments.&lt;/p&gt;
-
-&lt;h3&gt;#announcements&lt;/h3&gt;
-&lt;p&gt;A release announcement highlighted a new Ente Photos gallery look, including photos displayed in their original proportions.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
