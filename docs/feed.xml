@@ -4,7 +4,30 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Sat, 28 Nov 2026 15:11:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:14:08 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Nov 29, 2026 - 7 shipped, 4 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 15:14:08 +0000</pubDate>
+      <description>&lt;p&gt;Today’s changes improve Ente Photos performance and usability across mobile and backend systems, while advancing Locker and Wear OS support. Ente Auth also has several new custom issuer icons in progress.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Ente Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15017"&gt;HEIC decoding is capped at 4096 px on phones with under 5 GB of RAM&lt;/a&gt;, reducing peak memory use and helping prevent viewing failures on lower-memory devices.&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15037"&gt;Selecting OCR text with a long press now hides the photo viewer bars&lt;/a&gt;, making it easier to select text near the edges of screenshots. The bars return when the photo is tapped.&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15033"&gt;Watch tag filters are cleared when watch data is erased or retired&lt;/a&gt;, preventing stale filters from persisting after the associated tag disappears.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Ente Auth and Wear OS:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15032"&gt;independent Android builds now support Wear OS&lt;/a&gt;, including separately packaged watch APKs for non-Google-Play distributions.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Server and infrastructure:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15040"&gt;S3 and replication HTTP connection pooling was tuned&lt;/a&gt; to reuse more connections during concurrent replication, reducing repeated TCP/TLS setup. The server also now &lt;a href="https://github.com/ente/ente/pull/15026"&gt;counts stale collection metadata versions&lt;/a&gt; to measure the impact of enforcing version checks later.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Locker groundwork:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15030"&gt;Rust read-model support for collections, files, and trash&lt;/a&gt; is now in place for upcoming Flutter download and decryption flows; this does not change user behavior yet.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Ente Photos:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15036"&gt;a database lookup optimization&lt;/a&gt; avoids scanning entire collections when syncing recently uploaded files, with the goal of substantially speeding up post-backup syncs in large albums.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Ente Auth:&lt;/strong&gt; new custom icons are proposed for &lt;a href="https://github.com/ente/ente/pull/15038"&gt;Barberia&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15035"&gt;Defence Housing Australia&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/15034"&gt;TheraLume&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Nov 28, 2026 - 11 shipped, 4 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -673,29 +696,6 @@
   &lt;li&gt;&lt;strong&gt;Photos sharing:&lt;/strong&gt; [&lt;a href="https://github.com/ente/ente/pull/14261"&gt;recipient acceptance for shared albums&lt;/a&gt;] would require invitees to accept before access is granted, behind a feature flag.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Image processing:&lt;/strong&gt; [&lt;a href="https://github.com/ente/ente/pull/14268"&gt;cooperative PNG-decoding cancellation&lt;/a&gt;] adds opt-in cancellation checkpoints.&lt;/li&gt;
   &lt;li&gt;Other open work includes [&lt;a href="https://github.com/ente/ente/pull/14269"&gt;gallery navigation cleanup&lt;/a&gt;], [&lt;a href="https://github.com/ente/ente/pull/14267"&gt;Photos documentation updates&lt;/a&gt;], and [&lt;a href="https://github.com/ente/ente/pull/14248"&gt;Locker introduction emails&lt;/a&gt;].&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Oct 30, 2026 - 25 shipped, 5 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-10-30</guid>
-      <pubDate>Fri, 30 Oct 2026 12:18:38 +0000</pubDate>
-      <description>&lt;p&gt;A busy day focused on moving shared logic into Rust, strengthening Photos reliability and security, and expanding CLI capabilities. Several internal ML and memory-processing paths also moved closer to consistent cross-platform behavior.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Photos:&lt;/strong&gt; Added explicit 210 MP and 512 MiB image-decode limits, turning potentially crash-inducing files into clean errors in &lt;a href="https://github.com/ente/ente/pull/14244"&gt;PR #14244&lt;/a&gt;. Calendar and trip memories are now computed in shared Rust, preserving existing selection and cooldown rules (&lt;a href="https://github.com/ente/ente/pull/14223"&gt;#14223&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14235"&gt;#14235&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos ML:&lt;/strong&gt; More face clustering, reclustering, cluster-average refresh, and ML database cleanup now run in Rust, reducing data movement between Dart and native code and making failed database clears recoverable (&lt;a href="https://github.com/ente/ente/pull/14214"&gt;#14214&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14224"&gt;#14224&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14239"&gt;#14239&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14245"&gt;#14245&lt;/a&gt;). The Rust ML backend is enabled for internal users after device smoke testing (&lt;a href="https://github.com/ente/ente/pull/14217"&gt;#14217&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;CLI:&lt;/strong&gt; Added &lt;code&gt;ente photos usage&lt;/code&gt; for storage, file counts, plans, and family details, plus filtering and sorting options for &lt;code&gt;ente photos file list&lt;/code&gt; (&lt;a href="https://github.com/ente/ente/pull/14226"&gt;#14226&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14212"&gt;#14212&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Authentication and shared code:&lt;/strong&gt; Login, signup, password and two-factor flows now use shared Rust APIs on web and mobile (&lt;a href="https://github.com/ente/ente/pull/14238"&gt;#14238&lt;/a&gt;), while recovery-key mnemonic conversion is unified across clients (&lt;a href="https://github.com/ente/ente/pull/14225"&gt;#14225&lt;/a&gt;). Auth also improved Chromebook Play Store availability (&lt;a href="https://github.com/ente/ente/pull/14233"&gt;#14233&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Security and reliability:&lt;/strong&gt; Web now rejects unsafe passkey and billing URL schemes (&lt;a href="https://github.com/ente/ente/pull/14216"&gt;#14216&lt;/a&gt;), detects truncated Photos downloads (&lt;a href="https://github.com/ente/ente/pull/14220"&gt;#14220&lt;/a&gt;), and hardens Locker shared-file and item validation (&lt;a href="https://github.com/ente/ente/pull/14219"&gt;#14219&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14222"&gt;#14222&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Locker outreach:&lt;/strong&gt; A server change would send eligible new Photos users a one-time Locker introduction email (&lt;a href="https://github.com/ente/ente/pull/14248"&gt;PR #14248&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Duplicate cleanup:&lt;/strong&gt; Duplicate removal is being wired through shared Rust for web and future mobile use, including planning, key handling, album preservation, and progress updates (&lt;a href="https://github.com/ente/ente/pull/14241"&gt;#14241&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14240"&gt;#14240&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Password updates are being separated from SRP refreshes so a confirmed password change can succeed even if the refresh fails (&lt;a href="https://github.com/ente/ente/pull/14242"&gt;#14242&lt;/a&gt;). A Watch Folders FAQ is also in progress to clarify safe local deletion after upload (&lt;a href="https://github.com/ente/ente/pull/14221"&gt;#14221&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
