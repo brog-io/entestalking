@@ -4,7 +4,23 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Sat, 28 Nov 2026 15:45:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 15:48:03 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Nov 29, 2026 - 15 messages in 3 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 15:48:03 +0000</pubDate>
+      <description>&lt;p&gt;Activity was light, with discussion split between off-topic coordination and Ente Photos feature questions. An event was created and several external product links were shared.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Nine messages from four participants covered moving a discussion to the appropriate channel and creating a server event, including an &lt;a href="https://discord.gg/qsfZZxYZ?event=1576236726131761362"&gt;event link&lt;/a&gt;. Members also shared links about Nvidia, &lt;a href="https://kagi.com/watch"&gt;Kagi Watch&lt;/a&gt;, and broader concerns about companies releasing products before others are complete, including discussion of Ente Space.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;Five messages from three participants focused on family sharing, hiding selected photos from the main view, and organizing albums. Members also asked whether private or hidden local files—and a local vault—are available or planned.&lt;/p&gt;
+
+&lt;h3&gt;#memes&lt;/h3&gt;
+&lt;p&gt;One participant shared an attachment.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Nov 28, 2026 - 15 messages in 3 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -597,28 +613,6 @@
 
 &lt;h3&gt;#memes&lt;/h3&gt;
 &lt;p&gt;One participant posted an attachment.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Oct 29, 2026 - 19 messages in 5 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-10-29</guid>
-      <pubDate>Thu, 29 Oct 2026 13:33:22 +0000</pubDate>
-      <description>&lt;p&gt;Activity was light overall, with 19 messages across five active channels. Discussion centered on Ente Photos performance and feature requests, alongside a few brief updates and shared links.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;With 14 messages from five participants, the channel focused on slow gallery rendering—particularly for 50MP photos—and possible tile-based decoding improvements, including discussion of &lt;a href="https://github.com/ente/ente/pull/12617"&gt;PR #12617&lt;/a&gt;. Members also praised the latest update and requested map tile options, a heatmap, and easier EXIF and face-recognition review; photo straightening was celebrated as a newly available feature.&lt;/p&gt;
-
-&lt;h3&gt;#memes&lt;/h3&gt;
-&lt;p&gt;Two participants shared an attachment and a &lt;a href="https://www.tnktok.com/@cosminacreates/video/7693987503476362528"&gt;video link&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;A member asked about integrating Ente Auth sync while forking &lt;a href="https://github.com/Yubico/yubioath-ios"&gt;Yubico Authenticator for iOS&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#locker&lt;/h3&gt;
-&lt;p&gt;A user thanked the team for enabling secret creation in Locker without requiring a username.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;A single message shared a &lt;a href="https://www.theguardian.com/world/live/2026/oct/28/spain-train-crash-toledo-europe-latest-news-updates"&gt;Guardian link&lt;/a&gt; in a brief comment about a TGV.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
