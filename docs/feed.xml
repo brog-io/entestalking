@@ -4,7 +4,48 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Sun, 29 Nov 2026 15:14:08 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 18:37:00 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Nov 30, 2026 - 28 shipped, 9 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 18:37:00 +0000</pubDate>
+      <description>&lt;p&gt;Today’s changes focus on a faster, more reliable Photos experience, with improvements to backup, viewing, search, memories, and media compatibility. In progress, a redesigned map explorer and several account, performance, and infrastructure upgrades are taking shape.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+
+&lt;p&gt;&lt;strong&gt;Photos mobile&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15068"&gt;Backup encryption now caps memory use and fails cleanly when device storage fills&lt;/a&gt;, avoiding large-memory spikes and hangs during uploads.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15060"&gt;Video uploads preserve capture dates and time-zone offsets&lt;/a&gt;, bringing their timeline behavior in line with photos.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15067"&gt;Android can open .HIF photos&lt;/a&gt; from cameras such as Fujifilm instead of falling back to thumbnails.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15059"&gt;Live Photo stills no longer appear upside down&lt;/a&gt; on affected Android devices, while &lt;a href="https://github.com/ente/ente/pull/15056"&gt;OCR now retries when a Live Photo still finishes loading&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15036"&gt;Post-backup sync avoids full collection scans&lt;/a&gt;, with reported improvements of up to 9× in large albums.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/14989"&gt;Offline ML results now carry over to uploaded photos&lt;/a&gt;, avoiding a second round of face and search indexing.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15051"&gt;One Day memories handle photos near the date line correctly&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/15052"&gt;trip memories exclude stray photos at the journey’s edges&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Photos processing and other apps&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15058"&gt;Large JPEGs with restart markers can decode in parallel&lt;/a&gt;, while &lt;a href="https://github.com/ente/ente/pull/15061"&gt;downscaled JPEG color-profile conversion is faster&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15063"&gt;Locker’s PDF viewer is now available to everyone&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/14942"&gt;Desktop Photos received release fixes&lt;/a&gt; for video controls, archived-album navigation, and album sharing badges.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15057"&gt;Encrypted Android album-share and activity pushes are now at 100% rollout&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15069"&gt;Ente Auth now builds Linux ARM64 AppImage, deb, and rpm packages&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15075"&gt;&lt;strong&gt;Photos map explorer:&lt;/strong&gt; a rebuilt map with photo pins, place search, jump-to-nearest photos, caching, retries, and dark-theme support.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15065"&gt;The viewer is being changed to prioritize the current photo, cancel abandoned downloads, and reduce swipe-ahead bandwidth.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15071"&gt;Photos, Auth, and Locker will show a 30-second resend countdown for verification emails.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15070"&gt;Shared secure app-lock storage will align PIN/password cooldowns across mobile apps.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15076"&gt;Large device-library imports are being optimized with batched, ordered album-mapping transactions.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15062"&gt;Email-code sending is being rate-limited to a 25-second cooldown and three codes per day.&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15066"&gt;The Rust CLI is gaining the next piece of a read-only ML data replica&lt;/a&gt;, while &lt;a href="https://github.com/ente/ente/pull/15054"&gt;a photobook checkout and fulfillment worker&lt;/a&gt; is also underway.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15072"&gt;Server-side protections are being added to prevent collecting-link uploads from triggering object rollbacks.&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Nov 29, 2026 - 7 shipped, 4 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -670,32 +711,6 @@
   &lt;li&gt;&lt;strong&gt;Ente Photos mobile:&lt;/strong&gt; Local reminders are planned for owned shared links expiring within 24 hours. The opt-in feature would check once per day, respect notification settings and permissions, omit hidden albums, and open Link settings when tapped (&lt;a href="https://github.com/ente/ente/pull/14275"&gt;PR #14275&lt;/a&gt;).&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Ente Auth:&lt;/strong&gt; An opt-in iOS 18+ AutoFill extension would let users search and fill TOTP codes with device authentication. It includes encrypted synchronization with vault changes and revocation on disablement or logout (&lt;a href="https://github.com/ente/ente/pull/14273"&gt;PR #14273&lt;/a&gt;).&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;CLI:&lt;/strong&gt; &lt;code&gt;ente export&lt;/code&gt; is being updated to retry HTTP/2 GOAWAY failures and exit with status 1 when an export ultimately fails, instead of stopping early and reporting success (&lt;a href="https://github.com/ente/ente/pull/14272"&gt;PR #14272&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Oct 31, 2026 - 20 shipped, 6 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-10-31</guid>
-      <pubDate>Sat, 31 Oct 2026 11:50:01 +0000</pubDate>
-      <description>&lt;p&gt;Today’s shipped work focused on safer image processing, faster and more consistent ML-backed Photos behavior, and improved developer foundations across web, mobile, and Rust. In progress, secure session storage and recipient approval for shared albums stand out as notable upcoming changes.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Photos security and reliability:&lt;/strong&gt; [&lt;a href="https://github.com/ente/ente/pull/14244"&gt;bounded image decoding&lt;/a&gt;] now rejects images exceeding 210 MP or 512 MiB, while [&lt;a href="https://github.com/ente/ente/pull/14266"&gt;PNG decoding&lt;/a&gt;] also limits oversized source dimensions before processing.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos CLI:&lt;/strong&gt; [&lt;a href="https://github.com/ente/ente/pull/14253"&gt;Place-based listing and filtering&lt;/a&gt;] lets users list cities or countries and filter files by location, with case- and accent-insensitive matching.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos memories and ML:&lt;/strong&gt; [&lt;a href="https://github.com/ente/ente/pull/14259"&gt;people memories&lt;/a&gt;] and [&lt;a href="https://github.com/ente/ente/pull/14250"&gt;CLIP memories&lt;/a&gt;] are now computed in Rust. Related [&lt;a href="https://github.com/ente/ente/pull/14257"&gt;merge similarity&lt;/a&gt;] and [&lt;a href="https://github.com/ente/ente/pull/14252"&gt;suggestion sorting&lt;/a&gt;] work also moves into the Rust ML store.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ensu:&lt;/strong&gt; [&lt;a href="https://github.com/ente/ente/pull/14246"&gt;direct ONNX transcription&lt;/a&gt;] replaces transcribe-rs while preserving decoding and timestamps; [&lt;a href="https://github.com/ente/ente/pull/14254"&gt;voice transcript spacing&lt;/a&gt;] fixes text such as “at 7” and “$25” being run together.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; [&lt;a href="https://github.com/ente/ente/pull/14178"&gt;Alternate and KIT icons&lt;/a&gt;] and an [&lt;a href="https://github.com/ente/ente/pull/14192"&gt;X Networks icon&lt;/a&gt;] expand custom service branding.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Mobile:&lt;/strong&gt; recovery-key mnemonic conversion now uses shared Rust code via [&lt;a href="https://github.com/ente/ente/pull/14225"&gt;one common implementation&lt;/a&gt;]. A photo-sync coalescing change was subsequently reverted in [&lt;a href="https://github.com/ente/ente/pull/14260"&gt;this follow-up&lt;/a&gt;].&lt;/li&gt;
-  &lt;li&gt;Web gallery logic was refactored into hooks in [&lt;a href="https://github.com/ente/ente/pull/14263"&gt;subscription handling&lt;/a&gt;], [&lt;a href="https://github.com/ente/ente/pull/14264"&gt;authentication&lt;/a&gt;], and [&lt;a href="https://github.com/ente/ente/pull/14265"&gt;slideshow state&lt;/a&gt;].&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Mobile security:&lt;/strong&gt; [&lt;a href="https://github.com/ente/ente/pull/14262"&gt;secure session-token storage&lt;/a&gt;] moves Photos, Auth, and Locker tokens from plaintext preferences to Keychain/Keystore, with migration for existing sessions.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos sharing:&lt;/strong&gt; [&lt;a href="https://github.com/ente/ente/pull/14261"&gt;recipient acceptance for shared albums&lt;/a&gt;] would require invitees to accept before access is granted, behind a feature flag.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Image processing:&lt;/strong&gt; [&lt;a href="https://github.com/ente/ente/pull/14268"&gt;cooperative PNG-decoding cancellation&lt;/a&gt;] adds opt-in cancellation checkpoints.&lt;/li&gt;
-  &lt;li&gt;Other open work includes [&lt;a href="https://github.com/ente/ente/pull/14269"&gt;gallery navigation cleanup&lt;/a&gt;], [&lt;a href="https://github.com/ente/ente/pull/14267"&gt;Photos documentation updates&lt;/a&gt;], and [&lt;a href="https://github.com/ente/ente/pull/14248"&gt;Locker introduction emails&lt;/a&gt;].&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
