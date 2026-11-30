@@ -4,7 +4,23 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Sun, 29 Nov 2026 15:48:03 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 19:38:46 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Nov 30, 2026 - 127 messages in 3 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-11-30</guid>
+      <pubDate>Mon, 30 Nov 2026 19:38:46 +0000</pubDate>
+      <description>&lt;p&gt;The server saw solid activity, led by discussion around the Ente Photos desktop v2 redesign. Members also debated international politics in &lt;strong&gt;#off-topic&lt;/strong&gt; and exchanged questions about Ente Auth and related tools.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;With 84 messages from 17 participants, members gave detailed feedback on the desktop v2 UI, including scrollbar behavior, hover states, storage indicators, branding, missing lookback views, and multi-selection. The team acknowledged issues, said fixes are planned for upcoming nightly builds, and noted that v2 is still being improved. Members also discussed Flatpak availability and shared a &lt;a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"&gt;multimodal embedding model&lt;/a&gt; that could help with videos or duplicate detection.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Forty-two messages from nine participants covered a politically charged discussion about alliances, the US, and international interests, with one member asking to keep politics out of the channel. The channel also included questions about storing and retrieving security tools with Ente Auth, including discussion of the &lt;a href="https://github.com/aheimowitz/ente-auth-extension"&gt;Ente Auth browser extension&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3&gt;#announcements&lt;/h3&gt;
+&lt;p&gt;An announcement introduced Ente Photos desktop v2, highlighting a completely redesigned look and navigation. The release was also mentioned in &lt;strong&gt;#off-topic&lt;/strong&gt;.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Nov 29, 2026 - 15 messages in 3 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -591,28 +607,6 @@
 
 &lt;h3&gt;#introduce-yourself&lt;/h3&gt;
 &lt;p&gt;One new member introduced themselves, saying they joined the community and installed Ente Photos as a Google Photos alternative.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Oct 30, 2026 - 52 messages in 5 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-10-30</guid>
-      <pubDate>Fri, 30 Oct 2026 13:23:33 +0000</pubDate>
-      <description>&lt;p&gt;The Ente Community saw 52 messages across five active channels, with conversation concentrated in &lt;strong&gt;#photos&lt;/strong&gt;. Discussions focused mainly on iOS photo organization and interface design, alongside a small Auth support thread.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;With 42 messages from 12 participants, this was the busiest channel. Members discussed force-uploading, finding and removing “uncategorized” photos, possible duplicates, moving photos into albums on iOS, and image zoom behavior. There was also extended debate over Apple’s “Liquid Glass” design and whether Ente should use it for navigation.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;Five messages from three participants covered Ente Auth installation on an HP Chromebook, including a sideloaded F-Droid build. The device’s webcam compatibility was discussed, and a fix was said to be expected in the next build.&lt;/p&gt;
-
-&lt;h3&gt;#locker&lt;/h3&gt;
-&lt;p&gt;Two participants discussed whether Locker is intentionally opinionated and whether its purpose is clearer as a dead man’s switch or a drive-like service.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;Two links were shared for discussion: &lt;a href="https://github.com/yjid/kensaku"&gt;a GitHub project called Kensaku&lt;/a&gt; and &lt;a href="https://www.theguardian.com/business/2026/oct/29/binance-crypto-exchange-hack"&gt;a Guardian article about a Binance hack&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#memes&lt;/h3&gt;
-&lt;p&gt;One participant posted an attachment.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
