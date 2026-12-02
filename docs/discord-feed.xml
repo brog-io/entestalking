@@ -4,7 +4,26 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Mon, 30 Nov 2026 19:38:46 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 03:22:15 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 02, 2026 - 79 messages in 4 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 03:22:15 +0000</pubDate>
+      <description>&lt;p&gt;The Ente Community saw moderate activity, concentrated in &lt;strong&gt;#photos&lt;/strong&gt;, with discussions spanning privacy, integrations, and troubleshooting. Other channels featured introductions, Ensu feedback, and off-topic technical conversation.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;With 63 messages from 16 participants, this was the busiest channel. Discussions covered Ente’s stance on the “museum,” upcoming libraries, SDKs and MCPs, potential “Login with Ente” integrations, photo filename encryption, and debate around privacy claims shared on &lt;a href="https://www.reddit.com/r/degoogle/comments/1tqm08x/comment/op5qf4e/?share_id=Wj31YFE4wy_JYsBYP2DWj&amp;utm_medium=web3x&amp;utm_name=web3xcss&amp;utm_source=share"&gt;Reddit&lt;/a&gt; and &lt;a href="https://bsky.app"&gt;Bluesky&lt;/a&gt;. A user also reported slow behavior with Free Up Device Space; support requested a report titled “Slow Free Up Space.”&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Eight messages from four participants covered returning to the server, encryption and personal-project security, and the possibility of running Ente with Proton without local storage. A &lt;a href="https://www.theguardian.com/film/2026/dec/01/michael-caine-alfie-get-carter-british-cinema-dies"&gt;Guardian article&lt;/a&gt; was also shared.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;Five new members introduced themselves, including users from India and Bangladesh. Several mentioned using or planning to use Ente Photos and Ente Auth.&lt;/p&gt;
+
+&lt;h3&gt;#ensu&lt;/h3&gt;
+&lt;p&gt;Three messages from two participants discussed improving Ensu’s response formatting and the difficulty of adding graph support.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Nov 30, 2026 - 127 messages in 3 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -588,25 +607,6 @@
 
 &lt;h3&gt;#memes&lt;/h3&gt;
 &lt;p&gt;One YouTube Short was shared.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Oct 31, 2026 - 23 messages in 4 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-10-31</guid>
-      <pubDate>Sat, 31 Oct 2026 12:57:51 +0000</pubDate>
-      <description>&lt;p&gt;The Ente Community saw light-to-moderate activity, with 23 messages across four channels. Discussion centered on Photos behavior and performance, Google Photos migration, and casual off-topic conversation.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;With 9 messages from 5 participants, members discussed bulk-deleting a Google Photos library after exporting it with Takeout, including mass-selection options. The channel also included reactions to an unspecified major loss and brief Ente Auth chatter.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;Eight messages from 6 participants covered image zoom behavior, the relationship between current Photos features and v2, and an update to the desktop app. Members also reported stuttery gallery swiping after the carousel addition, discussed Flutter’s UI limitations, and raised an image-editing issue on a P10 running GrapheneOS.&lt;/p&gt;
-
-&lt;h3&gt;#memes&lt;/h3&gt;
-&lt;p&gt;Five messages from 3 participants shared two links and joked about the “ackchyually” meme, Samsung fans, and related tech commentary. &lt;a href="https://cdn.discordapp.com/attachments/1544540056407244830/1565890366459224204/image0.jpg"&gt;Image link&lt;/a&gt; and &lt;a href="https://www.tnktok.com/@wen.in.china/video/7700479268563782932"&gt;video link&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
-&lt;p&gt;One new member introduced themselves, saying they joined the community and installed Ente Photos as a Google Photos alternative.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
