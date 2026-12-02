@@ -4,7 +4,32 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Mon, 30 Nov 2026 18:37:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 01:30:00 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 02, 2026 - 28 shipped, 10 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 01:30:00 +0000</pubDate>
+      <description>&lt;p&gt;Today’s shipped work focuses on smoother Photos experiences, safer public-album uploads, and more reliable Auth syncing. Several performance and cleanup changes also improve large-library processing behind the scenes, while Picture-in-Picture and CLI Discover are now in progress.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; People can now be selected in bulk and ignored together, with range selection and keyboard-friendly controls in &lt;a href="https://github.com/ente/ente/pull/15110"&gt;#15110&lt;/a&gt;. Right-click menus are also available for people in &lt;a href="https://github.com/ente/ente/pull/15094"&gt;#15094&lt;/a&gt;, and named people can be ignored without deleting their names or faces in &lt;a href="https://github.com/ente/ente/pull/15100"&gt;#15100&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; The gallery navigation has been refreshed, with a clickable Ente logo, updated album navigation, sticky date headings, and easier access to Upload and scroll-to-top in &lt;a href="https://github.com/ente/ente/pull/15106"&gt;#15106&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Public albums:&lt;/strong&gt; Owners can require approval before guest uploads become visible, then review pending uploads from Photos. The mobile review flow shipped in &lt;a href="https://github.com/ente/ente/pull/14988"&gt;#14988&lt;/a&gt;, with server-side moderation support in &lt;a href="https://github.com/ente/ente/pull/14987"&gt;#14987&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Ente Auth:&lt;/strong&gt; Mobile sync now runs through the shared Rust implementation, avoiding delayed or duplicated codes around page boundaries in &lt;a href="https://github.com/ente/ente/pull/15098"&gt;#15098&lt;/a&gt;. Watch lists also received layout improvements, and Wear OS shows saved codes before phone sync completes in &lt;a href="https://github.com/ente/ente/pull/15096"&gt;#15096&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Background ML processing now cleans up missing local files correctly, avoiding repeated retries in &lt;a href="https://github.com/ente/ente/pull/15090"&gt;#15090&lt;/a&gt;. App Lock is preserved when restarting Local Gallery in &lt;a href="https://github.com/ente/ente/pull/15089"&gt;#15089&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Performance:&lt;/strong&gt; Restart-marker JPEGs can now decode in parallel bands, reducing measured decode time by roughly 55–59% for the tested device in &lt;a href="https://github.com/ente/ente/pull/15115"&gt;#15115&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;Infrastructure also shipped photobook ordering support in &lt;a href="https://github.com/ente/ente/pull/15054"&gt;#15054&lt;/a&gt; and protection against unwanted object rollbacks for collecting links in &lt;a href="https://github.com/ente/ente/pull/15072"&gt;#15072&lt;/a&gt;. Remaining merged work was primarily internal cleanup, documentation, diagnostics, and icon updates.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;iOS Photos:&lt;/strong&gt; Picture-in-Picture video playback, including continued playback after leaving the viewer or backgrounding the app, is proposed in &lt;a href="https://github.com/ente/ente/pull/15116"&gt;#15116&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos CLI:&lt;/strong&gt; Discover categories and filters are being added, backed by locally downloaded ML results, in &lt;a href="https://github.com/ente/ente/pull/15101"&gt;#15101&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;More reliability and usability fixes are underway: clearer Auth code-entry errors in &lt;a href="https://github.com/ente/ente/pull/15107"&gt;#15107&lt;/a&gt;, faster shared-album social sync in &lt;a href="https://github.com/ente/ente/pull/15087"&gt;#15087&lt;/a&gt;, and safer encryption/decryption cleanup in &lt;a href="https://github.com/ente/ente/pull/15104"&gt;#15104&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Nov 30, 2026 - 28 shipped, 9 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -690,27 +715,6 @@
   &lt;li&gt;&lt;strong&gt;Shared albums:&lt;/strong&gt; Mobile users will be able to review, accept, or reject album invitations before content syncs in &lt;a href="https://github.com/ente/ente/pull/14297"&gt;#14297&lt;/a&gt;. Encrypted album-share push notifications for internal iOS users are being enabled in &lt;a href="https://github.com/ente/ente/pull/14295"&gt;#14295&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;Duplicate cleanup is being hardened so files in hidden albums cannot be selected for removal in &lt;a href="https://github.com/ente/ente/pull/14320"&gt;#14320&lt;/a&gt;; oversized video previews are also being rejected server-side in &lt;a href="https://github.com/ente/ente/pull/14311"&gt;#14311&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;Test reliability improvements will retry Museum and Postgres when ports collide in &lt;a href="https://github.com/ente/ente/pull/14318"&gt;#14318&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 01, 2026 - 3 shipped, 3 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 12:49:11 +0000</pubDate>
-      <description>&lt;p&gt;Ente Photos shipped several web improvements focused on gallery structure and clearer upload progress. In progress, Photos is exploring shared-link expiry reminders, while Ente Auth is adding iOS AutoFill and the CLI is improving export recovery.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos web:&lt;/strong&gt; Links content is now organized in a dedicated view, laying groundwork for more maintainable link browsing while preserving the existing behavior (&lt;a href="https://github.com/ente/ente/pull/14270"&gt;PR #14270&lt;/a&gt;).&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos web:&lt;/strong&gt; Upload progress now floors percentages, so an upload at 99.82% is shown as 99% rather than prematurely appearing complete (&lt;a href="https://github.com/ente/ente/pull/14271"&gt;PR #14271&lt;/a&gt;).&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos web:&lt;/strong&gt; Gallery navigation now uses a dedicated actions context, an internal restructuring that preserves current navigation behavior and supports future maintenance (&lt;a href="https://github.com/ente/ente/pull/14269"&gt;PR #14269&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos mobile:&lt;/strong&gt; Local reminders are planned for owned shared links expiring within 24 hours. The opt-in feature would check once per day, respect notification settings and permissions, omit hidden albums, and open Link settings when tapped (&lt;a href="https://github.com/ente/ente/pull/14275"&gt;PR #14275&lt;/a&gt;).&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Auth:&lt;/strong&gt; An opt-in iOS 18+ AutoFill extension would let users search and fill TOTP codes with device authentication. It includes encrypted synchronization with vault changes and revocation on disablement or logout (&lt;a href="https://github.com/ente/ente/pull/14273"&gt;PR #14273&lt;/a&gt;).&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;CLI:&lt;/strong&gt; &lt;code&gt;ente export&lt;/code&gt; is being updated to retry HTTP/2 GOAWAY failures and exit with status 1 when an export ultimately fails, instead of stopping early and reporting success (&lt;a href="https://github.com/ente/ente/pull/14272"&gt;PR #14272&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
