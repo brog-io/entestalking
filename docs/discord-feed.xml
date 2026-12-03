@@ -4,7 +4,23 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Wed, 02 Dec 2026 03:22:15 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 08:04:15 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 03, 2026 - 24 messages in 3 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 08:04:15 +0000</pubDate>
+      <description>&lt;p&gt;Activity was concentrated in &lt;strong&gt;#photos&lt;/strong&gt;, with 19 messages from 10 participants. Discussion covered Ente’s product direction, feature requests, and feedback on the new desktop app, while &lt;strong&gt;#off-topic&lt;/strong&gt; and &lt;strong&gt;#memes&lt;/strong&gt; saw only brief exchanges.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;Members discussed the privacy pack, possible Ente Drive use through the SDK/API, and potential separate pricing. Several users shared feedback on the new desktop app and nightly build, including high memory usage, download notifications, multi-select deletion, location editing, and the “uploaded by” filter; a merge feature was noted as forthcoming and a fix was acknowledged.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Three messages shared a &lt;a href="https://www.reuters.com/legal/transactional/warren-buffett-investing-titan-who-appealed-masses-dies-96-2026-12-01/"&gt;Reuters article&lt;/a&gt;, asked about future iPhone Duo support, and linked to a Discord message.&lt;/p&gt;
+
+&lt;h3&gt;#memes&lt;/h3&gt;
+&lt;p&gt;Two messages exchanged a short video and joked about a mistaken expectation involving a black leather jacket.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 02, 2026 - 79 messages in 4 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -579,34 +595,6 @@
 
 &lt;h3&gt;#memes&lt;/h3&gt;
 &lt;p&gt;One meme-related video was shared: &lt;a href="https://www.tnktok.com/@patrickwcutler/video/7702100526690766093"&gt;view the post&lt;/a&gt;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 01, 2026 - 41 messages in 7 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-01</guid>
-      <pubDate>Sun, 01 Nov 2026 13:42:18 +0000</pubDate>
-      <description>&lt;p&gt;Activity was concentrated in &lt;strong&gt;#photos&lt;/strong&gt;, with users discussing upcoming design changes, tagging, sharing links, and feature requests. Smaller conversations covered Ensu note search, Formula 1 news, and general product feedback.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;With 25 messages from 11 participants, the busiest channel covered photo straightening and possible grid guides, tag archiving, person-tagging workflows, and usability issues in the People section. Users also discussed shared-album device limits, with a &lt;a href="https://ente.com/help/photos/features/sharing-and-c"&gt;help link&lt;/a&gt; shared, and design contributions via &lt;a href="https://www.figma.com/design/BuBNPPytxlVnqfmCUW0mgz/ENTE-VISUAL-DESIGN?node-id=57-6281&amp;amp;p=f"&gt;Ente’s Figma assets&lt;/a&gt;; a preview of the upcoming People tab was also shown.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;Seven messages from five participants focused on Formula 1 news and speculation surrounding Esteban Ocon and Haas, including links to &lt;a href="https://apnews.com/article/haas-f1-ryo-hirakawa-esteban-ocon-74ce0f5835de9052cdd58fbf4e65f235"&gt;AP News&lt;/a&gt; and a related social-media post.&lt;/p&gt;
-
-&lt;h3&gt;#ensu&lt;/h3&gt;
-&lt;p&gt;Five messages from three participants discussed indexing Obsidian notes and difficulty retrieving personal information. The exchange identified likely retrieval-context issues and two separate problems with searches such as “my notes.”&lt;/p&gt;
-
-&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
-&lt;p&gt;A new member introduced themselves and welcomed the recent Ente app-library design changes.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;A member migrating from Proton raised a question about importing data into Ente Auth.&lt;/p&gt;
-
-&lt;h3&gt;#locker&lt;/h3&gt;
-&lt;p&gt;A brief comment praised Locker as an opinionated, dedicated digital safe for sensitive information.&lt;/p&gt;
-
-&lt;h3&gt;#memes&lt;/h3&gt;
-&lt;p&gt;One YouTube Short was shared.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
