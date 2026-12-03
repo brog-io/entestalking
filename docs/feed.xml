@@ -4,7 +4,33 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Wed, 02 Dec 2026 01:30:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 06:29:49 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 03, 2026 - 20 shipped, 10 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-03</guid>
+      <pubDate>Thu, 03 Dec 2026 06:29:49 +0000</pubDate>
+      <description>&lt;p&gt;Today’s shipped work improves Ente Photos’ reliability and polish across web, desktop, mobile, and the CLI, while server and Rust changes make shared sync and verification flows more efficient. In progress, several mobile Photos improvements target smoother ML processing, more accurate date grouping, and better Android picker feedback.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos:&lt;/strong&gt; Rewind now correctly counts trips on the opposite side of the world, and accepting a face suggestion makes previously hidden faces visible again. &lt;a href="https://github.com/ente/ente/pull/15152"&gt;Rewind fix&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15140"&gt;People fix&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos web and desktop:&lt;/strong&gt; Successful download notifications now dismiss themselves after three seconds, and toast notifications stay below dialogs so they do not block actions. &lt;a href="https://github.com/ente/ente/pull/15150"&gt;Download toasts&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15122"&gt;Toast layering&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos CLI:&lt;/strong&gt; Added Discover category listing and filtering, allowing users to inspect and list files such as screenshots or documents identified by the apps’ ML results. &lt;a href="https://github.com/ente/ente/pull/15101"&gt;Discover support&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Mobile and CLI:&lt;/strong&gt; Verification words are now computed in shared Rust code, and the CLI can generate an account’s verification ID offline. &lt;a href="https://github.com/ente/ente/pull/15139"&gt;Verification IDs&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Server:&lt;/strong&gt; Shared collection sync now batches sharee lookups into one query, substantially reducing lookup time for accounts with many shared collections. Album creation also now requires an encrypted name, and client-side passkey registration errors return 4xx responses instead of appearing as server failures. &lt;a href="https://github.com/ente/ente/pull/14809"&gt;Batched lookups&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15145"&gt;Encrypted album names&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15124"&gt;Passkey errors&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Auth and documentation:&lt;/strong&gt; Added an Auth icon for UW Credit Union, improved manual code-entry errors, corrected misleading translations across 15 languages, and expanded FAQs for Photos, sharing, free plans, and moving Auth to a new phone. &lt;a href="https://github.com/ente/ente/pull/15120"&gt;UW Credit Union icon&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15107"&gt;Inline errors&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15113"&gt;Translations&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15086"&gt;Auth and free-plan FAQs&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15151"&gt;Photos FAQs&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Mobile Photos:&lt;/strong&gt; Android picker downloads will show progress and retryable errors; ML indexing will continue while users interact with the app; and gallery dates will follow capture-local time rather than the current time zone. &lt;a href="https://github.com/ente/ente/pull/15141"&gt;Picker progress&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15128"&gt;Interactive ML indexing&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15125"&gt;Capture-local ordering&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Mobile and Rust:&lt;/strong&gt; Remote ML data handling is moving into Rust, while iOS ML decoding will use Core Image for faster HEIC and JPEG processing. &lt;a href="https://github.com/ente/ente/pull/15133"&gt;Rust ML hydration&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15137"&gt;Core Image decoding&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos UX:&lt;/strong&gt; A floating Upload pill, improved album-grid swipe handling, and Escape-key support for Duplicates and Large files are proposed. &lt;a href="https://github.com/ente/ente/pull/15154"&gt;Upload pill&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15148"&gt;Album gestures&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15131"&gt;Escape-key support&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Desktop:&lt;/strong&gt; New Playwright end-to-end coverage is being added for ignoring people. &lt;a href="https://github.com/ente/ente/pull/15155"&gt;People tests&lt;/a&gt;&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Sharing:&lt;/strong&gt; Rust image sharing is being consolidated around a shared EXIF-orientation fallback helper. &lt;a href="https://github.com/ente/ente/pull/15153"&gt;EXIF fallback&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 02, 2026 - 28 shipped, 10 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -690,31 +716,6 @@
   &lt;li&gt;&lt;strong&gt;Photobooks:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14348"&gt;Improve large-book performance and page layouts&lt;/a&gt; with nearby-page rendering and bounded image caches.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Rust and server:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14342"&gt;Bound Live Photo archive extraction memory&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14347"&gt;expire SRP sessions after 30 minutes&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/14323"&gt;reduce public-memory database queries&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/14350"&gt;Mobile onboarding spacing&lt;/a&gt; and a new &lt;a href="https://github.com/ente/ente/pull/14322"&gt;Polymarket icon for Ente Auth&lt;/a&gt; are also in review.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 02, 2026 - 38 shipped, 6 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 14:58:50 +0000</pubDate>
-      <description>&lt;p&gt;Today’s changes focus on safer, smoother photo management: secure session handling, faster gallery and ML operations, and more control over duplicates and shared content. Several upcoming Photos features also move toward richer activity and shared-album workflows.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Empty states for album search, Trash, Archive, and Links now use animated illustrations in &lt;a href="https://github.com/ente/ente/pull/14315"&gt;#14315&lt;/a&gt;. Users can also hide shared items from the home gallery via a new layout-sheet toggle in &lt;a href="https://github.com/ente/ente/pull/14305"&gt;#14305&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Security across mobile apps:&lt;/strong&gt; Photos, Auth, and Locker now store session tokens in Keychain or Keystore rather than plaintext preferences, with existing sessions migrated automatically in &lt;a href="https://github.com/ente/ente/pull/14262"&gt;#14262&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos cleanup:&lt;/strong&gt; The CLI gains interactive and JSON-capable duplicate listing and removal commands in &lt;a href="https://github.com/ente/ente/pull/14299"&gt;#14299&lt;/a&gt;. Web duplicate removal now runs through shared Rust logic while preserving album memberships in &lt;a href="https://github.com/ente/ente/pull/14241"&gt;#14241&lt;/a&gt;. Internal mobile users also get a month-by-month “Review old photos” cleanup flow in &lt;a href="https://github.com/ente/ente/pull/14176"&gt;#14176&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos performance:&lt;/strong&gt; Overlapping album refreshes are coalesced during backup in &lt;a href="https://github.com/ente/ente/pull/14308"&gt;#14308&lt;/a&gt;, while People suggestions use substantially less memory in &lt;a href="https://github.com/ente/ente/pull/14307"&gt;#14307&lt;/a&gt;. Semantic-search fallback work is also kept in Rust instead of loading all vectors into Dart in &lt;a href="https://github.com/ente/ente/pull/14298"&gt;#14298&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Web and platform safety:&lt;/strong&gt; Shared album pages now provide lightweight video previews and Open Graph video metadata in &lt;a href="https://github.com/ente/ente/pull/14294"&gt;#14294&lt;/a&gt;. HEIC and JPEG XL decoding received updated pins and additional bounds checks in &lt;a href="https://github.com/ente/ente/pull/14316"&gt;#14316&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14282"&gt;#14282&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/14285"&gt;#14285&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Locker:&lt;/strong&gt; Empty home states now consistently show save options and search in &lt;a href="https://github.com/ente/ente/pull/14319"&gt;#14319&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Photos activity:&lt;/strong&gt; A web navigation-rail Feed is being added, using encrypted social activity APIs and fresh in-memory loading in &lt;a href="https://github.com/ente/ente/pull/14300"&gt;#14300&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Shared albums:&lt;/strong&gt; Mobile users will be able to review, accept, or reject album invitations before content syncs in &lt;a href="https://github.com/ente/ente/pull/14297"&gt;#14297&lt;/a&gt;. Encrypted album-share push notifications for internal iOS users are being enabled in &lt;a href="https://github.com/ente/ente/pull/14295"&gt;#14295&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;Duplicate cleanup is being hardened so files in hidden albums cannot be selected for removal in &lt;a href="https://github.com/ente/ente/pull/14320"&gt;#14320&lt;/a&gt;; oversized video previews are also being rejected server-side in &lt;a href="https://github.com/ente/ente/pull/14311"&gt;#14311&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;Test reliability improvements will retry Museum and Postgres when ports collide in &lt;a href="https://github.com/ente/ente/pull/14318"&gt;#14318&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
