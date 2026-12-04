@@ -4,7 +4,20 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Thu, 03 Dec 2026 08:04:15 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 15:14:43 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 04, 2026 - 16 messages in 2 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 15:14:43 +0000</pubDate>
+      <description>&lt;p&gt;Activity was light, with 16 messages from 13 participants across two channels. Most discussion focused on Ente Photos features, storage plans, and the desktop interface.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;With 15 messages from 12 participants, the channel covered possible bugs in the Patch the Planet dashboard, filtering collected photos, and slow device-space freeing. Members also asked about multi-year subscriptions and 100 GB plans, praised the new desktop interface, and shared the &lt;a href="https://ente.com/help/photos/faq/storage-and-plans#specific-plan-size"&gt;storage and plans FAQ&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;A single message shared the &lt;strong&gt;/wrapped me&lt;/strong&gt; command for viewing one’s own Wrapped.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 03, 2026 - 24 messages in 3 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -567,34 +580,6 @@
 
 &lt;h3&gt;#space&lt;/h3&gt;
 &lt;p&gt;A member asked whether custom domains could be supported so Ente Space could be shared with family through a personal domain.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 02, 2026 - 64 messages in 7 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-02</guid>
-      <pubDate>Mon, 02 Nov 2026 16:28:07 +0000</pubDate>
-      <description>&lt;p&gt;The Ente Community saw moderate activity, with 64 messages across seven channels. Most discussion centered on Ente Photos performance and migration questions for Ente Auth, alongside smaller product suggestions and off-topic conversation.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;With 41 messages from 13 participants, the busiest channel focused on photo-gallery performance, including stuttering, frame drops, and low-resolution loading on a Pixel 9 Pro XL. Members also discussed duplicate-photo cleanup, backing up contacts in Ente, CLI support for ARMv7, and gallery interface improvements. Shared links included an &lt;a href="https://albums.ente.com/?t=FY7AAFBAI9#GmfNn79zZ1d6wXv3Jh3aqbtLP77nhWkfTavvt3eDqYJD"&gt;Ente album video&lt;/a&gt; and a &lt;a href="https://www.reddit.com/r/enteio/comments/1xkmol6/i_love_ente_but_the_performance_issues_are/"&gt;Reddit performance thread&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;Thirteen messages from four participants covered moving from Google Authenticator to Ente Auth, especially the difficulty of transferring QR codes on a single phone. Advice included manually adding tokens, using screenshots, or using a laptop and phone; members also clarified that Ente Auth is for 2FA codes, not password management.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;Five messages touched on stock-market conditions, privacy-testing site &lt;a href="https://theyseeyourphotos.com"&gt;theyseeyourphotos.com&lt;/a&gt;, a request to avoid graphic content, and a digital-garden project at &lt;a href="https://jaydip.me/notes"&gt;jaydip.me/notes&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#ensu&lt;/h3&gt;
-&lt;p&gt;Two messages discussed Ente Notes synchronization: one member requested manual resync and configurable frequency, while another said syncing occurs automatically after roughly 10–15 minutes of edits when memory is available.&lt;/p&gt;
-
-&lt;h3&gt;#space&lt;/h3&gt;
-&lt;p&gt;A member suggested adding custom-domain support so shared access could use a personal domain.&lt;/p&gt;
-
-&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
-&lt;p&gt;One new member introduced themselves as the Echostar.&lt;/p&gt;
-
-&lt;h3&gt;#memes&lt;/h3&gt;
-&lt;p&gt;One meme-related video was shared: &lt;a href="https://www.tnktok.com/@patrickwcutler/video/7702100526690766093"&gt;view the post&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
