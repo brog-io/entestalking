@@ -4,7 +4,31 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Thu, 03 Dec 2026 06:29:49 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:27:18 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 04, 2026 - 42 shipped, 3 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 14:27:18 +0000</pubDate>
+      <description>&lt;p&gt;Ente shipped a busy day of Photos improvements, with better performance, media discovery, and playback across mobile, web, and CLI. Locker and Auth also received substantial UI and security-related updates, while subscription help and post-quantum work are now in progress.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Users can now &lt;a href="https://github.com/ente/ente/pull/15075"&gt;explore their photos on a map&lt;/a&gt;, with location search, nearby photo groups, and playback for locally available motion photos. Android and iOS users can also watch videos in &lt;a href="https://github.com/ente/ente/pull/15200"&gt;Picture-in-Picture&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/15116"&gt;Picture-in-Picture&lt;/a&gt; respectively.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photos search and performance:&lt;/strong&gt; The CLIP text model now loads only when search is opened, reducing idle memory use, and is released after inactivity (&lt;a href="https://github.com/ente/ente/pull/15214"&gt;#15214&lt;/a&gt;). Gallery reloads are coalesced to avoid duplicate work and large memory spikes (&lt;a href="https://github.com/ente/ente/pull/15206"&gt;#15206&lt;/a&gt;), while Android indexing uses one CPU thread to reduce contention with the rest of the app (&lt;a href="https://github.com/ente/ente/pull/15204"&gt;#15204&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photos ML and downloads:&lt;/strong&gt; ML status appears immediately when models are already cached, and missing text models can download from settings without blocking image indexing (&lt;a href="https://github.com/ente/ente/pull/15201"&gt;#15201&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15213"&gt;#15213&lt;/a&gt;). Retrying gallery downloads now skips files already saved (&lt;a href="https://github.com/ente/ente/pull/15194"&gt;#15194&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Web Locker:&lt;/strong&gt; Locker now uses a Photos-style layout with navigation, collection shortcuts, search, grids, and detail sheets (&lt;a href="https://github.com/ente/ente/pull/15218"&gt;#15218&lt;/a&gt;). Revealed password fields are correctly reset when switching items (&lt;a href="https://github.com/ente/ente/pull/15219"&gt;#15219&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; The redesigned Auth web interface now has larger responsive code cards, inline search, and clearer account actions (&lt;a href="https://github.com/ente/ente/pull/15159"&gt;#15159&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15176"&gt;#15176&lt;/a&gt;). Apple Watch and Wear OS apps now share a Rust core and common encrypted format (&lt;a href="https://github.com/ente/ente/pull/15188"&gt;#15188&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CLI and sharing:&lt;/strong&gt; The Photos CLI can generate Rewind statistics and picks (&lt;a href="https://github.com/ente/ente/pull/15203"&gt;#15203&lt;/a&gt;) and list similar-photo groups (&lt;a href="https://github.com/ente/ente/pull/15173"&gt;#15173&lt;/a&gt;). Free public links now accept device limits from 1 to 10 (&lt;a href="https://github.com/ente/ente/pull/15202"&gt;#15202&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Photos:&lt;/strong&gt; A searchable subscription-help screen covering plan changes, billing, expiry, and discounts is proposed in &lt;a href="https://github.com/ente/ente/pull/15205"&gt;#15205&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Security:&lt;/strong&gt; Post-quantum support for sharing, legacy flows, and sign-in is being developed in &lt;a href="https://github.com/ente/ente/pull/15210"&gt;#15210&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; An AppQR issuer icon is proposed in &lt;a href="https://github.com/ente/ente/pull/15220"&gt;#15220&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 03, 2026 - 20 shipped, 10 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -691,32 +715,6 @@
   &lt;li&gt;&lt;strong&gt;Upcoming:&lt;/strong&gt; Locker search is being optimized by reusing loaded data and removing an unnecessary delay, with a reported drop from roughly 490 ms to 20 ms in testing (&lt;a href="https://github.com/ente/ente/pull/14399"&gt;#14399&lt;/a&gt;).&lt;/li&gt;
   &lt;li&gt;Photos web is getting a new “island” style file viewer, keyboard shortcuts for video volume, and filename sorting for mobile albums (&lt;a href="https://github.com/ente/ente/pull/14396"&gt;#14396&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14359"&gt;#14359&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14358"&gt;#14358&lt;/a&gt;).&lt;/li&gt;
   &lt;li&gt;Other active work includes iOS app-lock preservation, bounded Apple Cast processing, authenticated download Workers, and desktop live voice transcription (&lt;a href="https://github.com/ente/ente/pull/14356"&gt;#14356&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14394"&gt;#14394&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14354"&gt;#14354&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/143</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 03, 2026 - 35 shipped, 8 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 13:46:24 +0000</pubDate>
-      <description>&lt;p&gt;A busy day for Ente, with several Photos web usability improvements, stronger mobile security, and performance work across Rust and the server. New work also targets easier album uploads, faster photobooks, and broader QA build coverage.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14345"&gt;newly created albums now open automatically&lt;/a&gt;, while &lt;a href="https://github.com/ente/ente/pull/14351"&gt;sharing and file-info panels receive a consistent floating design&lt;/a&gt;. The web video player also gains a &lt;a href="https://github.com/ente/ente/pull/13825"&gt;volume slider&lt;/a&gt;, and a new &lt;a href="https://github.com/ente/ente/pull/14300"&gt;activity Feed&lt;/a&gt; brings social activity into the navigation rail.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos cleanup:&lt;/strong&gt; The CLI now supports &lt;a href="https://github.com/ente/ente/pull/14299"&gt;listing and removing duplicates&lt;/a&gt;. Duplicate cleanup also &lt;a href="https://github.com/ente/ente/pull/14320"&gt;protects files in hidden albums&lt;/a&gt;, and mobile can use the shared Rust implementation through &lt;a href="https://github.com/ente/ente/pull/14328"&gt;Flutter Rust Bridge integration&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Mobile security and reliability:&lt;/strong&gt; Photos, Auth, and Locker now &lt;a href="https://github.com/ente/ente/pull/14262"&gt;store session tokens in Keychain or Keystore&lt;/a&gt; and migrate existing sessions without signing users out. Auth codes remain usable with &lt;a href="https://github.com/ente/ente/pull/14337"&gt;large text sizes&lt;/a&gt;, and the Auth app is correctly named on &lt;a href="https://github.com/ente/ente/pull/14333"&gt;macOS Apple-silicon installs&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos processing:&lt;/strong&gt; HEIC grid images now use &lt;a href="https://github.com/ente/ente/pull/14343"&gt;bounded, tile-by-tile decoding&lt;/a&gt; to reduce memory use. Mobile memories can also be computed through a new &lt;a href="https://github.com/ente/ente/pull/14339"&gt;Rust-backed path&lt;/a&gt; for internal users.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photobooks and desktop:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14341"&gt;Failed restore attempts no longer overwrite saved books&lt;/a&gt;, while desktop dialogs and drawers stay below the title bar via &lt;a href="https://github.com/ente/ente/pull/13782"&gt;improved window positioning&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Space and server:&lt;/strong&gt; Unfriending now &lt;a href="https://github.com/ente/ente/pull/14181"&gt;blocks access to direct-message history&lt;/a&gt;. Other shipped work included decoder and ML performance improvements and routine infrastructure maintenance.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Photos QA:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14352"&gt;Publish matching iOS IPAs alongside nightly and RC APKs&lt;/a&gt; for BrowserStack testing.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14349"&gt;Add photos directly from empty albums&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photobooks:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14348"&gt;Improve large-book performance and page layouts&lt;/a&gt; with nearby-page rendering and bounded image caches.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Rust and server:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14342"&gt;Bound Live Photo archive extraction memory&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14347"&gt;expire SRP sessions after 30 minutes&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/14323"&gt;reduce public-memory database queries&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/14350"&gt;Mobile onboarding spacing&lt;/a&gt; and a new &lt;a href="https://github.com/ente/ente/pull/14322"&gt;Polymarket icon for Ente Auth&lt;/a&gt; are also in review.&lt;/li&gt;
-&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
