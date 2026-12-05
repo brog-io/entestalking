@@ -4,7 +4,35 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Fri, 04 Dec 2026 15:14:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 15:52:36 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 05, 2026 - 54 messages in 7 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-05</guid>
+      <pubDate>Sat, 05 Dec 2026 15:52:36 +0000</pubDate>
+      <description>&lt;p&gt;The Ente Community saw moderate activity, led by enthusiastic discussion of the new Ente Rewind experience. Members also exchanged product feedback, support questions, and a few off-topic messages.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;With 29 messages from 16 participants, this was the busiest channel. Members praised Ente Rewind as phenomenal and requested exportable images, saved interactive timelines, and more video and ranking options. There was also feedback about local secure vaults, album folders, Mac navigation, and photo swiping.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Twelve messages from five participants included playful chatter and deletion requests. Members also shared the &lt;a href="https://ente.com/rewind"&gt;Ente Rewind link&lt;/a&gt; and praised the service’s value for families.&lt;/p&gt;
+
+&lt;h3&gt;#auth&lt;/h3&gt;
+&lt;p&gt;Four messages covered the new UI, missing app logos on the web version, and how users without GitHub accounts can submit missing icons. A response indicated the logo issue should be addressed soon.&lt;/p&gt;
+
+&lt;h3&gt;#locker&lt;/h3&gt;
+&lt;p&gt;Members discussed delivering digital files through Ente Locker with Legacy Kit. Suggested options included &lt;a href="https://wormhole.app/"&gt;Wormhole&lt;/a&gt;, &lt;a href="https://send.tresorit.com/"&gt;Tresorit Send&lt;/a&gt;, or sharing directly through Locker.&lt;/p&gt;
+
+&lt;h3&gt;#space&lt;/h3&gt;
+&lt;p&gt;Three messages asked about Space. The team said there were no major updates yet, but they are actively exploring ideas while focusing on other work.&lt;/p&gt;
+
+&lt;h3&gt;#announcements&lt;/h3&gt;
+&lt;p&gt;A server-wide announcement introduced &lt;strong&gt;Ente Rewind 2026&lt;/strong&gt;, presenting members’ year in photos.&lt;/p&gt;
+
+&lt;h3&gt;#memes&lt;/h3&gt;
+&lt;p&gt;One meme link was shared: &lt;a href="https://fixvx.com/soft_fox_lad/status/2128645705330016531"&gt;view post&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 04, 2026 - 16 messages in 2 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -558,28 +586,6 @@
 
 &lt;h3&gt;#memes&lt;/h3&gt;
 &lt;p&gt;A member shared a &lt;a href="https://www.youtube.com/watch?v=l76SDpyhbVY"&gt;YouTube video&lt;/a&gt; and identified it as an F1 meme, adding a comment about Piastri’s repeated use of “not ideal.”&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 03, 2026 - 45 messages in 5 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-03</guid>
-      <pubDate>Tue, 03 Nov 2026 14:33:32 +0000</pubDate>
-      <description>&lt;p&gt;The Ente Community saw 45 messages across five active channels, with most discussion focused on Ente Photos features, search, deduplication, and development updates. Smaller conversations covered syncing issues, privacy-related concerns, custom domains, motorsport, and geolocation.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;With 32 messages from 13 participants, this was the busiest channel. Members discussed ARMv7 CLI support, contact storage, duplicate-photo cleanup, advanced search by location and date, Android/Rust build issues, and the latest v1.3.68 update. Brogio also shared an Ente AMA feature-status update, including unreleased items such as 4K HDR video streaming and fully native mobile apps.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;Seven messages covered motorsport results and an impressive geolocation investigation that identified the exact security camera in a video. The discussion included a &lt;a href="https://www.youtube.com/watch?v=UytYrhYLOKI"&gt;YouTube video&lt;/a&gt; explaining how aircraft in the sky can help locate footage.&lt;/p&gt;
-
-&lt;h3&gt;#ensu&lt;/h3&gt;
-&lt;p&gt;Three messages reported that sources or the Notes index had not updated since Halloween, including one source configured around that time.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;Two messages continued a discussion about avoiding problematic company or management policies, with a reference to another server area.&lt;/p&gt;
-
-&lt;h3&gt;#space&lt;/h3&gt;
-&lt;p&gt;A member asked whether custom domains could be supported so Ente Space could be shared with family through a personal domain.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
