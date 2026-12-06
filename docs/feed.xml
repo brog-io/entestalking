@@ -4,7 +4,26 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Sat, 05 Dec 2026 15:18:39 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:21:35 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 06, 2026 - 1 shipped, 5 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 15:21:35 +0000</pubDate>
+      <description>&lt;p&gt;Today’s shipped work improves server-side mailing-list synchronization, while ongoing work focuses on a richer Ente Photos Memories export experience and broader Ente Auth icon coverage.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Server:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15238"&gt;Dynamic Listmonk mailing lists&lt;/a&gt; now synchronize configured private lists with eligible Ente users daily, while preserving unsubscribes. Administrators can also trigger a single-list sync on demand.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Ente Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15242"&gt;Memories videos are getting an animated end card&lt;/a&gt;. Videos ending on a photo will pull back into a card featuring up to ten photos, including single-photo exports, with music fading out at the end.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Ente Auth:&lt;/strong&gt; Three icon updates are in progress: &lt;a href="https://github.com/ente/ente/pull/15236"&gt;Grok Build (Cursor), Sync.com, and Telnyx&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15235"&gt;Union Ground&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/15237"&gt;NZBGeek&lt;/a&gt;. The multi-icon change also improves issuer-alias matching and avoids duplicate or overly broad search results.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Developer documentation:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15232"&gt;SRP proof documentation&lt;/a&gt; explains Ente’s compatibility variant and its padded hash inputs without changing protocol behavior.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 05, 2026 - 9 shipped, 3 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -690,31 +709,6 @@
   &lt;li&gt;&lt;strong&gt;Rewind 2026:&lt;/strong&gt; Follow-up work improves top-percent rankings, photo selection, and polish in &lt;a href="https://github.com/ente/ente/pull/14465"&gt;#14465&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;Server database reads are being hardened against incomplete results and silent authorization or cleanup failures in &lt;a href="https://github.com/ente/ente/pull/14471"&gt;#14471&lt;/a&gt;, while ML vector graphs are being built only after runs to speed indexing in &lt;a href="https://github.com/ente/ente/pull/14467"&gt;#14467&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 05, 2026 - 37 shipped, 11 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-05</guid>
-      <pubDate>Thu, 05 Nov 2026 14:10:47 +0000</pubDate>
-      <description>&lt;p&gt;Ente shipped a broad set of Photos improvements across uploads, editing, search, viewing, and people management, alongside backend storage and security work. Several larger experiences—including Rewind 2026 and improved Photobook and old-photo workflows—are also moving forward behind the scenes.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Failed uploads now show clear warning and retry actions, including separate messaging for partial and total failures (&lt;a href="https://github.com/ente/ente/pull/14427"&gt;#14427&lt;/a&gt;). Cached People data is invalidated after deletion, and fixes prevent lost or failed updates when removing faces from people (&lt;a href="https://github.com/ente/ente/pull/14183"&gt;#14183&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14405"&gt;#14405&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14401"&gt;#14401&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; The file viewer, file-info pane, and editor now use the newer island styling, while downloads display byte-based progress (&lt;a href="https://github.com/ente/ente/pull/14396"&gt;#14396&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14400"&gt;#14400&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14424"&gt;#14424&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14386"&gt;#14386&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos performance and reliability:&lt;/strong&gt; Large-library Memories computation is faster, recovery-key verification has a clearer success state, and expired SRP login sessions are handled across clients (&lt;a href="https://github.com/ente/ente/pull/14411"&gt;#14411&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14398"&gt;#14398&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14397"&gt;#14397&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Rewind 2026:&lt;/strong&gt; The service and initial mobile viewer, home tile, and Search entry are in place behind a disabled feature flag, so users do not see changes yet (&lt;a href="https://github.com/ente/ente/pull/14423"&gt;#14423&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14430"&gt;#14430&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Locker:&lt;/strong&gt; Single-file uploads now offer encrypted sharing after sync, search is substantially faster, and item counts and accessibility labels are corrected (&lt;a href="https://github.com/ente/ente/pull/14420"&gt;#14420&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14399"&gt;#14399&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14422"&gt;#14422&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Auth and Ensu:&lt;/strong&gt; Auth recognizes Polymarket accounts with the correct icon, and Ensu desktop now supports live voice transcription (&lt;a href="https://github.com/ente/ente/pull/14322"&gt;#14322&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14353"&gt;#14353&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Server and infrastructure:&lt;/strong&gt; Downloads can use recorded hot-storage copies, Wasabi uploads work through the proxy, and collection mutations now enforce app scope (&lt;a href="https://github.com/ente/ente/pull/14432"&gt;#14432&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14429"&gt;#14429&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14402"&gt;#14402&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Documentation:&lt;/strong&gt; Subscription deletion timelines, migration guidance, shared-album metadata, iOS backup behavior, and Photos/Auth support FAQs were clarified (&lt;a href="https://github.com/ente/ente/pull/14377"&gt;#14377&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14373"&gt;#14373&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14418"&gt;#14418&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14417"&gt;#14417&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14415"&gt;#14415&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14367"&gt;#14367&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Photos:&lt;/strong&gt; Improved old-photo review, a smoother selection-action row, and a combined, restyled editor are underway (&lt;a href="https://github.com/ente/ente/pull/14438"&gt;#14438&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14426"&gt;#14426&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14433"&gt;#14433&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photobook:&lt;/strong&gt; Mobile preview improvements, better desktop controls, and a manual deployment workflow are proposed (&lt;a href="https://github.com/ente/ente/pull/14437"&gt;#14437&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14436"&gt;#14436&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Ensu and subscriptions:&lt;/strong&gt; Background response notifications and refined subscription and Locker-preview screens are in progress (&lt;a href="https://github.com/ente/ente/pull/14431"&gt;#14431&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14406"&gt;#14406&lt;/a&gt;</description>
     </item>
   </channel>
 </rss>
