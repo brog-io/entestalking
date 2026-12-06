@@ -4,7 +4,23 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Sat, 05 Dec 2026 15:52:36 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 15:54:27 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 06, 2026 - 32 messages in 3 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 15:54:27 +0000</pubDate>
+      <description>&lt;p&gt;Activity was concentrated in &lt;strong&gt;#photos&lt;/strong&gt;, with community excitement around Ente Rewind and discussion of app versions and distribution. Smaller conversations covered Discord boosts and a new member introduction.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;With 25 messages from 10 participants, members praised Rewind, requested more interactive features and tags, and discussed trouble accessing it on F-Droid. The conversation included the &lt;a href="https://github.com/ente/ente/releases/tag/photos-v1.3.71"&gt;v1.3.71 GitHub release&lt;/a&gt;, F-Droid update delays, and feedback about email links defaulting to Google Play; a subscription-renewal question was also raised.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Six messages from three participants covered appreciation for Ente, Discord server level and boost mechanics, including the cost of the Ente tag and special colors.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;A new member shared that they have used Ente for nearly a year and were happy to discover the Discord community.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 05, 2026 - 54 messages in 7 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -567,25 +583,6 @@
 
 &lt;h3&gt;#photos&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;28 messages&lt;/strong&gt; from 12 participants covered Ente hosting on Synology NAS, hidden photos, EXIF metadata, and support for a new account upload. Users also reported Android crashes and freezes; a v1.3.69 hotfix was announced via &lt;a href="https://github.com/ente/ente/releases/tag/photos-v1.3.69"&gt;GitHub&lt;/a&gt;. Upload failures tied to ongoing Backblaze issues in the EU region were later reported as improved after uploads were moved to another provider.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 04, 2026 - 18 messages in 4 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-04</guid>
-      <pubDate>Wed, 04 Nov 2026 14:47:36 +0000</pubDate>
-      <description>&lt;p&gt;The Ente Community saw light activity across four channels, with 18 messages from 12 participants. Discussion centered on Ente Photos workflows and hidden albums, alongside side conversations about Brave, gaming, and memes.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;With 10 messages from 8 participants, members discussed search-by-date and location filters, including limitations when locations were not set beforehand. Several users discussed backing up directly to hidden albums, sharing workarounds involving hidden albums and post-upload hiding; another member recommended Czkawka/Krokiet for photo cleanup. The channel also touched on using AI to review AMAs, blog posts, and changelogs.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;Four messages covered an &lt;a href="https://store.steampowered.com/app/3339970/WendyQuest_Legend_of_the_Four_Corner_Stones/"&gt;official Wendy’s game&lt;/a&gt; and a discussion of Brave’s privacy reputation, controversies, and moral-character concerns.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;Two messages asked about Brave’s Linux origin and versions configured with policies.&lt;/p&gt;
-
-&lt;h3&gt;#memes&lt;/h3&gt;
-&lt;p&gt;A member shared a &lt;a href="https://www.youtube.com/watch?v=l76SDpyhbVY"&gt;YouTube video&lt;/a&gt; and identified it as an F1 meme, adding a comment about Piastri’s repeated use of “not ideal.”&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
