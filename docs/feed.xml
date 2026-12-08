@@ -4,7 +4,30 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Mon, 07 Dec 2026 18:42:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 17:48:15 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 08, 2026 - 32 shipped, 10 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 17:48:15 +0000</pubDate>
+      <description>&lt;p&gt;Today’s changes focus on Ente Photos moderation, Memories and photobook polish, alongside mobile performance and reliability improvements. Several onboarding, clustering, and seasonal customization updates are also in progress.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Photos moderation:&lt;/strong&gt; Public albums can now support owner review of guest uploads on the web, with a “Require approval” setting, review dialog, and per-thumbnail pending indicators; the feature remains limited to internal users for now (&lt;a href="https://github.com/ente/ente/pull/15303"&gt;#15303&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15328"&gt;#15328&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15311"&gt;#15311&lt;/a&gt;). Mobile review screens now keep their header visible during loading, support retry, and update correctly when approval settings change (&lt;a href="https://github.com/ente/ente/pull/15323"&gt;#15323&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15318"&gt;#15318&lt;/a&gt;). CLI users can review these uploads with list, approve, reject, and dry-run commands (&lt;a href="https://github.com/ente/ente/pull/15331"&gt;#15331&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photos memories:&lt;/strong&gt; Then &amp;amp; Now now uses a draggable split comparison, while Year in a Flash gets a crossfade timeline and scrub-able thumbnail reel (&lt;a href="https://github.com/ente/ente/pull/15338"&gt;#15338&lt;/a&gt;). Memories videos now finish with an animated photo end card and music fade-out (&lt;a href="https://github.com/ente/ente/pull/15242"&gt;#15242&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Fixed corrupted Rewind mosaics on some older Android GPUs (&lt;a href="https://github.com/ente/ente/pull/15337"&gt;#15337&lt;/a&gt;) and moved several ML and database operations off the UI path for smoother processing (&lt;a href="https://github.com/ente/ente/pull/15319"&gt;#15319&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15336"&gt;#15336&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15339"&gt;#15339&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photobooks web:&lt;/strong&gt; Visitors can resume saved books directly from the landing page, whose previews now stay aligned with app layouts (&lt;a href="https://github.com/ente/ente/pull/15340"&gt;#15340&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15330"&gt;#15330&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Accounts and Auth:&lt;/strong&gt; Mobile email verification now shows a 30-second resend countdown (&lt;a href="https://github.com/ente/ente/pull/15071"&gt;#15071&lt;/a&gt;), and Auth startup on iOS 27 is fixed (&lt;a href="https://github.com/ente/ente/pull/15313"&gt;#15313&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Photos onboarding:&lt;/strong&gt; An email-first sign-up flow and a new first-import question about how users discovered Ente are proposed (&lt;a href="https://github.com/ente/ente/pull/15315"&gt;#15315&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Web uploads would correctly match Google Takeout sidecars for files without extensions (&lt;a href="https://github.com/ente/ente/pull/15335"&gt;#15335&lt;/a&gt;), while face clustering would stream embeddings to avoid large-library memory crashes (&lt;a href="https://github.com/ente/ente/pull/15334"&gt;#15334&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Other open work includes safer iPad trackpad dismissal (&lt;a href="https://github.com/ente/ente/pull/15332"&gt;#15332&lt;/a&gt;), a selectable Christmas Photos icon (&lt;a href="https://github.com/ente/ente/pull/15308"&gt;#15308&lt;/a&gt;), and additional Auth service icons (&lt;a href="https://github.com/ente/ente/pull/15300"&gt;#15300&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15298"&gt;#15298&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 07, 2026 - 45 shipped, 8 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -688,26 +711,6 @@
 &lt;ul&gt;
   &lt;li&gt;&lt;strong&gt;Web:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14480"&gt;Selected patch dependencies are being updated&lt;/a&gt; across web workspaces, along with the npm lockfile. Most application tests pass; some failures are currently blocked by missing generated Photos/Space WASM and a timed-out wasm-pack download.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Ente Auth for Android:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14475"&gt;Secure recent-app thumbnails are being visually corrected&lt;/a&gt;. On Android 13 and newer, the task background and status bar will match the white app background, while existing screenshot protection remains unchanged.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 07, 2026 - 1 shipped, 4 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 12:36:50 +0000</pubDate>
-      <description>&lt;p&gt;Today’s shipped work focused on improving server-side replication reliability and efficiency. In progress, the team is refining database failure handling and advancing several Ente Photos features, including video sharing, faster ML indexing, and Rewind.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Server:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14459"&gt;Replication now selects work through destination-specific indexes&lt;/a&gt;, helping workers find files needing B2, Wasabi, or Scaleway replication more efficiently while preserving safe locking and retry behavior.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14469"&gt;Share memories as video&lt;/a&gt; adds an internal-user sharing option that exports selected photos and videos as a portrait MP4 with motion, transitions, and optional music.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14467"&gt;Build vector-search graphs after ML runs instead of on every write&lt;/a&gt; aims to speed up embedding imports by deferring HNSW graph construction until it is needed.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14465"&gt;Rewind follow-ups&lt;/a&gt; improve the upcoming Rewind experience with accurate top-percent bands, better photo selection that prioritizes users’ own photos, and additional presentation polish.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Server:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14471"&gt;Handle database failures and incomplete reads&lt;/a&gt; adds checks so interrupted database scans cannot silently skip authorization, revocation, deletion, or cleanup work, while tightening related resource and subscription error handling.&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
