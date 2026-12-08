@@ -4,7 +4,32 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Mon, 07 Dec 2026 20:05:13 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 18:57:17 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 08, 2026 - 38 messages in 6 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 18:57:17 +0000</pubDate>
+      <description>&lt;p&gt;The Ente Community saw 38 messages across six active channels, with most discussion focused on Photobooks, Rewind, and product support. The day also included the launch announcement for Ente Photobooks and several community conversations.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;With 20 messages from 12 participants, this was the busiest channel. Members praised Rewind and discussed regenerating summaries, video streaming quality, and a family-plan invitation issue. The launch of Photobooks prompted questions about pricing, specifications, and limits; details are available at &lt;a href="https://photobooks.ente.com"&gt;photobooks.ente.com&lt;/a&gt;, including up to 100 pages and up to four photos per page. A status update was also requested for &lt;a href="https://github.com/ente/ente/pull/13370"&gt;pull request #13370&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Nine messages covered profile and fandom banter, including My Little Pony GIFs, childhood TV and anime memories, a question about Ente merchandise, and a review of the first comic in a series at &lt;a href="https://jaydip.me/blog/court-of-owls"&gt;jaydip.me&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3&gt;#ensu&lt;/h3&gt;
+&lt;p&gt;Five messages reported possible iOS launch crashes after an update and an issue where Ensu did not answer questions about indexed Markdown notes.&lt;/p&gt;
+
+&lt;h3&gt;#locker&lt;/h3&gt;
+&lt;p&gt;Two messages shared strong appreciation for Locker and Ente’s features.&lt;/p&gt;
+
+&lt;h3&gt;#announcements&lt;/h3&gt;
+&lt;p&gt;An announcement introduced Ente Photobooks and invited the community to explore the new offering.&lt;/p&gt;
+
+&lt;h3&gt;#memes&lt;/h3&gt;
+&lt;p&gt;One brief meme-related comment referenced “environmental storytelling.”&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 07, 2026 - 43 messages in 5 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -570,28 +595,6 @@
 
 &lt;h3&gt;#clicks&lt;/h3&gt;
 &lt;p&gt;One participant shared three attachments.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 06, 2026 - 56 messages in 5 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-06</guid>
-      <pubDate>Fri, 06 Nov 2026 14:30:37 +0000</pubDate>
-      <description>&lt;p&gt;The Ente Community saw 56 messages across five active channels, with discussion concentrated in &lt;strong&gt;#photos&lt;/strong&gt; and &lt;strong&gt;#ensu&lt;/strong&gt;. Members focused on storage reliability, support routes, and Ensu’s local-model behavior.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;With 22 messages from 11 participants, the channel covered uploads switching to another hot-storage provider while Backblaze issues continue, video streaming stuck at 14%, and whether liked photos have their own filter or album. The discussion also pointed users to &lt;a href="https://ente.com/help/photos/features/utilities/home-widgets#add-favorite-photos"&gt;Ente’s photo documentation&lt;/a&gt; and &lt;a href="mailto:support@ente.com"&gt;support@ente.com&lt;/a&gt; for official help.&lt;/p&gt;
-
-&lt;h3&gt;#ensu&lt;/h3&gt;
-&lt;p&gt;Twenty-two messages from four participants debated whether Ensu is fully local, its internet access and “escape” concerns, variable CPU and RAM usage, and which public model it uses. A response clarified that Ensu runs locally and is open source, with further details in the &lt;a href="https://ente.com/help/ensu/how-it-works#the-model-file"&gt;model documentation&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;Eight messages discussed Veeam and Discord’s reported move away from Electron, including speculation about Tauri and Rust. Links were shared to &lt;a href="https://www.theverge.com/news/1027379/discord-ditching-electron-web-app"&gt;The Verge&lt;/a&gt; and a related post on FixupX.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;Three messages covered moving from Google Authenticator to Ente Auth. Members noted that a recent update can import Google Authenticator screenshots directly without using the camera.&lt;/p&gt;
-
-&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
-&lt;p&gt;One minimal message was posted by one participant.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
