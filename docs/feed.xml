@@ -4,7 +4,33 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Tue, 08 Dec 2026 17:48:15 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 20:08:09 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 09, 2026 - 35 shipped, 7 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 20:08:09 +0000</pubDate>
+      <description>&lt;p&gt;Today’s shipped work focuses on a smoother Ente Photos experience: more reliable memories, onboarding, exports, and sharing workflows, alongside performance improvements in Auth and the CLI. Photobooks and Ensu also received notable product updates, while several platform fixes landed.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Photos:&lt;/strong&gt; Memories now exclude screenshots across all memory types, including shared albums and local folders (&lt;a href="https://github.com/ente/ente/pull/15356"&gt;#15356&lt;/a&gt;). “Then &amp;amp; now” compares more photos from each visit day and avoids pairing shared media or videos incorrectly (&lt;a href="https://github.com/ente/ente/pull/15368"&gt;#15368&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photos onboarding and sharing:&lt;/strong&gt; New users get an email-first sign-up and a separate first-import referral prompt (&lt;a href="https://github.com/ente/ente/pull/15315"&gt;#15315&lt;/a&gt;). Reviewers can batch approvals and revisit rejected uploads more reliably (&lt;a href="https://github.com/ente/ente/pull/15344"&gt;#15344&lt;/a&gt;), and public-album users now see the complete add-photos instructions (&lt;a href="https://github.com/ente/ente/pull/15349"&gt;#15349&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photos reliability:&lt;/strong&gt; Rewind mosaics no longer show corrupted tiles on affected Adreno devices, while the follow-up reduces peak memory use substantially (&lt;a href="https://github.com/ente/ente/pull/15370"&gt;#15370&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15374"&gt;#15374&lt;/a&gt;). iPad trackpad swipes no longer risk dismissing the whole app (&lt;a href="https://github.com/ente/ente/pull/15332"&gt;#15332&lt;/a&gt;), and signup services now start only after account keys are saved (&lt;a href="https://github.com/ente/ente/pull/15378"&gt;#15378&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; Website icon fetching is now available as an opt-in feature (&lt;a href="https://github.com/ente/ente/pull/15351"&gt;#15351&lt;/a&gt;), while icon search and resolution moved to Rust for faster loading and searches (&lt;a href="https://github.com/ente/ente/pull/15361"&gt;#15361&lt;/a&gt;). Four additional service icons and issuer aliases were added (&lt;a href="https://github.com/ente/ente/pull/15300"&gt;#15300&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CLI and Ensu:&lt;/strong&gt; The Photos CLI can now list the memories shown by the app (&lt;a href="https://github.com/ente/ente/pull/15354"&gt;#15354&lt;/a&gt;), and Ensu’s tool calling now saves partial replies, avoids duplicate saves, and handles ambiguous tasks with confirmation (&lt;a href="https://github.com/ente/ente/pull/15377"&gt;#15377&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photobooks:&lt;/strong&gt; The landing page and spread editor were refreshed, with paired full-spread layouts and save status (&lt;a href="https://github.com/ente/ente/pull/15371"&gt;#15371&lt;/a&gt;); checkout now accepts coupons (&lt;a href="https://github.com/ente/ente/pull/15347"&gt;#15347&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Other shipped work includes optional Scaleway cold-storage configuration for self-hosters (&lt;a href="https://github.com/ente/ente/pull/15355"&gt;#15355&lt;/a&gt;) and pausing the in-app Christmas effects (&lt;a href="https://github.com/ente/ente/pull/15367"&gt;#15367&lt;/a&gt;). CLI, migration, release, documentation, and copy cleanups were also merged.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Photos:&lt;/strong&gt; A five-slide, full-screen “What’s new” story is being introduced for upgrades, with demos and a Settings/About replay option (&lt;a href="https://github.com/ente/ente/pull/15379"&gt;#15379&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Gallery ordering is being changed to local capture time, so photos stay on the day they were taken even across timezone changes (&lt;a href="https://github.com/ente/ente/pull/15360"&gt;#15360&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;A resumable int8 face-vector index is being added to speed up future face clustering (&lt;a href="https://github.com/ente/ente/pull/15358"&gt;#15358&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;Other open work covers resurfacing shared Locker collection contents (&lt;a href="https://github.com/ente/ente/pull/15376"&gt;#15376&lt;/a&gt;), shared web dev-settings login controls (&lt;a href="https://github.com/ente/ente/pull/15343"&gt;#15343&lt;/a&gt;), avoiding nested desktop export folders (&lt;a href="https://github.com/ente/ente/pull/15341"&gt;#15341&lt;/a&gt;), and restoring singular Photobook branding (&lt;a href="https://github.com/ente/ente/pull/15373"&gt;#15373&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 08, 2026 - 32 shipped, 10 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -691,26 +717,6 @@
 &lt;h3&gt;In progress&lt;/h3&gt;
 &lt;ul&gt;
   &lt;li&gt;&lt;strong&gt;Photos mobile for iOS:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14488"&gt;Picture-in-Picture support for videos&lt;/a&gt; adds a new video-player option to continue playback while viewing other apps or after closing the viewer. Playback preserves the current position, mute state, speed, and loop setting, and stops when the user logs out.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 08, 2026 - 3 shipped, 2 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-08</guid>
-      <pubDate>Sun, 08 Nov 2026 12:54:12 +0000</pubDate>
-      <description>&lt;p&gt;Today’s shipped work focuses on reliability and consistency: the web app now shares collection-sort logic safely, while the server better handles interrupted database reads. In progress, web dependency updates and an Android Auth visual fix are being prepared.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14478"&gt;Collection sorting hooks consolidated&lt;/a&gt;. Gallery and album selection now share sort-preference logic while retaining their separate settings, defaults, and validation. Expanded end-to-end coverage also protects all six sort orders.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Server:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14471"&gt;Database failures and incomplete reads are handled safely&lt;/a&gt;. Interrupted reads can no longer be silently treated as complete during authorization, passkey lookup, access resets, deletion, session, or file-data workflows, reducing the risk of skipped security and cleanup operations.&lt;/li&gt;
-  &lt;li&gt;Web maintenance also removed an unused direct dependency in &lt;a href="https://github.com/ente/ente/pull/14477"&gt;PR #14477&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Web:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14480"&gt;Selected patch dependencies are being updated&lt;/a&gt; across web workspaces, along with the npm lockfile. Most application tests pass; some failures are currently blocked by missing generated Photos/Space WASM and a timed-out wasm-pack download.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Auth for Android:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14475"&gt;Secure recent-app thumbnails are being visually corrected&lt;/a&gt;. On Android 13 and newer, the task background and status bar will match the white app background, while existing screenshot protection remains unchanged.&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
