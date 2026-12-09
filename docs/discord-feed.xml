@@ -4,7 +4,23 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Tue, 08 Dec 2026 18:57:17 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 21:33:17 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 09, 2026 - 35 messages in 3 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 21:33:17 +0000</pubDate>
+      <description>&lt;p&gt;Ente Community saw moderate activity, led by discussion in &lt;strong&gt;#photos&lt;/strong&gt; with 33 messages from 12 participants. Conversations focused on photo books, Rewind behavior, and album organization, with a few support questions and links shared.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;Members compared Ente’s layflat photo-book pricing and paper quality with local printers and major retailers, including questions about customs fees and regional costs. Other discussions covered Rewind updates and missing photos, Ente Cast displaying unexpected images, and hiding albums; the &lt;a href="https://ente.com/help/photos/features/albums-and-organization/archive#archive-album"&gt;album archiving help page&lt;/a&gt; was shared.&lt;/p&gt;
+
+&lt;h3&gt;#locker&lt;/h3&gt;
+&lt;p&gt;A brief product update noted that sorting by name is not yet supported but is planned.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;A single link was shared to a CNN article about AI’s impact on mathematics: &lt;a href="https://edition.cnn.com/2026/12/08/science/ai-math-disruption"&gt;CNN report&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 08, 2026 - 38 messages in 6 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -570,31 +586,6 @@
 
 &lt;h3&gt;#clicks&lt;/h3&gt;
 &lt;p&gt;Two messages shared beaches in Goa, India, and a first meme.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 07, 2026 - 89 messages in 6 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-07</guid>
-      <pubDate>Sat, 07 Nov 2026 13:26:54 +0000</pubDate>
-      <description>&lt;p&gt;Activity was concentrated in &lt;strong&gt;#ensu&lt;/strong&gt; and &lt;strong&gt;#photos&lt;/strong&gt;, with lively discussions about Ensu’s local AI models, system usage, privacy, and AI-assisted development. Smaller conversations covered Discord performance, Ente Auth, introductions, and shared attachments.&lt;/p&gt;
-
-&lt;h3&gt;#ensu&lt;/h3&gt;
-&lt;p&gt;With 37 messages from 7 participants, the channel focused on Ensu’s model selection, CPU and RAM usage, offline behavior, and whether the app can access the internet. Participants discussed its open-source code, supported models, and an advanced setting for choosing models; the model documentation was shared at &lt;a href="https://ente.com/help/ensu/how-it-works#the-model-file"&gt;ente.com/help/ensu/how-it-works&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;Thirty messages from 12 participants covered Proton and Tuta’s use of AI-generated code, the role of open-source auditing, Ente’s client-side encryption, and support guidance. A related article was shared at &lt;a href="https://pivot-to-ai.com/2026/10/30/proton-mail-goes-full-ai-slop-tuta-starts-going-slop/"&gt;pivot-to-ai.com&lt;/a&gt;; another discussion concerned a reported 10 GB storage decrease and export behavior.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;Sixteen messages from 8 participants discussed Discord’s desktop and web-app performance, possible replacement technologies including GPUI and WebAssembly, and the future of modded clients. A question about an API for &lt;a href="https://qr.ente.com/"&gt;qr.ente.com&lt;/a&gt; received a suggestion to generate QR codes offline with an open-source library.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;Three messages covered moving from Google Authenticator to Ente Auth and a recent update that can import Google Authenticator screenshots directly without using the camera.&lt;/p&gt;
-
-&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
-&lt;p&gt;Two messages included a new introduction from a high school student interested in design and systems development.&lt;/p&gt;
-
-&lt;h3&gt;#clicks&lt;/h3&gt;
-&lt;p&gt;One participant shared three attachments.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
