@@ -4,7 +4,34 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Wed, 09 Dec 2026 20:08:09 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 22:05:47 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 10, 2026 - 27 shipped, 4 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 22:05:47 +0000</pubDate>
+      <description>&lt;p&gt;Photos saw a broad set of usability and performance improvements, including more consistent date sorting, smoother Memories scrolling, and clearer Photobook workflows. Several backend and platform changes also improved reliability, while new work focuses on backup visibility, localization, and safer email-code resends.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Ente Photos:&lt;/strong&gt; The mobile gallery and related views now consistently use each photo’s local capture time, so photos stay on the correct day even when the device’s time zone changes (&lt;a href="https://github.com/ente/ente/pull/15360"&gt;#15360&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15402"&gt;#15402&lt;/a&gt;). Public album links also honor oldest-first sorting (&lt;a href="https://github.com/ente/ente/pull/15404"&gt;#15404&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Performance and reliability:&lt;/strong&gt; Memories no longer repeatedly reload thumbnails during people updates, reducing work that could cause scrolling jank (&lt;a href="https://github.com/ente/ente/pull/15403"&gt;#15403&lt;/a&gt;). Photos can also start when recovery-key data is missing, fixing a launch regression (&lt;a href="https://github.com/ente/ente/pull/15398"&gt;#15398&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos features:&lt;/strong&gt; Places and location search results can open a map focused on that place’s photos (&lt;a href="https://github.com/ente/ente/pull/15400"&gt;#15400&lt;/a&gt;). Image-editor text now defaults to black on white and avoids clashing text/background colors (&lt;a href="https://github.com/ente/ente/pull/15390"&gt;#15390&lt;/a&gt;). The full-screen “What’s new” story gives upgrades a five-slide release preview (&lt;a href="https://github.com/ente/ente/pull/15379"&gt;#15379&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photobook:&lt;/strong&gt; Import now skips unsupported formats with clearer feedback, while editing guidance directs users to the desktop web editor (&lt;a href="https://github.com/ente/ente/pull/15405"&gt;#15405&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15408"&gt;#15408&lt;/a&gt;). The FAQ and download label now better explain how to obtain a print-ready PDF (&lt;a href="https://github.com/ente/ente/pull/15386"&gt;#15386&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15384"&gt;#15384&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Server and platform:&lt;/strong&gt; Trash metadata cleanup can process work faster, and replication workers no longer pause hot-storage uploads after Scaleway-only errors (&lt;a href="https://github.com/ente/ente/pull/15395"&gt;#15395&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15389"&gt;#15389&lt;/a&gt;). Welcome-email support for Photos, Auth, and Locker is prepared but not yet connected to signup sends (&lt;a href="https://github.com/ente/ente/pull/15399"&gt;#15399&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;Other shipped work includes shared OCR infrastructure for future Locker reuse (&lt;a href="https://github.com/ente/ente/pull/15388"&gt;#15388&lt;/a&gt;) and the underlying face-index and neighbor-graph work for Photos clustering (&lt;a href="https://github.com/ente/ente/pull/15358"&gt;#15358&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15392"&gt;#15392&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Backup visibility:&lt;/strong&gt; Photos is adding live backup status, including thumbnail, paused, and completed states, directly to the mobile app bar (&lt;a href="https://github.com/ente/ente/pull/15409"&gt;#15409&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Locker:&lt;/strong&gt; Catalan localization is being enabled, with translations covering 96.56% of referenced app strings (&lt;a href="https://github.com/ente/ente/pull/15406"&gt;#15406&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Web sign-in:&lt;/strong&gt; Photos, Auth, and Locker will show a 30-second countdown before email verification codes can be resent, retain entered digits, and surface rate-limit errors in place (&lt;a href="https://github.com/ente/ente/pull/15394"&gt;#15394&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;Photos is also preparing to delete cached thumbnails from disk when users sign out (&lt;a href="https://github.com/ente/ente/pull/15393"&gt;#15393&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 09, 2026 - 35 shipped, 7 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -700,23 +727,6 @@
   &lt;li&gt;&lt;strong&gt;Photos / mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14495"&gt;Fix deselecting photos in device Trash&lt;/a&gt; fixes selection handling for locally identified files, so photos in the Device tab of Trash can be selected and deselected normally.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Photos / web:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14494"&gt;Fix reset shift key selection state on window blur&lt;/a&gt; prevents range selection from getting stuck after switching tabs or windows while holding Shift.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Photos / Rewind:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14493"&gt;Keep Rewind spots together at the date line&lt;/a&gt; improves clustering for photos near the International Date Line, keeping locations on either side of the longitude boundary together.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 09, 2026 - 1 shipped, 1 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 15:28:21 +0000</pubDate>
-      <description>&lt;p&gt;Today’s activity included a usability fix for Photos on the web and an upcoming mobile video feature for iOS. The shipped change makes browser history behave correctly when moving between albums, while Picture-in-Picture is being prepared for Photos videos.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14483"&gt;Album navigation now works correctly with browser Back and Forward&lt;/a&gt;. Returning to a previous album updates both the URL and the selected album without disrupting browser history.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Photos mobile for iOS:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14488"&gt;Picture-in-Picture support for videos&lt;/a&gt; adds a new video-player option to continue playback while viewing other apps or after closing the viewer. Playback preserves the current position, mute state, speed, and loop setting, and stops when the user logs out.&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
