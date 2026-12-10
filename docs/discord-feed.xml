@@ -4,7 +4,20 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Wed, 09 Dec 2026 21:33:17 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:21:47 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 10, 2026 - 11 messages in 2 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 23:21:47 +0000</pubDate>
+      <description>&lt;p&gt;Activity was light over the past day, with most discussion in &lt;strong&gt;#photos&lt;/strong&gt;. Members exchanged ideas about AI-assisted photo organization and the locally hosted Photobook project, while one new member introduced themselves.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;Ten messages from five participants covered using AI or Claude Code to curate large photo libraries, interpret timestamps, and correct scan orientations. The channel also discussed no-account limitations around archiving and hiding, plus the locally hosted Photobook option; the former &lt;a href="https://github.com/ente-toys/photobook"&gt;Photobook repository&lt;/a&gt; has moved into Ente’s monorepo, while local use remains possible.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;One new member, Muhin from Bangladesh, introduced themselves and mentioned using Ente Auth.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 09, 2026 - 35 messages in 3 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -561,31 +574,6 @@
 
 &lt;h3&gt;#memes&lt;/h3&gt;
 &lt;p&gt;One meme video was shared: &lt;a href="https://www.tnktok.com/@evaneatscake/video/7705815061536886047"&gt;view the link&lt;/a&gt;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 08, 2026 - 195 messages in 6 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-08</guid>
-      <pubDate>Sun, 08 Nov 2026 13:46:33 +0000</pubDate>
-      <description>&lt;p&gt;The server saw its heaviest activity in &lt;strong&gt;#off-topic&lt;/strong&gt;, driven by an extended debate about corporate culture, Proton, Google, and community reactions. &lt;strong&gt;#photos&lt;/strong&gt; also had active troubleshooting and feature discussions, while the remaining channels were relatively quiet.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;With 174 messages from 8 participants, the channel hosted a lengthy discussion about whether recent reactions to company behavior were justified, including references to Proton, Google, de-Googling communities, and personal standards. A possible Black Friday storage promotion was also mentioned.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;Ten messages from 7 participants covered desktop uploads, folder and subfolder handling, duplicate files and SHA256 checksums, HDR support on Google Pixel, iPhone Duo support, and an iOS collaborative-album upload issue involving a disabled confirmation button.&lt;/p&gt;
-
-&lt;h3&gt;#memes&lt;/h3&gt;
-&lt;p&gt;Five messages from 2 participants included an attachment, reactions, and discussion of a first meme.&lt;/p&gt;
-
-&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
-&lt;p&gt;Two participants exchanged brief greetings.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;A participant posted a greeting and a duck-themed emoji.&lt;/p&gt;
-
-&lt;h3&gt;#clicks&lt;/h3&gt;
-&lt;p&gt;Two messages shared beaches in Goa, India, and a first meme.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
