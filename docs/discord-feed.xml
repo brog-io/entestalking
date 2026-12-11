@@ -4,7 +4,23 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Thu, 10 Dec 2026 23:21:47 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 23:50:46 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 11, 2026 - 28 messages in 3 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 23:50:46 +0000</pubDate>
+      <description>&lt;p&gt;The Ente Community saw 27 messages across two active channels, with most discussion focused on Ente Photos. Members discussed encryption, album organization, support response times, product updates, and recent Ente announcements.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;With 25 messages from 12 participants, this was the busiest channel. Topics included post-quantum encryption for sharing, with more details in the &lt;a href="https://ente.com/blog/first-steps-to-post-quantum/"&gt;Ente post-quantum encryption update&lt;/a&gt;; nested album requests and workarounds; support response times; and update frequency, described as roughly every two weeks. Members also praised the Ente Photos Rewind and the recently refreshed ente.com landing page.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Two brief messages covered an impending close outcome and jokingly uploading a 40-million-image album to Ente.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;One member introduced themselves using a pseudonym and mentioned enjoying movies and reading while raising privacy concerns about sharing names and countries.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 10, 2026 - 11 messages in 2 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -552,28 +568,6 @@
 
 &lt;h3&gt;#memes&lt;/h3&gt;
 &lt;p&gt;Two participants shared one attachment each.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 09, 2026 - 24 messages in 5 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-09</guid>
-      <pubDate>Mon, 09 Nov 2026 16:46:04 +0000</pubDate>
-      <description>&lt;p&gt;The Ente Community saw light activity across five channels, with the most discussion focused on app behavior, contributions, and an off-topic news article. There were also a few support questions and shared links.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;Eight messages from six participants covered incomplete processing percentages, the relationship between Ente and blober.io, and muting music in Memories by default. Patiph4t also shared a &lt;a href="https://github.com/ente/ente/pull/14488"&gt;pull request&lt;/a&gt; for review.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;Eight messages from three participants discussed an article about an independent investigation involving Nvidia CEO Jensen Huang, with requests for shorter summaries.&lt;/p&gt;
-
-&lt;h3&gt;#ensu&lt;/h3&gt;
-&lt;p&gt;Six messages from two participants explored Ensu’s support for voice conversation and system-wide dictation, along with local AI inference and possible AI-assisted Tauri contributions. Contributors were invited to discuss ideas by DM before starting work.&lt;/p&gt;
-
-&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
-&lt;p&gt;One participant posted a brief hello.&lt;/p&gt;
-
-&lt;h3&gt;#memes&lt;/h3&gt;
-&lt;p&gt;One meme video was shared: &lt;a href="https://www.tnktok.com/@evaneatscake/video/7705815061536886047"&gt;view the link&lt;/a&gt;.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
