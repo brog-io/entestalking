@@ -4,7 +4,23 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Fri, 11 Dec 2026 23:50:46 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 22:37:17 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 12, 2026 - 7 messages in 3 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 22:37:17 +0000</pubDate>
+      <description>&lt;p&gt;Activity was light over the past day, with seven messages across three channels and seven participants. Most discussion focused on Ente Photos usability, login issues, and feature requests.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;Five messages from five participants covered hiding album photos from the main photo feed, an “email not registered” login issue that was resolved, and usability concerns on desktop and the Duo, including resource usage, orientation, and display bars.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;A new community member introduced themselves after starting to use Ente’s apps.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;A brief joke referenced uploading a 40-million-image album to Ente.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 11, 2026 - 28 messages in 3 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -543,31 +559,6 @@
 
 &lt;h3&gt;#auth&lt;/h3&gt;
 &lt;p&gt;A member asked for a GitHub request to add the XTB icon, linking to the &lt;a href="https://companieslogo.com/xtb-sa/logo/"&gt;XTB logo&lt;/a&gt; and &lt;a href="https://xtb.com"&gt;xtb.com&lt;/a&gt;.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 10, 2026 - 27 messages in 6 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-10</guid>
-      <pubDate>Tue, 10 Nov 2026 15:09:34 +0000</pubDate>
-      <description>&lt;p&gt;Ente Community saw light activity across six channels in the past day, led by troubleshooting and product questions in &lt;strong&gt;#photos&lt;/strong&gt;. Other discussions covered Ensu development, Space storage and monetization, and a few casual exchanges.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;With 12 messages from 7 participants, discussion covered muting music in Memories, uploads stalling at 98% on self-hosted Ente, unified account access across Ente apps, multilingual search, and a settings-button issue in the new web interface.&lt;/p&gt;
-
-&lt;h3&gt;#ensu&lt;/h3&gt;
-&lt;p&gt;Five messages from 3 participants discussed voice conversation, system-wide dictation, local AI models, and possible AI-assisted Tauri contributions. A Windows user also asked how to make Ensu use a dedicated GPU instead of the CPU.&lt;/p&gt;
-
-&lt;h3&gt;#space&lt;/h3&gt;
-&lt;p&gt;Four messages from 2 participants focused on how Space may be monetized and whether its storage could eventually draw from overall Ente storage. &lt;a href="https://discord.com/channels/948937918347608085/1527659392269291640/1559270776807358589"&gt;A related Discord message was shared&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;Three messages exchanged opinions about short articles, reading habits, and the usefulness of paragraphs.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;A single message shared the &lt;a href="https://github.com/aheimowitz/ente-auth-extension"&gt;ente-auth-extension GitHub project&lt;/a&gt;, described as an independently created extension.&lt;/p&gt;
-
-&lt;h3&gt;#memes&lt;/h3&gt;
-&lt;p&gt;Two participants shared one attachment each.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
