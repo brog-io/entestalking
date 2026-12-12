@@ -4,7 +4,27 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Fri, 11 Dec 2026 22:58:30 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 21:43:20 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 12, 2026 - 1 shipped, 4 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 21:43:20 +0000</pubDate>
+      <description>&lt;p&gt;Today’s activity includes a small Ente Auth customization shipped, while four Photos improvements are in progress across mobile, web, Rust, and the CLI. The upcoming work focuses on more consistent search, metadata calculations, and reliable uploads.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Ente Auth:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15437"&gt;Added a PiKVM icon&lt;/a&gt; to the app’s custom icon catalog, with light- and dark-mode support.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile and CLI:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15443"&gt;Share calendar search ranges&lt;/a&gt; through Rust, keeping date searches consistent across platforms. This includes searches such as leap days, month ranges, and calendar searches combined with text.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15441"&gt;Make file hashing read the complete stream&lt;/a&gt; instead of relying on an earlier cached file size. This should improve uploads from on-demand cloud filesystems that change size while being materialized.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15439"&gt;Share the album-name filter for Memories and Rewind&lt;/a&gt; through Rust, removing duplicated filtering logic while preserving existing matching behavior.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile and CLI:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15438"&gt;Share megapixel calculations&lt;/a&gt; across Rust, mobile, and the CLI so photo dimensions are calculated consistently without changing the CLI’s JSON format.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 11, 2026 - 12 shipped, 7 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -712,29 +732,6 @@
   &lt;li&gt;&lt;strong&gt;Photos:&lt;/strong&gt; Improved trip naming and exclusion of home photos from trips abroad in &lt;a href="https://github.com/ente/ente/pull/14556"&gt;this trip-detection update&lt;/a&gt;; a faster, more polished old-photo review in &lt;a href="https://github.com/ente/ente/pull/14555"&gt;this review update&lt;/a&gt;; and richer Rewind cards in &lt;a href="https://github.com/ente/ente/pull/14546"&gt;the Rewind ritual work&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;People and accessibility:&lt;/strong&gt; Loading placeholders for People are proposed in &lt;a href="https://github.com/ente/ente/pull/14554"&gt;this web update&lt;/a&gt;, while &lt;a href="https://github.com/ente/ente/pull/14545"&gt;mobile screen-reader improvements&lt;/a&gt; add clearer button and search semantics.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Social and platform work:&lt;/strong&gt; Mutual-friend suggestions are proposed in &lt;a href="https://github.com/ente/ente/pull/14549"&gt;this Space update&lt;/a&gt;. Shared location-radius logic across mobile, web, CLI, and Rust is being consolidated in &lt;a href="https://github.com/ente/ente/pull/14540"&gt;this cross-platform change&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 11, 2026 - 16 shipped, 9 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-11</guid>
-      <pubDate>Wed, 11 Nov 2026 13:43:07 +0000</pubDate>
-      <description>&lt;p&gt;Today’s changes focused on polishing Ente Photos, especially Rewind, gallery selection, and Android interaction reliability. Server-side indexing and restore improvements also make large operations faster and more resilient.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Photos and Rewind:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14518"&gt;Rewind is now prepared before opening&lt;/a&gt;, removing its loading screen and improving face crops by using original files. Cached Rewind also respects hidden-person exclusions (&lt;a href="https://github.com/ente/ente/pull/14503"&gt;#14503&lt;/a&gt;) and correctly groups locations around the International Date Line (&lt;a href="https://github.com/ente/ente/pull/14493"&gt;#14493&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Safer gallery actions:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14516"&gt;Selecting more than 100 photos now requires confirmation&lt;/a&gt;, helping prevent accidental bulk selections.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Mobile fixes:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14515"&gt;Pending uploads no longer appear twice&lt;/a&gt; in deduplicated views, person-name suggestions open merge confirmation correctly (&lt;a href="https://github.com/ente/ente/pull/14502"&gt;#14502&lt;/a&gt;), and photos in Device Trash can be deselected (&lt;a href="https://github.com/ente/ente/pull/14495"&gt;#14495&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Web Photos:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14521"&gt;The Space tab is now Home&lt;/a&gt;, with a longer visible confirmation after private replies. Upload, download, and other notifications now share a bottom-right stack instead of obscuring controls (&lt;a href="https://github.com/ente/ente/pull/14500"&gt;#14500&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Reliability and performance:&lt;/strong&gt; Android Mali devices now skip unstable WebGPU indexing in favor of XNNPACK (&lt;a href="https://github.com/ente/ente/pull/14517"&gt;#14517&lt;/a&gt;), while WebGPU quarantine is now device-wide (&lt;a href="https://github.com/ente/ente/pull/14512"&gt;#14512&lt;/a&gt;). Server restore ownership checks now use one batch query, substantially reducing database work for large restores (&lt;a href="https://github.com/ente/ente/pull/14408"&gt;#14408&lt;/a&gt;), with additional lookup indexes added in &lt;a href="https://github.com/ente/ente/pull/14513"&gt;#14513&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Upcoming Rewind polish:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14522"&gt;Stricter ranking cards, improved place rules, photo zoom, and interactive photo strips&lt;/a&gt; are under review.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos usability:&lt;/strong&gt; A responsive selection toolbar (&lt;a href="https://github.com/ente/ente/pull/14505"&gt;#14505&lt;/a&gt;), smoother left-menu opening (&lt;a href="https://github.com/ente/ente/pull/14499"&gt;#14499&lt;/a&gt;), gesture-navigation fixes (&lt;a href="https://github.com/ente/ente/pull/14498"&gt;#14498&lt;/a&gt;), and faster local-photo viewer loading (&lt;a href="https://github.com/ente/ente/pull/14497"&gt;#14497&lt;/a&gt;) are in progress.&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Other work:&lt;/strong&gt; Server replication recovery is being hardened (&lt;a href="https://github.com/ente/ente/pull/14520"&gt;#14520&lt;/a&gt;), stale local ML records can be cleared safely (&lt;a href="https://github.com/ente/ente/pull/14519"&gt;#14519&lt;/a&gt;), Play Store subscription replacements are being corrected (&lt;a href="https://github.com/ente/ente/pull/14507"&gt;#14507&lt;/a&gt;), and Ente Auth is adding a Hustix Macro icon (&lt;a href="https://github.com/ente/ente/pull/14501"&gt;#14501&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
