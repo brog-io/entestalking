@@ -4,7 +4,26 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Sat, 12 Dec 2026 21:43:20 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 21:00:09 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 13, 2026 - 2 shipped, 2 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 21:00:09 +0000</pubDate>
+      <description>&lt;p&gt;Today’s shipped work improves photobook import visibility and photo organization on the web, while Ente Auth gains recognition for three more services. In progress, shared calendar-search logic is being prepared across Photos and the CLI, alongside additional location-validation tests.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photobook / Web:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15444"&gt;Show failed filenames and sort photos by capture date&lt;/a&gt; lists skipped or failed photos by filename, lets users remove unusable images or contact support, and improves the import flow by sorting photos by capture date and jumping to the first newly imported photo.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Ente Auth:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15236"&gt;Add Grok Build (Cursor), Sync.com and Telnyx icons&lt;/a&gt; adds recognizable custom icons and issuer aliases for these services.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos / Mobile / Rust / CLI:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15443"&gt;Share calendar search ranges&lt;/a&gt; centralizes date-range calculations in shared Rust code. This would align mobile and CLI calendar searches, including leap-day queries and searches such as March 2024 photos matching “beach.”&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Location:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15445"&gt;Cover coordinate validation boundaries&lt;/a&gt; adds unit tests for valid geographic limits, out-of-range coordinates, and non-finite values such as NaN and infinity.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 12, 2026 - 1 shipped, 4 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -707,31 +726,6 @@
 &lt;li&gt;iOS video downloads will preserve capture dates and avoid duplicate saves when tapped repeatedly (&lt;a href="https://github.com/ente/ente/pull/14583"&gt;#14583&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;Photos selection sheets are being polished during expansion, and sharing will refresh participant details when opened (&lt;a href="https://github.com/ente/ente/pull/14580"&gt;#14580&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14572"&gt;#14572&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;Server work is preparing free-user upload limits, automatic B2/Wasabi hot-storage failover, and historical replication cleanup (&lt;a href="https://github.com/ente/ente/pull/14585"&gt;#14585&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14566"&gt;#14566&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14567"&gt;#14567&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 12, 2026 - 24 shipped, 11 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-12</guid>
-      <pubDate>Thu, 12 Nov 2026 14:46:14 +0000</pubDate>
-      <description>&lt;p&gt;Ente shipped several Photos improvements today, especially around people-based discovery, mobile upload and editing reliability, and Rewind. Desktop, server, documentation, and infrastructure work also landed, while new work is underway for smarter trips, accessibility, and social suggestions.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; People views now support combining multiple people and browsing beyond the quick-filter row through a new picker dialog: &lt;a href="https://github.com/ente/ente/pull/14551"&gt;multi-person filters&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/14557"&gt;the people picker&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Upload-related viewer actions now refresh after uploads and sync, manual video-backup requests are honored, and missing originals can be recovered for editing: &lt;a href="https://github.com/ente/ente/pull/14543"&gt;viewer toolbar refresh&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14531"&gt;restore upload action&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14529"&gt;manual video backup&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/14530"&gt;editing recovery&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Memories can now be shared as portrait videos with motion, transitions, and optional music via &lt;a href="https://github.com/ente/ente/pull/14469"&gt;Share as video&lt;/a&gt;. Rewind also received interaction and card-content polish in &lt;a href="https://github.com/ente/ente/pull/14522"&gt;the latest update&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos performance and reliability:&lt;/strong&gt; Rust ML vector graphs are built at the end of runs instead of on every write, improving embedding-import performance in &lt;a href="https://github.com/ente/ente/pull/14467"&gt;the vecdb update&lt;/a&gt;. Safer ICC parsing landed in &lt;a href="https://github.com/ente/ente/pull/14547"&gt;the profile limits change&lt;/a&gt;, and stale local ML references are cleaned up by &lt;a href="https://github.com/ente/ente/pull/14519"&gt;this Android fix&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Desktop:&lt;/strong&gt; Photos now uses Electron’s protocol handler for development and packaged builds in &lt;a href="https://github.com/ente/ente/pull/14542"&gt;the protocol migration&lt;/a&gt;, while &lt;a href="https://github.com/ente/ente/pull/14527"&gt;model checksum verification&lt;/a&gt; prevents reuse of corrupt migrated models.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Space and access:&lt;/strong&gt; Draft photos remain usable until posting in &lt;a href="https://github.com/ente/ente/pull/14535"&gt;the draft-preview fix&lt;/a&gt;, the Space tab is now called Home in &lt;a href="https://github.com/ente/ente/pull/14521"&gt;the navigation update&lt;/a&gt;, and legacy desktop PIN unlock returns in &lt;a href="https://github.com/ente/ente/pull/14538"&gt;the compatibility fix&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Other:&lt;/strong&gt; Server replication recovery was strengthened in &lt;a href="https://github.com/ente/ente/pull/14520"&gt;this requeue fix&lt;/a&gt;. Updated support guidance shipped in &lt;a href="https://github.com/ente/ente/pull/14534"&gt;the Photos FAQ update&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Photos:&lt;/strong&gt; Improved trip naming and exclusion of home photos from trips abroad in &lt;a href="https://github.com/ente/ente/pull/14556"&gt;this trip-detection update&lt;/a&gt;; a faster, more polished old-photo review in &lt;a href="https://github.com/ente/ente/pull/14555"&gt;this review update&lt;/a&gt;; and richer Rewind cards in &lt;a href="https://github.com/ente/ente/pull/14546"&gt;the Rewind ritual work&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;People and accessibility:&lt;/strong&gt; Loading placeholders for People are proposed in &lt;a href="https://github.com/ente/ente/pull/14554"&gt;this web update&lt;/a&gt;, while &lt;a href="https://github.com/ente/ente/pull/14545"&gt;mobile screen-reader improvements&lt;/a&gt; add clearer button and search semantics.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Social and platform work:&lt;/strong&gt; Mutual-friend suggestions are proposed in &lt;a href="https://github.com/ente/ente/pull/14549"&gt;this Space update&lt;/a&gt;. Shared location-radius logic across mobile, web, CLI, and Rust is being consolidated in &lt;a href="https://github.com/ente/ente/pull/14540"&gt;this cross-platform change&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
