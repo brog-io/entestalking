@@ -4,7 +4,33 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Sun, 13 Dec 2026 21:00:09 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 00:49:57 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 15, 2026 - 36 shipped, 7 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 00:49:57 +0000</pubDate>
+      <description>&lt;p&gt;Ente shipped a broad set of usability improvements across Auth and Photos, alongside faster on-device ML processing and stronger storage and upload safeguards. Several new sharing, navigation, and branding updates are now in progress.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Ente Auth:&lt;/strong&gt; A refreshed mobile and desktop experience adds updated layouts, issuer icons, light/dark themes, tag reordering, and searchable “Untagged” accounts in &lt;a href="https://github.com/ente/ente/pull/15484"&gt;#15484&lt;/a&gt;. iOS 18 users can also fill verification codes through AutoFill via &lt;a href="https://github.com/ente/ente/pull/15461"&gt;#15461&lt;/a&gt;. macOS gets a dark app icon, while unsupported icon switching is hidden in &lt;a href="https://github.com/ente/ente/pull/15458"&gt;#15458&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Ente Photos:&lt;/strong&gt; Memory selection now spreads picks across the full time range and avoids near-duplicate burst photos (&lt;a href="https://github.com/ente/ente/pull/15465"&gt;#15465&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15467"&gt;#15467&lt;/a&gt;). Home Memories are capped at 20 items on mobile and in the CLI (&lt;a href="https://github.com/ente/ente/pull/15430"&gt;#15430&lt;/a&gt;), and reminders now respect notification permissions (&lt;a href="https://github.com/ente/ente/pull/15459"&gt;#15459&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;Photos fixes include correct Backup status navigation, improved Large files back behavior, and safer uploads into shared albums while backup is running (&lt;a href="https://github.com/ente/ente/pull/15474"&gt;#15474&lt;/a&gt;). Uploads now account for remaining family storage (&lt;a href="https://github.com/ente/ente/pull/15455"&gt;#15455&lt;/a&gt;), and cached thumbnails are removed on sign-out (&lt;a href="https://github.com/ente/ente/pull/15393"&gt;#15393&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Locker:&lt;/strong&gt; Internal users can select and copy recognized text from images and PDFs, with on-device OCR and offline model caching (&lt;a href="https://github.com/ente/ente/pull/15468"&gt;#15468&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Performance and reliability:&lt;/strong&gt; Photos ML indexing now overlaps decoding and inference, reuses image buffers, and stays busy across chunk boundaries (&lt;a href="https://github.com/ente/ente/pull/15457"&gt;#15457&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15475"&gt;#15475&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15472"&gt;#15472&lt;/a&gt;). HEIC decoding now handles 10/12-bit and HDR images more correctly (&lt;a href="https://github.com/ente/ente/pull/15476"&gt;#15476&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;Other shipped work includes web family-storage display (&lt;a href="https://github.com/ente/ente/pull/15469"&gt;#15469&lt;/a&gt;), CLI referral status (&lt;a href="https://github.com/ente/ente/pull/15471"&gt;#15471&lt;/a&gt;), shared calendar and megapixel calculations (&lt;a href="https://github.com/ente/ente/pull/15443"&gt;#15443&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15438"&gt;#15438&lt;/a&gt;), and hot-storage failover between B2 and Wasabi (&lt;a href="https://github.com/ente/ente/pull/14566"&gt;#14566&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;Photos is adding swipe navigation between items directly from the Details sheet (&lt;a href="https://github.com/ente/ente/pull/15487"&gt;#15487&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;Then &amp;amp; now and Year in a Flash are getting shareable memory links (&lt;a href="https://github.com/ente/ente/pull/15479"&gt;#15479&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;A new Photos sharing menu will support removing metadata or sending smaller copies (&lt;a href="https://github.com/ente/ente/pull/15477"&gt;#15477&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;Upcoming Auth work adds more issuer icons (&lt;a href="https://github.com/ente/ente/pull/15485"&gt;#15485&lt;/a&gt;) and refreshes the Photos, Auth, and Locker launcher icons to the new “e” design (&lt;a href="https://github.com/ente/ente/pull/15480"&gt;#15480&lt;/a&gt;).&lt;/li&gt;
+  &lt;li&gt;Android packaging for the LiteRT runtime and GPU libraries is underway (&lt;a href="https://github.com/ente/ente/pull/15453"&gt;#15453&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 13, 2026 - 2 shipped, 2 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -700,32 +726,6 @@
 &lt;li&gt;&lt;strong&gt;Android navigation:&lt;/strong&gt; Work is underway to prevent system back, home, and app-switch gestures from also triggering Photos swipes (&lt;a href="https://github.com/ente/ente/pull/14594"&gt;#14594&lt;/a&gt;), and to open the left menu without bouncing the home grid (&lt;a href="https://github.com/ente/ente/pull/14593"&gt;#14593&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;People cover photos would be restored more reliably after sign-in, with retryable errors for failed updates (&lt;a href="https://github.com/ente/ente/pull/14591"&gt;#14591&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;Auth may add a PetriScan icon, while the server proposes tighter rate limits for small upload URLs used by free accounts (&lt;a href="https://github.com/ente/ente/pull/14588"&gt;#14588&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14585"&gt;#14585&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 13, 2026 - 25 shipped, 7 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-13</guid>
-      <pubDate>Fri, 13 Nov 2026 14:05:13 +0000</pubDate>
-      <description>&lt;p&gt;A busy day for Ente Photos, with improvements across accessibility, editing, Rewind, People, sharing, backups, and desktop uploads. Server work also strengthened upload controls and storage replication, while several upcoming Photos and infrastructure features are in progress.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Cropping now preserves the original aspect ratio and restores crop history correctly when reopening an edit (&lt;a href="https://github.com/ente/ente/pull/14581"&gt;#14581&lt;/a&gt;). Backup can continue on networks reported as both Wi‑Fi and mobile data, while still respecting cellular-only settings (&lt;a href="https://github.com/ente/ente/pull/14559"&gt;#14559&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Rewind and memories:&lt;/strong&gt; Rewind cards now show more photos and refreshed wording, including improved shared-card language (&lt;a href="https://github.com/ente/ente/pull/14546"&gt;#14546&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14574"&gt;#14574&lt;/a&gt;). Trip memories have better names, avoid including photos from home in overseas trips, and no longer leave empty slots between updates (&lt;a href="https://github.com/ente/ente/pull/14556"&gt;#14556&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14575"&gt;#14575&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; People views now offer a dialog to filter by additional people and show loading placeholders during the first sync (&lt;a href="https://github.com/ente/ente/pull/14557"&gt;#14557&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14554"&gt;#14554&lt;/a&gt;). Selection controls adapt to narrow windows, and shift-selection no longer remains stuck after switching tabs (&lt;a href="https://github.com/ente/ente/pull/14505"&gt;#14505&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14494"&gt;#14494&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Accessibility:&lt;/strong&gt; Mobile screen readers now get clearer button, search, overflow, and icon semantics (&lt;a href="https://github.com/ente/ente/pull/14545"&gt;#14545&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14582"&gt;#14582&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Desktop and Auth:&lt;/strong&gt; Watched folders no longer cancel an active manual upload (&lt;a href="https://github.com/ente/ente/pull/13410"&gt;#13410&lt;/a&gt;), while Auth adds TDSB, UFile, and Hustix Macro issuer icons (&lt;a href="https://github.com/ente/ente/pull/14568"&gt;#14568&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14501"&gt;#14501&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Server:&lt;/strong&gt; Upload URL issuance is now limited and expired multipart uploads can be recovered (&lt;a href="https://github.com/ente/ente/pull/14579"&gt;#14579&lt;/a&gt;); completed replication-copy records are cleaned up safely (&lt;a href="https://github.com/ente/ente/pull/14552"&gt;#14552&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Documentation added updated Auth, Photos, and self-hosting FAQs plus mobile screenshots across Photos help pages (&lt;a href="https://github.com/ente/ente/pull/14571"&gt;#14571&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14539"&gt;#14539&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Upcoming photobooks:&lt;/strong&gt; Print ordering is being wired through Shopify and Prodigi, including PDF delivery and shipment tracking (&lt;a href="https://github.com/ente/ente/pull/14577"&gt;#14577&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;iOS video downloads will preserve capture dates and avoid duplicate saves when tapped repeatedly (&lt;a href="https://github.com/ente/ente/pull/14583"&gt;#14583&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Photos selection sheets are being polished during expansion, and sharing will refresh participant details when opened (&lt;a href="https://github.com/ente/ente/pull/14580"&gt;#14580&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14572"&gt;#14572&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Server work is preparing free-user upload limits, automatic B2/Wasabi hot-storage failover, and historical replication cleanup (&lt;a href="https://github.com/ente/ente/pull/14585"&gt;#14585&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14566"&gt;#14566&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14567"&gt;#14567&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
