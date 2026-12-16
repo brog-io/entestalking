@@ -4,7 +4,30 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Tue, 15 Dec 2026 00:49:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 01:59:00 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 16, 2026 - 29 shipped, 14 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 01:59:00 +0000</pubDate>
+      <description>&lt;p&gt;Today’s changes strengthen Ente’s security and account plumbing while delivering several Photos and Auth usability improvements. Work in progress includes photobooks, a browser extension, clearer backup status, and faster Android indexing experiments.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Photos:&lt;/strong&gt; Web and desktop users can now use guest-upload approval without an internal-user restriction; existing permissions and server checks still apply (&lt;a href="https://github.com/ente/ente/pull/15522"&gt;#15522&lt;/a&gt;). Cleanup screens also have Back buttons (&lt;a href="https://github.com/ente/ente/pull/15518"&gt;#15518&lt;/a&gt;), and the details sheet can be swiped between files while reviewing metadata and faces (&lt;a href="https://github.com/ente/ente/pull/15491"&gt;#15491&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photos memories:&lt;/strong&gt; Then &amp;amp; now and Year in a flash can now create shareable memory links (&lt;a href="https://github.com/ente/ente/pull/15479"&gt;#15479&lt;/a&gt;). Archived albums no longer generate activity notifications (&lt;a href="https://github.com/ente/ente/pull/15490"&gt;#15490&lt;/a&gt;), and notification taps reliably open the intended memory on iOS (&lt;a href="https://github.com/ente/ente/pull/15513"&gt;#15513&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; iOS AutoFill suggestions can be assigned to specific websites, reducing incorrect matches (&lt;a href="https://github.com/ente/ente/pull/15504"&gt;#15504&lt;/a&gt;); public-suffix handling and CLI website filtering make matching stricter (&lt;a href="https://github.com/ente/ente/pull/15516"&gt;#15516&lt;/a&gt;). The code list also gains a fading scrollbar (&lt;a href="https://github.com/ente/ente/pull/15488"&gt;#15488&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Spaces:&lt;/strong&gt; Posts and messages now use post-quantum keys (&lt;a href="https://github.com/ente/ente/pull/15492"&gt;#15492&lt;/a&gt;), with follow-up safeguards limiting key versions and clearly handling friends who have not opened Space yet (&lt;a href="https://github.com/ente/ente/pull/15521"&gt;#15521&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mobile and platform foundations:&lt;/strong&gt; Photos, Auth, and Locker now fetch account details through shared Rust code (&lt;a href="https://github.com/ente/ente/pull/15509"&gt;#15509&lt;/a&gt;). Locker adds Catalan support (&lt;a href="https://github.com/ente/ente/pull/15406"&gt;#15406&lt;/a&gt;), and the Photos, Auth, and Locker icons adopt the new design (&lt;a href="https://github.com/ente/ente/pull/15480"&gt;#15480&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Photos:&lt;/strong&gt; Photobooks can be created from personal or shared albums with an animated preview and editor handoff (&lt;a href="https://github.com/ente/ente/pull/15520"&gt;#15520&lt;/a&gt;). A redesigned app-bar backup indicator will show progress, the latest backed-up photo, and stopped-sync status (&lt;a href="https://github.com/ente/ente/pull/15523"&gt;#15523&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; A read-only Chrome/Edge extension will let users search and copy codes from the toolbar (&lt;a href="https://github.com/ente/ente/pull/15515"&gt;#15515&lt;/a&gt;), while macOS 15+ AutoFill support is being added (&lt;a href="https://github.com/ente/ente/pull/15528"&gt;#15528&lt;/a&gt;).&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Performance and reliability:&lt;/strong&gt; Internal Android users may test GPU-backed LiteRT indexing (&lt;a href="https://github.com/ente/ente/pull/15519"&gt;#15519&lt;/a&gt;), and mobile album-upload reviews are moving onto shared Rust operations (&lt;a href="https://github.com/ente/ente/pull/15498"&gt;#15498&lt;/a&gt;).&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 15, 2026 - 36 shipped, 7 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -702,30 +725,6 @@
 &lt;ul&gt;
   &lt;li&gt;&lt;strong&gt;Ente Photos — imports:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14600"&gt;Parse dates after filename sequence numbers&lt;/a&gt; would recognize filenames such as &lt;strong&gt;IMG - 3613 2024-06-29.heic&lt;/strong&gt; across desktop, web, and mobile, while preserving existing date validation and source priorities.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Ensu — desktop:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14596"&gt;Distinct styling for enabled Notes and Packs toggles&lt;/a&gt; would use Ensu’s yellow accent and improve contrast in light mode without changing toggle behavior.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 14, 2026 - 11 shipped, 6 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-14</guid>
-      <pubDate>Sat, 14 Nov 2026 13:06:59 +0000</pubDate>
-      <description>&lt;p&gt;Today’s changes focus on smoother Ente Photos interactions, more reliable iOS downloads and editing, and improved Auth icon coverage. The staff portal and server also gained stronger account and upload controls, while several Photos performance fixes are now in progress.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; The selection sheet now keeps its controls visible as it expands, avoiding clipped or duplicated actions (&lt;a href="https://github.com/ente/ente/pull/14580"&gt;#14580&lt;/a&gt;). iOS video downloads preserve the Ente capture date and avoid saving duplicates when a download is tapped again (&lt;a href="https://github.com/ente/ente/pull/14583"&gt;#14583&lt;/a&gt;). Original crop mode now preserves aspect ratios and better restores editing state, including undo and redo history (&lt;a href="https://github.com/ente/ente/pull/14581"&gt;#14581&lt;/a&gt;). Old photo review reopens faster, adds a completion animation, and improves scrolling for large libraries (&lt;a href="https://github.com/ente/ente/pull/14558"&gt;#14558&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Locker mobile:&lt;/strong&gt; Search now filters by items or collections and supports selecting multiple results for existing actions (&lt;a href="https://github.com/ente/ente/pull/14592"&gt;#14592&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Accessibility:&lt;/strong&gt; Decorative HugeIcon elements no longer create empty image stops for screen readers (&lt;a href="https://github.com/ente/ente/pull/14582"&gt;#14582&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; Added recognizable icons for AIDA, TDSB, and UFile, plus a correction for the Nexo icon (&lt;a href="https://github.com/ente/ente/pull/14587"&gt;#14587&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14568"&gt;#14568&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14584"&gt;#14584&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Administration and server:&lt;/strong&gt; Staff can now suspend accounts and revoke their active sessions and device access (&lt;a href="https://github.com/ente/ente/pull/14576"&gt;#14576&lt;/a&gt;). Upload URL issuance is rate-limited and expired multipart uploads can recover (&lt;a href="https://github.com/ente/ente/pull/14579"&gt;#14579&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Photos performance:&lt;/strong&gt; A proposed viewer change would show a sharper screen-sized preview sooner while large local photos decode (&lt;a href="https://github.com/ente/ente/pull/14595"&gt;#14595&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Android navigation:&lt;/strong&gt; Work is underway to prevent system back, home, and app-switch gestures from also triggering Photos swipes (&lt;a href="https://github.com/ente/ente/pull/14594"&gt;#14594&lt;/a&gt;), and to open the left menu without bouncing the home grid (&lt;a href="https://github.com/ente/ente/pull/14593"&gt;#14593&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;People cover photos would be restored more reliably after sign-in, with retryable errors for failed updates (&lt;a href="https://github.com/ente/ente/pull/14591"&gt;#14591&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Auth may add a PetriScan icon, while the server proposes tighter rate limits for small upload URLs used by free accounts (&lt;a href="https://github.com/ente/ente/pull/14588"&gt;#14588&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14585"&gt;#14585&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
