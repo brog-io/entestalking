@@ -4,7 +4,31 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Wed, 16 Dec 2026 01:59:00 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 12:33:14 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 17, 2026 - 33 shipped, 4 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 12:33:14 +0000</pubDate>
+      <description>&lt;p&gt;Today’s shipped work focused on smoother sign-in and account security across Ente’s apps, more reliable Android photo handling, and several photobook improvements. The next wave includes a richer Memories viewer, safer export reimports, and Auth browser-extension testing.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Mobile security and sign-in:&lt;/strong&gt; Photos, Auth, and Locker now share Rust-based login and account flows, including SRP registration, two-factor recovery, passkey handling, password changes, and account details: &lt;a href="https://github.com/ente/ente/pull/15591"&gt;shared login flows&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15578"&gt;SRP registration&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15586"&gt;two-factor login&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/15597"&gt;security settings&lt;/a&gt;. This reduces duplicate requests and avoids retaining login passwords in app configuration.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ente Auth:&lt;/strong&gt; macOS 15+ can now autofill verification codes, and issuer and website icons are larger and clearer, especially in dark mode: &lt;a href="https://github.com/ente/ente/pull/15528"&gt;macOS AutoFill&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/15582"&gt;icon improvements&lt;/a&gt;. Several bundled logos were also corrected in &lt;a href="https://github.com/ente/ente/pull/15587"&gt;this cleanup&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ente Photos mobile:&lt;/strong&gt; Android uploads now fall back to the supported MediaStore API when direct file access is denied, while disappearing files, early upload failures, retry cancellations, and thumbnail failures are handled more gracefully: &lt;a href="https://github.com/ente/ente/pull/15564"&gt;file access&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15584"&gt;backup resilience&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15566"&gt;upload retries&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/15563"&gt;thumbnails&lt;/a&gt;. Crop and rotate also opens without the previous delay in &lt;a href="https://github.com/ente/ente/pull/15576"&gt;this fix&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photobooks:&lt;/strong&gt; Albums can now be turned into photobook previews on web and desktop via &lt;a href="https://github.com/ente/ente/pull/15520"&gt;album photobooks&lt;/a&gt;. Mobile previews add larger covers, two-page spreads, and swipe/tap navigation in &lt;a href="https://github.com/ente/ente/pull/15601"&gt;this update&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Web and server:&lt;/strong&gt; Face clustering now streams embeddings to avoid large-library memory crashes in &lt;a href="https://github.com/ente/ente/pull/15334"&gt;Photos web&lt;/a&gt;. Welcome emails and renewal reminders were updated in &lt;a href="https://github.com/ente/ente/pull/15592"&gt;the server&lt;/a&gt;; Locker file provenance was also backfilled in &lt;a href="https://github.com/ente/ente/pull/15579"&gt;this migration&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Photos Memories:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15606"&gt;Full-screen framing and zoom&lt;/a&gt; uses face positions to keep people in view while preserving smooth loading and swiping.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photos imports:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15583"&gt;Caption preservation for Ente exports&lt;/a&gt; improves matching of metadata sidecars during reimport.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auth web extension:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15574"&gt;Browser-extension E2E tests and beta publishing&lt;/a&gt; cover sign-in, code loading, locking, unlocking, retry, and logout.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Self-hosting:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15575"&gt;Wasabi cleanup handling&lt;/a&gt; avoids repeated errors when Wasabi is not configured.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 16, 2026 - 29 shipped, 14 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -706,25 +730,6 @@
   &lt;li&gt;&lt;strong&gt;Upload reliability:&lt;/strong&gt; Mobile is preparing to reuse upload URLs and pause retries in &lt;a href="https://github.com/ente/ente/pull/14633"&gt;#14633&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Upload protection:&lt;/strong&gt; The server is adding pending-upload caps and throttling for small upload grants, with exemptions for paid users, in &lt;a href="https://github.com/ente/ente/pull/14629"&gt;#14629&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Documentation:&lt;/strong&gt; New FAQs covering Auth import errors, paused ML indexing, unarchiving, and thumbnail storage are underway in &lt;a href="https://github.com/ente/ente/pull/14618"&gt;#14618&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 15, 2026 - 2 shipped, 2 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-15</guid>
-      <pubDate>Sun, 15 Nov 2026 13:36:36 +0000</pubDate>
-      <description>&lt;p&gt;Ente Photos shipped a substantial set of Rewind 2026 improvements, adding new shareable story cards and polishing key interactions. Two smaller updates are in progress: more reliable date detection for imported photos and clearer Ensu toggle styling.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos — Rewind:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14601"&gt;Six new Rewind cards&lt;/a&gt; add a tour tee plus tunnel, tower, tour tee, globe, timelapse, and mosaic experiences built around users’ own photos. The new cards offer interactive browsing and more shareable visual moments.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos — Rewind:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14599"&gt;Internal-testing improvements&lt;/a&gt; make “Top %” rankings display as clearer whole numbers, improve the reliability of photo-booth pulls, add more people cards, and make the Favourites experience livelier.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos — imports:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14600"&gt;Parse dates after filename sequence numbers&lt;/a&gt; would recognize filenames such as &lt;strong&gt;IMG - 3613 2024-06-29.heic&lt;/strong&gt; across desktop, web, and mobile, while preserving existing date validation and source priorities.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ensu — desktop:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14596"&gt;Distinct styling for enabled Notes and Packs toggles&lt;/a&gt; would use Ensu’s yellow accent and improve contrast in light mode without changing toggle behavior.&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
