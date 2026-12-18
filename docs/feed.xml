@@ -4,7 +4,33 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Thu, 17 Dec 2026 12:33:14 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 12:08:30 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 18, 2026 - 38 shipped, 4 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 12:08:30 +0000</pubDate>
+      <description>&lt;p&gt;A busy day for Ente Photos, with improvements to face clustering, imports, sharing, Memories, and backup visibility. Photobook and Auth also gained useful user-facing updates, while an Incognito-capable Auth extension and internal album previews are in progress.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Face clustering now runs during long indexing sessions, so new users can see People groups before the entire library finishes indexing. The regrouping rule is also more consistent as libraries grow: &lt;a href="https://github.com/ente/ente/pull/15641"&gt;#15641&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/15644"&gt;#15644&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Android imports and backed-up device folders now include photos even when their device metadata has an unusual future “date added” value: &lt;a href="https://github.com/ente/ente/pull/15645"&gt;#15645&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Full-screen Memories now frames photos around people when face data is available, keeps blurred previews visible while loading, and provides smoother panning, zooming, and swiping: &lt;a href="https://github.com/ente/ente/pull/15606"&gt;#15606&lt;/a&gt;. Backup status now uses a progress bar and shows the latest backed-up photo instead of only a spinner: &lt;a href="https://github.com/ente/ente/pull/15523"&gt;#15523&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Sharing:&lt;/strong&gt; Share preparation now shows the actual download, metadata-removal, and video-processing phases with determinate progress. The saved sharing choice is now opt-in and reversible: &lt;a href="https://github.com/ente/ente/pull/15630"&gt;#15630&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/15626"&gt;#15626&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Locker mobile:&lt;/strong&gt; Collections can now be sorted A–Z or Z–A, with the owner’s chosen order synced to other devices: &lt;a href="https://github.com/ente/ente/pull/15635"&gt;#15635&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Auth web:&lt;/strong&gt; A read-only Chrome and Edge extension lets users search and copy Auth codes from the browser toolbar; codes must still be added or edited in the mobile app: &lt;a href="https://github.com/ente/ente/pull/15515"&gt;#15515&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photobooks:&lt;/strong&gt; Mobile users editing a book started from Photos are directed back to the Photos album on desktop. Empty or video-only albums no longer show the photobook action, and mobile preview now supports larger covers and two-page spreads: &lt;a href="https://github.com/ente/ente/pull/15627"&gt;#15627&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15632"&gt;#15632&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/15601"&gt;#15601&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Billing:&lt;/strong&gt; Canceled subscriptions now void unpaid invoices, and pricing falls back to USD for EU countries that do not use EUR: &lt;a href="https://github.com/ente/ente/pull/15608"&gt;#15608&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/15602"&gt;#15602&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photobooks:&lt;/strong&gt; An internal Photos mobile preview would let users preview eligible albums as layflat photobooks and open them in the editor: &lt;a href="https://github.com/ente/ente/pull/15640"&gt;#15640&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Auth web:&lt;/strong&gt; The browser extension is being expanded with optional Incognito support and more resilient sign-in recovery: &lt;a href="https://github.com/ente/ente/pull/15625"&gt;#15625&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Desktop:&lt;/strong&gt; Missing changelog entries for shared Photos changes are being added: &lt;a href="https://github.com/ente/ente/pull/15621"&gt;#15621&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 17, 2026 - 33 shipped, 4 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -707,29 +733,6 @@
   &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; bounded HEIC decoding is coming to full-screen viewing, and selection actions will remain reachable in collapsed sheets (&lt;a href="https://github.com/ente/ente/pull/14670"&gt;#14670&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14653"&gt;#14653&lt;/a&gt;). Old-photo review is also being redesigned around a selectable grid (&lt;a href="https://github.com/ente/ente/pull/14635"&gt;#14635&lt;/a&gt;).&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Localization:&lt;/strong&gt; Indonesian and Swedish for Photos, three additional languages for Auth, and Indonesian, Swedish, and Simplified Chinese for Locker are proposed (&lt;a href="https://github.com/ente/ente/pull/14666"&gt;#14666&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14667"&gt;#14667&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14668"&gt;#14668&lt;/a&gt;).&lt;/li&gt;
   &lt;li&gt;Other upcoming work covers removing individual media from posts, a collection-diff index, clearer permissions documentation, and a HARDRADA Auth icon (&lt;a href="https://github.com/ente/ente/pull/14646"&gt;#14646&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14655"&gt;#14655&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14641"&gt;#14641&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14645"&gt;#14645&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 16, 2026 - 32 shipped, 3 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-16</guid>
-      <pubDate>Mon, 16 Nov 2026 15:05:20 +0000</pubDate>
-      <description>&lt;p&gt;Ente shipped a substantial set of Photos improvements, led by a major Rewind expansion and better sharing, search, and upload reliability. Work also continued on upload safeguards and documentation across Photos and Auth.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Photos — Rewind:&lt;/strong&gt; Rewind now includes six new story cards—Tunnel, Tower, Tour Tee, Globe, Timelapse, and Mosaic—plus Art Twin and Ritual Streak designs via &lt;a href="https://github.com/ente/ente/pull/14601"&gt;#14601&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/14628"&gt;#14628&lt;/a&gt;. Users can also share the complete story as a narrated video from the app through &lt;a href="https://github.com/ente/ente/pull/14604"&gt;#14604&lt;/a&gt;. Video thumbnails, cancellation, and cards with missing photos were improved in &lt;a href="https://github.com/ente/ente/pull/14621"&gt;#14621&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/14607"&gt;#14607&lt;/a&gt;, while Tunnel now supports vertical spinning and pause gestures in &lt;a href="https://github.com/ente/ente/pull/14622"&gt;#14622&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos — memories and discovery:&lt;/strong&gt; Three experimental memories—Then and now, A year in a flash, and One day—were added for internal users in &lt;a href="https://github.com/ente/ente/pull/14616"&gt;#14616&lt;/a&gt;. Similar Images can recover matches missed during incremental processing via &lt;a href="https://github.com/ente/ente/pull/14612"&gt;#14612&lt;/a&gt;, and People cover photos now recover more reliably after sign-in in &lt;a href="https://github.com/ente/ente/pull/14591"&gt;#14591&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos and Locker:&lt;/strong&gt; Filename dates after sequence numbers are now recognized across platforms in &lt;a href="https://github.com/ente/ente/pull/14626"&gt;#14626&lt;/a&gt;. Locker preserves the selected collection through upload and retries, avoiding redirects caused by duplicate names or renames, in &lt;a href="https://github.com/ente/ente/pull/14608"&gt;#14608&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Cross-platform and web:&lt;/strong&gt; Location-radius checks now share one Rust implementation across mobile, web, CLI, and Memories, keeping results consistent; the CLI also supports nearby-file filtering, via &lt;a href="https://github.com/ente/ente/pull/14540"&gt;#14540&lt;/a&gt;. Recovery-key downloads wait until the key is ready in &lt;a href="https://github.com/ente/ente/pull/14624"&gt;#14624&lt;/a&gt;, and streamed shared downloads verify their final encrypted chunk in &lt;a href="https://github.com/ente/ente/pull/14614"&gt;#14614&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Auth and server:&lt;/strong&gt; Linux Auth packages now declare required Ayatana and curl dependencies in &lt;a href="https://github.com/ente/ente/pull/14634"&gt;#14634&lt;/a&gt;. Preview uploads began rolling out to 10% of users in &lt;a href="https://github.com/ente/ente/pull/14630"&gt;#14630&lt;/a&gt;. Help docs also clarify what Ente records when albums are shared in &lt;a href="https://github.com/ente/ente/pull/14627"&gt;#14627&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Upload reliability:&lt;/strong&gt; Mobile is preparing to reuse upload URLs and pause retries in &lt;a href="https://github.com/ente/ente/pull/14633"&gt;#14633&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Upload protection:&lt;/strong&gt; The server is adding pending-upload caps and throttling for small upload grants, with exemptions for paid users, in &lt;a href="https://github.com/ente/ente/pull/14629"&gt;#14629&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Documentation:&lt;/strong&gt; New FAQs covering Auth import errors, paused ML indexing, unarchiving, and thumbnail storage are underway in &lt;a href="https://github.com/ente/ente/pull/14618"&gt;#14618&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
