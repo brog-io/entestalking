@@ -4,7 +4,29 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Fri, 18 Dec 2026 13:13:14 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 12:40:06 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 19, 2026 - 23 messages in 5 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 12:40:06 +0000</pubDate>
+      <description>&lt;p&gt;The Ente Community server saw 23 messages across five active channels, with discussion focused mainly on Ente Photos workflows and Ente Auth security and feature requests. Smaller conversations included introductions, casual reactions, and an XKCD link.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;With 9 messages from 8 participants, members discussed uploading a large server-based photo library, phone heat and battery-health limits affecting machine learning, and editing images in collages. Links included a &lt;a href="https://discuss.grapheneos.org/d/44309-ente-photos-machine-learning-stopped-due-to-battery-health"&gt;GrapheneOS discussion&lt;/a&gt; and an &lt;a href="https://github.com/ente/ente/discussions/15655"&gt;Ente feature discussion&lt;/a&gt;; support advised contacting support@ente.com.&lt;/p&gt;
+
+&lt;h3&gt;#auth&lt;/h3&gt;
+&lt;p&gt;Eight messages from six participants covered a browser extension feature request, unofficial and desktop/web alternatives, and the security implications of keeping password-manager and Auth extensions on the same device. A related &lt;a href="https://github.com/ente/ente/pull/15515"&gt;work-in-progress GitHub pull request&lt;/a&gt; was shared.&lt;/p&gt;
+
+&lt;h3&gt;#locker&lt;/h3&gt;
+&lt;p&gt;Three participants posted brief emotional reactions and a comment praising the storytelling.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Two participants shared and recommended an &lt;a href="https://xkcd.com/3338/"&gt;XKCD comic&lt;/a&gt;, described as unusually long but worth reading.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;One new member introduced themselves as an Android user of Ente Photos, Locker, and Auth.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 18, 2026 - 36 messages in 4 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -519,28 +541,6 @@
 
 &lt;h3&gt;#introduce-yourself&lt;/h3&gt;
 &lt;p&gt;AlexL introduced themselves as a new Ente Photos user testing features through an account on ente.com.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 17, 2026 - 47 messages in 5 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-17</guid>
-      <pubDate>Tue, 17 Nov 2026 16:23:06 +0000</pubDate>
-      <description>&lt;p&gt;The Ente Community saw 47 messages across five active channels, with the most activity centered on off-topic socializing and Club Ente. Product support discussions covered Photos, authentication exports, and Ensu note indexing.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;With 23 messages from seven participants, the channel focused on Club Ente, shared reactions, and a live community session featuring fixes and new things to explore. Members also shared &lt;a href="https://klipy.com/gifs/pepe-drive-1"&gt;a GIF&lt;/a&gt; and &lt;a href="https://klipy.com/gifs/bee-honey-bee-2"&gt;another GIF&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;Nine messages from six participants discussed the “move to folder” interaction, with a plan to retain the original workflow alongside the new one. Members also reported successful photo uploads after a Google Photos export, duplicate and lookalike cleanup options, and glitches on the web app; logs were requested for troubleshooting.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;Eight messages from four participants covered an “Error while exporting codes” issue. The Ente authentication app worked on Android, while the Linux desktop problem was suspected to involve Flatpak; support recommended contacting &lt;a href="mailto:support@ente.com"&gt;support@ente.com&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#ensu&lt;/h3&gt;
-&lt;p&gt;Six messages from four participants explored how Ensu uses indexed Obsidian notes, whether indexing updates automatically, and the possibility of scheduled reindexing. Another user reported an error after processing, alongside general positive feedback about Ensu.&lt;/p&gt;
-
-&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
-&lt;p&gt;One participant briefly introduced themselves with a “hi here.”&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
