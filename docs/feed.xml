@@ -4,7 +4,26 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Sat, 19 Dec 2026 11:37:00 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:44:55 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 20, 2026 - 2 shipped, 2 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 11:44:55 +0000</pubDate>
+      <description>&lt;p&gt;Ente Photos shipped a more faithful Memories video export experience, aligning exported videos with the in-app viewer and improving sharing options. Follow-up work is removing obsolete export code and addressing Android connectivity issues for some self-hosted setups.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos — Memories exports:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15665"&gt;PR #15665&lt;/a&gt; makes exported MP4s match the viewer’s framing, title, date range, transitions, aspect ratio, and motion. It also fixes Android export failures involving 10-bit HEIC and AVIF photos.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos — Memories sharing:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15663"&gt;PR #15663&lt;/a&gt; reorganizes sharing actions around the video export feature, including clearer private-link, Originals, and Video options that respect selected items and work better across screen sizes.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos — export cleanup:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15666"&gt;PR #15666&lt;/a&gt; removes the now-unused Rust video-opening planner, its tests, and Flutter binding after exports began using the viewer’s animation.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos — Android networking:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15664"&gt;PR #15664&lt;/a&gt; adds an HTTP/1.1 fallback for connections where a proxy closes HTTP/2. This targets self-hosted servers behind Cloudflare, where Android users could log in but then see an empty gallery and failed sync requests.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 19, 2026 - 26 shipped, 7 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -714,28 +733,6 @@
 &lt;li&gt;Photos’ location-radius checks and Memories clustering are being corrected for geographic distance, high latitudes, and antimeridian crossings (&lt;a href="https://github.com/ente/ente/pull/14714"&gt;#14714&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;Additional reliability work covers stalled replication downloads (&lt;a href="https://github.com/ente/ente/pull/14720"&gt;#14720&lt;/a&gt;), legacy sidecar cleanup (&lt;a href="https://github.com/ente/ente/pull/14716"&gt;#14716&lt;/a&gt;), and desktop logging when output pipes close (&lt;a href="https://github.com/ente/ente/pull/14715"&gt;#14715&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 18, 2026 - 41 shipped, 12 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 15:15:59 +0000</pubDate>
-      <description>&lt;p&gt;Ente shipped a broad set of Ente Photos improvements today, especially around Rewind, media decoding, albums, and sharing. Several upcoming changes are also in review, including a richer Android picker, improved location clustering, and a redesigned web subscription selector.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Photos uploads and albums:&lt;/strong&gt; “Faster uploads” is now &lt;a href="https://github.com/ente/ente/pull/14718"&gt;“Smart routing” on mobile&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/14717"&gt;web&lt;/a&gt;. Mobile albums now support saved A–Z and Z–A filename sorting, including in selection slideshows (&lt;a href="https://github.com/ente/ente/pull/14681"&gt;sorting&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14687"&gt;slideshows&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos media handling:&lt;/strong&gt; bounded decoding makes large images safer to process for ML and face thumbnails (&lt;a href="https://github.com/ente/ente/pull/14689"&gt;ML indexing&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14708"&gt;face thumbnails&lt;/a&gt;), while Android HEIC viewing now has improved decoder fallbacks (&lt;a href="https://github.com/ente/ente/pull/14670"&gt;bounded full-view decoding&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14698"&gt;fallback decoding&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Rewind:&lt;/strong&gt; the experience received a substantial design and interaction refresh: redesigned cards and ordering (&lt;a href="https://github.com/ente/ente/pull/14705"&gt;card updates&lt;/a&gt;), swipe navigation through the tunnel (&lt;a href="https://github.com/ente/ente/pull/14685"&gt;tunnel controls&lt;/a&gt;), longer readable cards (&lt;a href="https://github.com/ente/ente/pull/14692"&gt;timing&lt;/a&gt;), an updated final share card (&lt;a href="https://github.com/ente/ente/pull/14673"&gt;envelope ending&lt;/a&gt;), and hardware-accelerated video export (&lt;a href="https://github.com/ente/ente/pull/14680"&gt;encoding&lt;/a&gt;). Favourites and memory-video exports also received presentation and duration improvements (&lt;a href="https://github.com/ente/ente/pull/14679"&gt;favourites&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14671"&gt;shared memories&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Other user-facing fixes:&lt;/strong&gt; Photos mobile’s drawer no longer bounces the grid (&lt;a href="https://github.com/ente/ente/pull/14593"&gt;navigation&lt;/a&gt;), shared-post owners can remove individual media (&lt;a href="https://github.com/ente/ente/pull/14646"&gt;post editing&lt;/a&gt;), and CLI exports correctly re-download files after changing directories (&lt;a href="https://github.com/ente/ente/pull/13843"&gt;CLI export&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Indonesian and Swedish arrived in Photos, Swedish in Auth, and Indonesian, Swedish, and Simplified Chinese in Locker (&lt;a href="https://github.com/ente/ente/pull/14666"&gt;Photos&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14667"&gt;Auth&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14668"&gt;Locker&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Upcoming Photos features:&lt;/strong&gt; an improved Android attachment picker with Ente album browsing and search (&lt;a href="https://github.com/ente/ente/pull/14683"&gt;picker&lt;/a&gt;), app links for opening Photos URLs directly in mobile apps (&lt;a href="https://github.com/ente/ente/pull/14684"&gt;app links&lt;/a&gt;), more accurate location-radius checks and Memories clustering (&lt;a href="https://github.com/ente/ente/pull/14714"&gt;location fixes&lt;/a&gt;), and continuous music under shared memory videos (&lt;a href="https://github.com/ente/ente/pull/14707"&gt;audio mixing&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Web and Auth:&lt;/strong&gt; a mobile-inspired Photos plan selector is proposed for signup and Settings (&lt;a href="https://github.com/ente/ente/pull/14694"&gt;plan redesign&lt;/a&gt;), while Auth is fixing LastPass imports containing special characters (&lt;a href="https://github.com/ente/ente/pull/14710"&gt;LastPass import&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Maintenance work covers safer export adoption (&lt;a href="https://github.com/ente/ente/pull/14716"&gt;legacy sidecars&lt;/a&gt;), desktop pipe handling (&lt;a href="https://github.com/</description>
     </item>
   </channel>
 </rss>
