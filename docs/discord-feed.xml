@@ -4,7 +4,29 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Sat, 19 Dec 2026 12:40:06 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 12:45:54 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 20, 2026 - 31 messages in 5 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-20</guid>
+      <pubDate>Sun, 20 Dec 2026 12:45:54 +0000</pubDate>
+      <description>&lt;p&gt;The Ente Community saw light activity across five channels, led by a detailed security discussion in &lt;strong&gt;#auth&lt;/strong&gt;. Other conversations focused on photo migration and storage concerns, Locker passkeys, and a couple of casual posts.&lt;/p&gt;
+
+&lt;h3&gt;#auth&lt;/h3&gt;
+&lt;p&gt;With 17 messages from 5 participants, the main discussion covered browser security, password-manager and authenticator separation, and protecting 2FA codes. Participants weighed separate devices against unique app PINs, with consensus that distinct PINs are a reasonable same-device balance.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;Eight messages from 4 participants covered possible self-hosted-to-Ente migration without losing the database, pricing, unexpected iPhone storage use, and reports of disappearing photos. Reinstalling the app was suggested as one possible fix; two attachments were also shared.&lt;/p&gt;
+
+&lt;h3&gt;#locker&lt;/h3&gt;
+&lt;p&gt;Four messages discussed using YubiKeys with Ente Locker. The suggested setup is to add the key under &lt;strong&gt;Security → Passkeys&lt;/strong&gt;; passkeys act as a second factor and replace configured 2FA codes rather than replacing the account password.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;A new member shared that a comic made a good first impression of the server.&lt;/p&gt;
+
+&lt;h3&gt;#memes&lt;/h3&gt;
+&lt;p&gt;A GIF was shared: &lt;a href="https://klipy.com/gifs/essica-monthly-237"&gt;klipy.com/gifs/essica-monthly-237&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 19, 2026 - 23 messages in 5 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -519,28 +541,6 @@
       <description>&lt;p&gt;Activity was light, with four messages from four participants in the &lt;strong&gt;#photos&lt;/strong&gt; channel. Discussion covered ritual improvements and questions about video streaming, alongside a brief exchange about human and LLM-assisted work.&lt;/p&gt;
 &lt;h3&gt;#photos&lt;/h3&gt;
 &lt;p&gt;Four messages discussed potential ritual upgrades, including achievement rewards and improved streak management, as well as questions about the current HLS video-streaming approach and its storage requirements.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 18, 2026 - 58 messages in 5 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 15:54:58 +0000</pubDate>
-      <description>&lt;p&gt;The Ente Community saw 58 messages from 21 participants over the past day, led by active discussion in &lt;strong&gt;#photos&lt;/strong&gt;. Conversations focused on photo management, album workflows, and compatibility across Ente products.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;With 45 messages from 10 participants, members discussed account setup and cloud backups, video loading, tagging people across multiple photos, and moving photos between albums. Laurens clarified that multi-selected photos can be added to a person and that “move to album” is available through the bottom sheet, while noting that some interface elements are being improved. The channel also shared a &lt;a href="https://www.tastesoflizzyt.com/homemade-cinnamon-rolls/"&gt;cinnamon-roll recipe&lt;/a&gt; and raised a question about regular audits.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;Six messages from three participants covered support routing and Ente Auth compatibility with the Steam Frame. The discussion noted that support may require Arch Linux support on its ARM architecture, while Photos is currently supported but other Ente products are not.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;Three messages included a suggestion for privacy-preserving vector search using fully homomorphic encryption, along with appreciation for the Ente Authenticator app and an easy migration from Google Authenticator.&lt;/p&gt;
-
-&lt;h3&gt;#memes&lt;/h3&gt;
-&lt;p&gt;Three messages shared a meme image and brief reactions.&lt;/p&gt;
-
-&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
-&lt;p&gt;AlexL introduced themselves as a new Ente Photos user testing features through an account on ente.com.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
