@@ -4,7 +4,29 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Mon, 21 Dec 2026 15:59:19 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 14:29:34 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 22, 2026 - 17 messages in 5 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-22</guid>
+      <pubDate>Tue, 22 Dec 2026 14:29:34 +0000</pubDate>
+      <description>&lt;p&gt;Activity was light across five channels, with the most discussion focused on Ente Auth updates and a recurring photo-editing issue. Members also shared a repository link, a new introduction, and a meme attachment.&lt;/p&gt;
+
+&lt;h3&gt;#auth&lt;/h3&gt;
+&lt;p&gt;Seven messages from five participants discussed whether Ente Auth can automatically check for updates, including the differing behavior of Google Play, Android auto-updates, and desktop installations.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;Six messages covered a recurring white-pixel line appearing after photo edits; members discussed following up with support. Someone also asked about a possible Christmas theme.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Two messages included a question about whether Ente supports a similar feature and shared the &lt;a href="https://github.com/ente/ente/commits/main/"&gt;Ente repository’s live commit history&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;A new member introduced themselves and praised Ente Auth after discovering it through Gemini.&lt;/p&gt;
+
+&lt;h3&gt;#memes&lt;/h3&gt;
+&lt;p&gt;One member shared a meme attachment.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 21, 2026 - 8 messages in 3 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -526,28 +548,6 @@
 
 &lt;h3&gt;#off-topic&lt;/h3&gt;
 &lt;p&gt;Seven messages included an invite to a Discord server undergoing a name change, a shared link to &lt;a href="https://share.google/cugpqcUYHU8tiB8QI"&gt;share.google&lt;/a&gt;, and a recommendation for “portify,” a free desktop tool for managing stuck local servers. Another &lt;a href="https://jaydip.me/notes#20/11/2026"&gt;link&lt;/a&gt;, attachments, and positive feedback on panel detailing and art style were also shared.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 20, 2026 - 116 messages in 5 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 15:41:45 +0000</pubDate>
-      <description>&lt;p&gt;The Ente Community saw its heaviest activity in &lt;strong&gt;#off-topic&lt;/strong&gt; and &lt;strong&gt;#memes&lt;/strong&gt;, with broader discussions ranging from workplace issues and economic hardship to moderation filters and current events. Product-focused conversations also covered video streaming, backup visibility, and privacy-oriented features.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;59 messages&lt;/strong&gt; from 7 participants focused on poverty, employee protections, workplace relationships, and the cost of legal support, alongside a privacy-focused discussion about expense-tracking apps and alternatives such as Tuta. A GIF was also shared: &lt;a href="https://cdn.discordapp.com/attachments/1303752746360377425/1559392265166790736/1791382411926341_1756331116285726.gif"&gt;view attachment&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#memes&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;45 messages&lt;/strong&gt; from 4 participants discussed frustrating word filters and the inability to edit and resend blocked messages. Other threads debated a reported executive relationship and workplace boundaries, with an image and a &lt;a href="https://www.usnews.com/news/top-news/articles/2026-11-12/us-justice-department-has-not-concluded-alice-huang-was-chinese-spy-blanche-says"&gt;US News article&lt;/a&gt; shared.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;10 messages&lt;/strong&gt; from 7 participants discussed video streaming and whether an HLS-based approach or separate app could avoid extra storage and app bloat. Other feature questions covered continuous-sync export logs, “ritual” or achievement features, and a possible URL shortener for qr.ente.&lt;/p&gt;
-
-&lt;h3&gt;#locker&lt;/h3&gt;
-&lt;p&gt;One participant asked whether Ente Locker data can be accessed through WebDAV.&lt;/p&gt;
-
-&lt;h3&gt;#clicks&lt;/h3&gt;
-&lt;p&gt;One attachment was shared.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
