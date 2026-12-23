@@ -4,7 +4,32 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Tue, 22 Dec 2026 14:29:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 14:13:07 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 23, 2026 - 28 messages in 6 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 14:13:07 +0000</pubDate>
+      <description>&lt;p&gt;The Ente Community saw light-to-moderate activity across six channels, with most discussion focused on Ente Photos features, account transfers, encryption, and product limitations. The &lt;strong&gt;#photos&lt;/strong&gt; channel was the clear hub of activity.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;18 messages from 10 participants covered Christmas theming, data migration and the lack of an official lossless self-hosting transfer path, iOS default settings, and possible CLI support for machine learning and video streaming. Members also discussed post-quantum encryption, the anticipated Museum update, and the shift from three backups to two; support directed an account-transfer question to &lt;a href="mailto:support@ente.com"&gt;support@ente.com&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Four messages discussed whether GitHub is used as the main repository or a mirror, with “main” as the answer, alongside a shared &lt;a href="https://www.tomsguide.com/ai/claude/anthropic-facing-declaude-boycott-over-claude-opus-5-6-limits-and-secret-downgrades-to-older-ai-models"&gt;Tom’s Guide article&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;Two new-member introductions highlighted using Ente Photos with family, on Linux, and with a partner.&lt;/p&gt;
+
+&lt;h3&gt;#memes&lt;/h3&gt;
+&lt;p&gt;Two brief posts consisted of an attachment and “another reminder.”&lt;/p&gt;
+
+&lt;h3&gt;#auth&lt;/h3&gt;
+&lt;p&gt;One question asked whether users receive an email if their recovery code is used.&lt;/p&gt;
+
+&lt;h3&gt;#brogios-testing-channel&lt;/h3&gt;
+&lt;p&gt;One post shared the &lt;a href="https://discord.com/invite/ente"&gt;Ente Discord invite&lt;/a&gt;.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 22, 2026 - 17 messages in 5 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -535,19 +560,6 @@
 
 &lt;h3&gt;#introduce-yourself&lt;/h3&gt;
 &lt;p&gt;One reaction-only message was posted.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 21, 2026 - 14 messages in 2 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-21</guid>
-      <pubDate>Sat, 21 Nov 2026 14:53:05 +0000</pubDate>
-      <description>&lt;p&gt;Activity was light and evenly split across two channels, with seven messages from four participants in each. Discussion ranged from QR link sharing and self-hosting to community invites, developer tools, and art feedback.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;Seven messages covered a suggestion for adding URL shortening to qr.ente, including the trade-off between storing data and keeping QR stateless. Participants also discussed configuring a self-hosted server on an iPad and developer-mode setup requirements.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;Seven messages included an invite to a Discord server undergoing a name change, a shared link to &lt;a href="https://share.google/cugpqcUYHU8tiB8QI"&gt;share.google&lt;/a&gt;, and a recommendation for “portify,” a free desktop tool for managing stuck local servers. Another &lt;a href="https://jaydip.me/notes#20/11/2026"&gt;link&lt;/a&gt;, attachments, and positive feedback on panel detailing and art style were also shared.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
