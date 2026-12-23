@@ -4,7 +4,29 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Tue, 22 Dec 2026 13:38:14 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 13:15:56 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 23, 2026 - 10 shipped, 3 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-23</guid>
+      <pubDate>Wed, 23 Dec 2026 13:15:56 +0000</pubDate>
+      <description>&lt;p&gt;Photos mobile had a user-facing release push, including refreshed Memories for everyone, updated release notes, and a redesigned signup experience. The day also shipped foundational mobile media-library work and several stability and usability fixes, while album-invitation controls and new Auth icons are in progress.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Refreshed &lt;a href="https://github.com/ente/ente/pull/15727"&gt;Memories are now enabled for everyone&lt;/a&gt;, with updated controls, Memory Lane improvements, and video sharing. Special Memories experiences received aligned layouts and controls for internal users in &lt;a href="https://github.com/ente/ente/pull/15717"&gt;this update&lt;/a&gt;, and loading indicators now remain centered while photos load in &lt;a href="https://github.com/ente/ente/pull/15720"&gt;another fix&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; The &lt;a href="https://github.com/ente/ente/pull/15733"&gt;What's New screen for version 1.3.73&lt;/a&gt; now highlights Memories as videos, post-quantum encryption, and other recent improvements. Photobooks are &lt;a href="https://github.com/ente/ente/pull/15728"&gt;limited to internal users for now&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Mobile signup and design:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15726"&gt;Photos Lab received platform-specific visual updates&lt;/a&gt;, and signup now creates the account before presenting the recovery key, with resumable key handling. Auth watch setup and Autofill website controls were also simplified in &lt;a href="https://github.com/ente/ente/pull/15724"&gt;this mobile update&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Mobile foundations:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15722"&gt;Native iOS and Android media libraries&lt;/a&gt; now provide reusable scanning, change tracking, metadata, thumbnails, picking, saving, and deletion APIs. Photos also shipped &lt;a href="https://github.com/ente/ente/pull/15730"&gt;four small Sentry-error and crash-handling fixes&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;Documentation cleanup removed obsolete Gallery mode entries from the sidebar in &lt;a href="https://github.com/ente/ente/pull/15715"&gt;this docs change&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos sharing:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15734"&gt;Album recipients may soon be able to accept or decline invitations&lt;/a&gt;, with remembered acceptance preferences and automatic acceptance for certain existing relationships. The change is currently described for an internal trial.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; Community-submitted custom icons for &lt;a href="https://github.com/ente/ente/pull/15729"&gt;Rekalio&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/15719"&gt;ZAMEN&lt;/a&gt; are in progress.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 22, 2026 - 26 shipped, 2 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -713,28 +735,6 @@
   &lt;li&gt;&lt;strong&gt;Web Photos:&lt;/strong&gt; Hidden albums are getting the same simplified header and empty-state treatment as Archive in &lt;a href="https://github.com/ente/ente/pull/14818"&gt;PR #14818&lt;/a&gt;. Another change preserves gallery scroll position after favoriting or remote updates in &lt;a href="https://github.com/ente/ente/pull/14810"&gt;PR #14810&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Server:&lt;/strong&gt; Shared collection sync is being optimized by batching sharee lookups, reducing one-query-per-collection behavior to a single query in the benchmarked cases: &lt;a href="https://github.com/ente/ente/pull/14809"&gt;PR #14809&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Ente Auth on Windows:&lt;/strong&gt; The temporary Inno Setup executable is being signed so Windows Smart App Control can verify its publisher in &lt;a href="https://github.com/ente/ente/pull/14819"&gt;PR #14819&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 21, 2026 - 11 shipped, 2 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-21</guid>
-      <pubDate>Sat, 21 Nov 2026 14:21:29 +0000</pubDate>
-      <description>&lt;p&gt;Ente Photos shipped a substantial set of Rewind presentation and sharing improvements, alongside better shared-album notifications and more resilient uploads. The mobile image pipeline also received a performance boost, while Auth and Photos have small platform UI updates in progress.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Photos — Rewind:&lt;/strong&gt; Animated cards now share at their live pace from the regular Share button, with the separate card video button removed; reduced-motion users still receive PNGs (&lt;a href="https://github.com/ente/ente/pull/14790"&gt;#14790&lt;/a&gt;). The cover, navigation rail, intro cards, and photo count received a new motion pass (&lt;a href="https://github.com/ente/ente/pull/14798"&gt;#14798&lt;/a&gt;), the globe ending now lingers longer (&lt;a href="https://github.com/ente/ente/pull/14801"&gt;#14801&lt;/a&gt;), and the tunnel layout has a more natural staggered arrangement (&lt;a href="https://github.com/ente/ente/pull/14803"&gt;#14803&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos — Rewind finale:&lt;/strong&gt; The final cards now use the approved “WHAT A YEAR!” finale and updated badge designs, including sharing and saving actions (&lt;a href="https://github.com/ente/ente/pull/14802"&gt;#14802&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos — shared albums:&lt;/strong&gt; Activity notifications now use clearer, album-wide wording on iOS and deliver photo and video like alerts to relevant Android album members (&lt;a href="https://github.com/ente/ente/pull/14796"&gt;#14796&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos — uploads and exports:&lt;/strong&gt; Shared media on iOS is retained after hard upload failures so it can be retried instead of being silently lost (&lt;a href="https://github.com/ente/ente/pull/14804"&gt;#14804&lt;/a&gt;). Memory video exports now use a blurred video backdrop instead of black bars for clips that do not fill the frame (&lt;a href="https://github.com/ente/ente/pull/14791"&gt;#14791&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos — performance:&lt;/strong&gt; Rotated and full-size JPEG decoding is faster without changing decoded pixels (&lt;a href="https://github.com/ente/ente/pull/14800"&gt;#14800&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Auth for Linux:&lt;/strong&gt; The app will respond to Linux color-scheme changes by updating its GTK dark-theme preference (&lt;a href="https://github.com/ente/ente/pull/14807"&gt;#14807&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; Navigation rail icons are being refreshed with supplied Rive artwork, improved spacing, theme-aware selection, and a static reduced-motion state (&lt;a href="https://github.com/ente/ente/pull/14799"&gt;#14799&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
