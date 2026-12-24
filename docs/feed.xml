@@ -4,7 +4,47 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Wed, 23 Dec 2026 13:15:56 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 24 Dec 2026 13:25:22 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 24, 2026 - 10 shipped, 7 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-24</guid>
+      <pubDate>Thu, 24 Dec 2026 13:25:22 +0000</pubDate>
+      <description>&lt;p&gt;Photos shipped several user-facing improvements today, including broader access to Memories features and smoother album and sharing flows. The open work focuses on recovery, desktop usability, and a more visible update experience.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+
+&lt;p&gt;&lt;strong&gt;Ente Photos — mobile&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15735"&gt;Then &amp;amp; now, Year in a flash, and One day&lt;/a&gt; are now available to everyone, rather than only internal users. Then &amp;amp; now also avoids showing people hidden from Memories.&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15746"&gt;Album pinning and unpinning&lt;/a&gt; now completes reliably even if the selection changes while the operation is running.&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15744"&gt;iPhone and iPad sharing controls&lt;/a&gt; now use the platform’s native iOS share icon throughout the app.&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15733"&gt;The “What’s new” announcement&lt;/a&gt; has been refreshed for version 1.3.73, highlighting video Memories, post-quantum encryption, and other recent changes.&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15742"&gt;Native logins and pending signup&lt;/a&gt; now share one encrypted vault. Photos Lab users will need to sign in again.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Photos sharing and platform services&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15734"&gt;Photos recipients can accept or decline album invitations&lt;/a&gt; before access is granted during the internal trial. Existing shares remain accessible.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;p&gt;&lt;strong&gt;Documentation and maintenance&lt;/strong&gt;&lt;/p&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15748"&gt;Locker and Auth documentation&lt;/a&gt; now reflects current 2FA locations and error wording, while &lt;a href="https://github.com/ente/ente/pull/15747"&gt;additional help and FAQ updates&lt;/a&gt; cover Locker text selection, Photos public-link metrics, watch folders, and referral storage.&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15740"&gt;Database restore tooling&lt;/a&gt; now falls back across configured Scaleway node types during stockouts. Additional mobile error-handling fixes shipped in &lt;a href="https://github.com/ente/ente/pull/15730"&gt;Photos&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+
+&lt;ul&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15750"&gt;&lt;strong&gt;Photos “What’s new” header&lt;/strong&gt;&lt;/a&gt; would replace the automatic changelog popup with an animated, tappable Home-header announcement.&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15749"&gt;&lt;strong&gt;Recovery-key sign-in fallback&lt;/strong&gt;&lt;/a&gt; would offer “Recreate password” when a device cannot allocate enough memory to verify a password.&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15738"&gt;Photos desktop on macOS&lt;/a&gt; would add a standard Settings menu item and Cmd+, shortcut.&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15743"&gt;Photos desktop 2.0.1 RC&lt;/a&gt; would restore the internal-user gate for photobooks while the release candidate goes through QA.&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15741"&gt;Podman web builds&lt;/a&gt; would correctly apply the configured API origin; &lt;a href="https://github.com/ente/ente/pull/15737"&gt;German translation coverage&lt;/a&gt; would be completed across Photos web and desktop.&lt;/li&gt;
+  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15751"&gt;Ente Auth&lt;/a&gt; would add a HitBTC icon to the account picker.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 23, 2026 - 10 shipped, 3 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -713,28 +753,6 @@
 &lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; Better gallery error feedback and a collapsed Home navigation panel (&lt;a href="https://github.com/ente/ente/pull/14869"&gt;#14869&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14847"&gt;#14847&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;Android picker selections will persist across Photos and Device views (&lt;a href="https://github.com/ente/ente/pull/14855"&gt;#14855&lt;/a&gt;), while Flatpak builds will defer updates to Flathub (&lt;a href="https://github.com/ente/ente/pull/14835"&gt;#14835&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;Other open work covers corrected security translations (&lt;a href="https://github.com/ente/ente/pull/14850"&gt;#14850&lt;/a&gt;), private-CA trust on iOS (&lt;a href="https://github.com/ente/ente/pull/14866"&gt;#14866&lt;/a&gt;), Locker accessibility/localization (&lt;a href="https://github.com/ente/ente/pull/14828"&gt;#14828&lt;/a&gt;), server cleanup performance (&lt;a href="https://github.com/ente/ente/pull/14837"&gt;#14837&lt;/a&gt;), and a new NY.gov Auth icon (&lt;a href="https://github.com/ente/ente/pull/14820"&gt;#14820&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 22, 2026 - 5 shipped, 5 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 14:13:40 +0000</pubDate>
-      <description>&lt;p&gt;Today’s shipped work improves Ente Photos’ social notifications, web dialog consistency, and account-session controls. In progress, the team is refining Photos navigation and gallery behavior while adding Android picker support and Windows installer signing for Auth.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos:&lt;/strong&gt; Album owners and active members can now receive encrypted notifications for photo and video likes and top-level comments, with replies routed to the parent commenter. Android rollout has expanded to 50%; see &lt;a href="https://github.com/ente/ente/pull/14792"&gt;PR #14792&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Web Photos:&lt;/strong&gt; Archive now has a single, better-aligned heading, including a cleaner empty state in &lt;a href="https://github.com/ente/ente/pull/14817"&gt;PR #14817&lt;/a&gt;. Shared single-input dialogs now use consistent 20 px headers, and password authentication reuses the common dialog and verification flow in &lt;a href="https://github.com/ente/ente/pull/14815"&gt;PR #14815&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/14816"&gt;PR #14816&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Accounts and CLI:&lt;/strong&gt; Users can list active sessions and revoke sessions with &lt;code&gt;ente account session list&lt;/code&gt; and &lt;code&gt;ente account session revoke &amp;lt;ID&amp;gt;&lt;/code&gt; in &lt;a href="https://github.com/ente/ente/pull/14812"&gt;PR #14812&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Android Photos:&lt;/strong&gt; The photo picker is being expanded to browse local device albums and search local media, while signed-in searches also cover archived albums and Quick Links. See &lt;a href="https://github.com/ente/ente/pull/14808"&gt;PR #14808&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Web Photos:&lt;/strong&gt; Hidden albums are getting the same simplified header and empty-state treatment as Archive in &lt;a href="https://github.com/ente/ente/pull/14818"&gt;PR #14818&lt;/a&gt;. Another change preserves gallery scroll position after favoriting or remote updates in &lt;a href="https://github.com/ente/ente/pull/14810"&gt;PR #14810&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Server:&lt;/strong&gt; Shared collection sync is being optimized by batching sharee lookups, reducing one-query-per-collection behavior to a single query in the benchmarked cases: &lt;a href="https://github.com/ente/ente/pull/14809"&gt;PR #14809&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Auth on Windows:&lt;/strong&gt; The temporary Inno Setup executable is being signed so Windows Smart App Control can verify its publisher in &lt;a href="https://github.com/ente/ente/pull/14819"&gt;PR #14819&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
