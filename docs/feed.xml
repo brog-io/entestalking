@@ -4,7 +4,31 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Thu, 24 Dec 2026 13:25:22 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 13:14:08 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 25, 2026 - 5 shipped, 5 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 13:14:08 +0000</pubDate>
+      <description>&lt;p&gt;Today’s shipped work improves Photos sharing, backup UX, and sign-in recovery, while several server and Photos reliability fixes are in progress. Auth also has two new service icons awaiting review.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Ente Photos — desktop:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15765"&gt;Add photos is now disabled during uploads&lt;/a&gt; in empty albums, preventing conflicting actions while a manual or watched-folder upload is running.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ente Photos — mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15750"&gt;What’s new now appears from the Home header&lt;/a&gt; with a brief confetti animation instead of opening the changelog automatically after an update.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ente Photos — sharing:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15734"&gt;Recipients can accept or decline album invitations&lt;/a&gt; during the internal trial. Existing shares remain accessible, while certain family and previously accepted-sharing cases are handled automatically.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Mobile sign-in:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15749"&gt;Devices unable to allocate memory for password verification now offer the recovery key&lt;/a&gt; and the “Recreate password” flow instead of showing only a generic error.&lt;/li&gt;
+&lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15753"&gt;Rust lint fixes for Rust 1.101.0&lt;/a&gt; keep CI and workspace checks passing.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Photos backup:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15755"&gt;An option to exclude RAW photos from automatic backup&lt;/a&gt; is proposed, useful for phones that save RAW+JPEG pairs. It is enabled by default; manually selected RAW files can still upload.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Server billing:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15762"&gt;Legacy Stripe webhook handling is being removed&lt;/a&gt; in favor of signed, release-train-compatible webhook processing, with additional subscription-update tests.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Server sync:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15752"&gt;Comment and reaction diffs will keep timestamp ties together&lt;/a&gt;, preventing items from being skipped when many updates share the same timestamp.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Ente Auth:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15761"&gt;Collat&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/15751"&gt;HitBTC&lt;/a&gt; icons are proposed for the Auth icon picker.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 24, 2026 - 10 shipped, 7 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -728,31 +752,6 @@
   &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14893"&gt;Screen-sized JPEG previews&lt;/a&gt; should make viewers and slideshows become clear faster, while &lt;a href="https://github.com/ente/ente/pull/14884"&gt;reusing photo bytes in the editor&lt;/a&gt; reduces duplicate loading. &lt;a href="https://github.com/ente/ente/pull/14902"&gt;Paged selection actions and faster sheet gestures&lt;/a&gt; are also in review.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Onboarding and Ensu:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14883"&gt;A redesigned permission screen&lt;/a&gt; is coming for users continuing without an account, and &lt;a href="https://github.com/ente/ente/pull/14898"&gt;manual notes-index updates&lt;/a&gt; are being added across Android, iOS, and desktop.&lt;/li&gt;
   &lt;li&gt;Additional translation corrections are proposed in &lt;a href="https://github.com/ente/ente/pull/14889"&gt;a second 33-language pass&lt;/a&gt;; the remaining opened changes are dependency and test-infrastructure work.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 23, 2026 - 38 shipped, 10 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 17:35:20 +0000</pubDate>
-      <description>&lt;p&gt;A major Rewind polish pass shipped across mobile Photos, improving loading, playback, navigation, exports, badges, and visual details. Web and platform updates also refine settings, galleries, Android media picking, desktop packaging, and server reliability.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Photos mobile — Rewind:&lt;/strong&gt; Uploaded tunnel, mosaic, and globe photos now load from and persist in a disk cache, with retries for failed thumbnails (&lt;a href="https://github.com/ente/ente/pull/14868"&gt;#14868&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14861"&gt;#14861&lt;/a&gt;). This should reduce blank or slow photos and avoid reloading them on every launch.&lt;/li&gt;
-&lt;li&gt;Rewind exports now play every card at viewer speed, end with a three-second Ente outro, and keep the final card visible while rendering (&lt;a href="https://github.com/ente/ente/pull/14839"&gt;#14839&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14864"&gt;#14864&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14867"&gt;#14867&lt;/a&gt;). “Save video” also saves to the phone gallery and backs it up to Ente (&lt;a href="https://github.com/ente/ente/pull/14859"&gt;#14859&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Rewind’s tunnel is easier to use, with clearer landing guidance, tap-to-continue behavior, blurred stretched edges, and protection against accidental double taps (&lt;a href="https://github.com/ente/ente/pull/14843"&gt;#14843&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14857"&gt;#14857&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14844"&gt;#14844&lt;/a&gt;). Its entry points, places chapter, summary controls, copy, badges, and face-selection rules also received final polish (&lt;a href="https://github.com/ente/ente/pull/14840"&gt;#14840&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14848"&gt;#14848&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14858"&gt;#14858&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14851"&gt;#14851&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14852"&gt;#14852&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; Custom domains, What’s new, Hidden, and Archive interfaces were refreshed for clearer setup and navigation (&lt;a href="https://github.com/ente/ente/pull/14865"&gt;#14865&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14831"&gt;#14831&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14818"&gt;#14818&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Mobile and platform:&lt;/strong&gt; Android’s picker now supports local galleries and search (&lt;a href="https://github.com/ente/ente/pull/14808"&gt;#14808&lt;/a&gt;); Locker uses safer native file openers (&lt;a href="https://github.com/ente/ente/pull/14838"&gt;#14838&lt;/a&gt;); People covers honor the selected face (&lt;a href="https://github.com/ente/ente/pull/14823"&gt;#14823&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Server and docs:&lt;/strong&gt; Added an SMTP mode for relays that cannot use STARTTLS (&lt;a href="https://github.com/ente/ente/pull/14821"&gt;#14821&lt;/a&gt;), fixed database connection leaks (&lt;a href="https://github.com/ente/ente/pull/14836"&gt;#14836&lt;/a&gt;), and expanded Photos/Auth FAQs (&lt;a href="https://github.com/ente/ente/pull/14833"&gt;#14833&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14618"&gt;#14618&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Upcoming account security:&lt;/strong&gt; CLI support for email MFA, authenticator disabling, and email changes (&lt;a href="https://github.com/ente/ente/pull/14849"&gt;#14849&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; Better gallery error feedback and a collapsed Home navigation panel (&lt;a href="https://github.com/ente/ente/pull/14869"&gt;#14869&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14847"&gt;#14847&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Android picker selections will persist across Photos and Device views (&lt;a href="https://github.com/ente/ente/pull/14855"&gt;#14855&lt;/a&gt;), while Flatpak builds will defer updates to Flathub (&lt;a href="https://github.com/ente/ente/pull/14835"&gt;#14835&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Other open work covers corrected security translations (&lt;a href="https://github.com/ente/ente/pull/14850"&gt;#14850&lt;/a&gt;), private-CA trust on iOS (&lt;a href="https://github.com/ente/ente/pull/14866"&gt;#14866&lt;/a&gt;), Locker accessibility/localization (&lt;a href="https://github.com/ente/ente/pull/14828"&gt;#14828&lt;/a&gt;), server cleanup performance (&lt;a href="https://github.com/ente/ente/pull/14837"&gt;#14837&lt;/a&gt;), and a new NY.gov Auth icon (&lt;a href="https://github.com/ente/ente/pull/14820"&gt;#14820&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
