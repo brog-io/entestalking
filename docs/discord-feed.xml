@@ -4,7 +4,23 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Thu, 24 Dec 2026 14:15:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 14:12:11 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 25, 2026 - 12 messages in 3 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-25</guid>
+      <pubDate>Fri, 25 Dec 2026 14:12:11 +0000</pubDate>
+      <description>&lt;p&gt;Activity was light but varied, with discussions spanning Ente Photos, self-hosting migrations, and general tech news. The busiest channels were &lt;strong&gt;#photos&lt;/strong&gt; and &lt;strong&gt;#off-topic&lt;/strong&gt;.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;Six messages from four participants covered switching self-hosted storage from MinIO to Garage and moving backups from Wasabi to OVHCloud for lower cost. Members also discussed Portainer versus Arcane, asked about syncing Apple Photos notes to Ente Photos, and shared a favorite image from Ente Rewind.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Five messages included a &lt;a href="https://www.tomshardware.com/software/linux/linux-7-5-makes-cheap-usb-flash-drives-up-to-3x-faster-self-described-not-a-c-dev-fixed-a-years-long-bug-w"&gt;Tom’s Hardware article about Linux 7.5 improving USB flash-drive performance&lt;/a&gt;, further comments on Arcane’s features, and Christmas greetings.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;One newcomer introduced themselves as an Ente Auth user and suggested adding the ability to save backup codes on a phone.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 24, 2026 - 16 messages in 6 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -541,28 +557,6 @@
 
 &lt;h3&gt;#auth&lt;/h3&gt;
 &lt;p&gt;&lt;strong&gt;One message&lt;/strong&gt; reported that Ente Auth successfully updated to version 4.4.27 and that Smart App Control was no longer blocking it.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 23, 2026 - 67 messages in 5 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 18:39:51 +0000</pubDate>
-      <description>&lt;p&gt;Activity was moderate, with 67 messages across five active channels. Discussion centered on Android app distribution, F-Droid, developer verification, and privacy-focused alternatives, alongside a smaller Ente Photos support thread.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;The busiest channel had 44 messages from three participants, focused on F-Droid, Obtanium, and the prospective Accrescent app marketplace. The conversation covered app signatures, trust models, privacy, and installation sources, with links to a Linux opsec GIF and a &lt;a href="https://www.reuters.com/technology/nvidia-reinstates-jensen-huang-ceo-2026-11-23/"&gt;Reuters article&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;With 19 messages from five participants, members discussed a broken F-Droid description link to &lt;a href="https://github.com/ente/en"&gt;Ente’s GitHub repository&lt;/a&gt;, potentially outdated product images, and the impact of Google’s upcoming developer-verification requirements on F-Droid and third-party APKs. A further message mentioned video streaming in the Ente Photos desktop app.&lt;/p&gt;
-
-&lt;h3&gt;#memes&lt;/h3&gt;
-&lt;p&gt;Two messages shared a &lt;a href="https://vxtwitter.com/thegameverse/status/2124123812912669088"&gt;link&lt;/a&gt; and an attachment.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;A user reported that Ente Auth version 4.4.26 works correctly and that the downloaded ZIP launched successfully.&lt;/p&gt;
-
-&lt;h3&gt;#clicks&lt;/h3&gt;
-&lt;p&gt;A single click-related message mentioned Washington Dulles Airport.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
