@@ -4,7 +4,26 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Fri, 25 Dec 2026 14:12:11 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:37:05 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 26, 2026 - 9 messages in 4 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 13:37:05 +0000</pubDate>
+      <description>&lt;p&gt;Activity was light over the past day, with 9 messages from 7 participants across four channels. Conversation included holiday greetings, a setup migration, a shared article, and casual photo chatter.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Five messages from three participants covered Christmas greetings, a setup migration to Git and Arcane, and a shared &lt;a href="https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"&gt;article about OpenAI&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;Two participants exchanged a brief question and answer identifying a pictured subject as Mefi.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;One new member shared that they use Ente Authenticator, Photos, and Locker on Android and desktop.&lt;/p&gt;
+
+&lt;h3&gt;#clicks&lt;/h3&gt;
+&lt;p&gt;One holiday greeting came from Maui.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 25, 2026 - 12 messages in 3 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -541,22 +560,6 @@
 
 &lt;h3&gt;#introduce-yourself&lt;/h3&gt;
 &lt;p&gt;One participant shared a cat-themed reaction.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 24, 2026 - 28 messages in 3 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 18:09:14 +0000</pubDate>
-      <description>&lt;p&gt;The Ente Community saw light-to-moderate activity across four channels, with 28 messages sampled overall. Conversation was led by off-topic discussion, alongside feature requests and an Ente Auth update.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;18 messages from 4 participants&lt;/strong&gt; covered NVIDIA-related memes and reactions, plus a discussion about whether an email address visible in an attachment constituted inadvertent self-doxxing. Members also shared links to &lt;a href="https://fxtwitter.com/Breaking911/status/2124942897942282449"&gt;Breaking911&lt;/a&gt; and &lt;a href="https://jaydip.me/notes#24/11/2026"&gt;Jaydip’s notes&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;9 messages from 4 participants&lt;/strong&gt; focused on improving the photo picker, including album access, favorites, search, and a more familiar app-style interface. A participant said these changes are expected in an upcoming release, hopefully this month; another asked about sharing machine-learning results with family members.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;&lt;strong&gt;One message&lt;/strong&gt; reported that Ente Auth successfully updated to version 4.4.27 and that Smart App Control was no longer blocking it.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
