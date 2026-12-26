@@ -4,7 +4,26 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Fri, 25 Dec 2026 13:14:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 12:35:18 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 26, 2026 - 1 shipped, 3 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 12:35:18 +0000</pubDate>
+      <description>&lt;p&gt;Today’s shipped change improves the desktop photo-upload experience, while in-progress work targets more consistent timestamp imports and tighter server-side security. Backend maintenance also prepares Ente’s Stripe integration for the next webhook flow.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Desktop Photos:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15765"&gt;Add photos is now disabled during uploads in empty albums&lt;/a&gt;, while remaining visible. It automatically becomes available again when the manual or watched-folder upload finishes.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Web Photos:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15770"&gt;iOS-style OneDrive filenames will be interpreted as UTC&lt;/a&gt; when no embedded capture date exists, making imported timestamps consistent regardless of the importing computer’s time zone.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Server security:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15767"&gt;Client-IP resolution will fail closed without a trusted proxy configuration&lt;/a&gt;, preventing spoofed forwarded IPs from undermining IP-based rate limits.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Server billing:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15762"&gt;Legacy Stripe webhook handling is being removed&lt;/a&gt; in favor of signed webhook verification and updated subscription-event tests. The change is intended to be merged and deployed after the stated compatibility window.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 25, 2026 - 5 shipped, 5 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -729,29 +748,6 @@
 &lt;li&gt;A desktop 2.0 release-fix bundle improves archived-album navigation, video download controls, and album sharing badges (&lt;a href="https://github.com/ente/ente/pull/14942"&gt;#14942&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;Upcoming reliability and security work includes safer recovery-key handling and clearer TOTP errors (&lt;a href="https://github.com/ente/ente/pull/14932"&gt;#14932&lt;/a&gt;), multipart-upload cleanup and reuse (&lt;a href="https://github.com/ente/ente/pull/14927"&gt;#14927&lt;/a&gt;), and a BIGINT queue migration for high-volume deployments (&lt;a href="https://github.com/ente/ente/pull/14963"&gt;#14963&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;Auth is adding a Barberia issuer icon (&lt;a href="https://github.com/ente/ente/pull/14926"&gt;#14926&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 24, 2026 - 51 shipped, 10 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 17:05:48 +0000</pubDate>
-      <description>&lt;p&gt;Today’s changes were led by a substantial Ente Photos Rewind push, with faster loading, smoother exports, and launch preparation. Account administration also gained family-plan and security controls, while Photos web and desktop continued their interface refresh.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Accounts and CLI:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14906"&gt;Family plan management&lt;/a&gt; is now available through the Rust accounts library and &lt;code&gt;ente account family&lt;/code&gt; commands, including creating families, inviting or removing members, setting storage limits, and leaving a family. The CLI also gained &lt;a href="https://github.com/ente/ente/pull/14849"&gt;email MFA, authenticator disabling, and email-change commands&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos mobile — Rewind:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14924"&gt;Rewind can appear as soon as the library syncs&lt;/a&gt;, while ML-powered cards populate once indexing reaches 90%. Its story now loads only referenced files via &lt;a href="https://github.com/ente/ente/pull/14921"&gt;faster report-based loading&lt;/a&gt;, retries after sync through &lt;a href="https://github.com/ente/ente/pull/14899"&gt;additional refresh logic&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/14923"&gt;pre-renders share videos in the background&lt;/a&gt; on capable phones.&lt;/li&gt;
-  &lt;li&gt;Rewind also received &lt;a href="https://github.com/ente/ente/pull/14861"&gt;disk-cached thumbnails with retries&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14919"&gt;its own remotely changeable music manifest&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14917"&gt;haptic globe feedback&lt;/a&gt;, and a &lt;a href="https://github.com/ente/ente/pull/14892"&gt;new video-export end card&lt;/a&gt;. It is prepared for launch while remaining gated until December 5 through &lt;a href="https://github.com/ente/ente/pull/14890"&gt;pre-generation work&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos web and desktop:&lt;/strong&gt; The desktop app began its &lt;a href="https://github.com/ente/ente/pull/14907"&gt;2.0 beta&lt;/a&gt; and received updated &lt;a href="https://github.com/ente/ente/pull/14920"&gt;What’s New content&lt;/a&gt;. Web gained more consistent dialogs and dropdowns via &lt;a href="https://github.com/ente/ente/pull/14910"&gt;UI refreshes&lt;/a&gt;, improved keyboard focus handling in the viewer through &lt;a href="https://github.com/ente/ente/pull/14908"&gt;follow-up accessibility fixes&lt;/a&gt;, and a &lt;a href="https://github.com/ente/ente/pull/14847"&gt;collapsed Home navigation panel&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;Smaller user-facing updates include the &lt;a href="https://github.com/ente/ente/pull/14820"&gt;NY.gov Auth icon&lt;/a&gt;, corrected security and deletion translations across 14 languages in &lt;a href="https://github.com/ente/ente/pull/14850"&gt;the mobile apps&lt;/a&gt;, and faster large-image decoding in &lt;a href="https://github.com/ente/ente/pull/14891"&gt;Photos’ image pipeline&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14893"&gt;Screen-sized JPEG previews&lt;/a&gt; should make viewers and slideshows become clear faster, while &lt;a href="https://github.com/ente/ente/pull/14884"&gt;reusing photo bytes in the editor&lt;/a&gt; reduces duplicate loading. &lt;a href="https://github.com/ente/ente/pull/14902"&gt;Paged selection actions and faster sheet gestures&lt;/a&gt; are also in review.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Onboarding and Ensu:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14883"&gt;A redesigned permission screen&lt;/a&gt; is coming for users continuing without an account, and &lt;a href="https://github.com/ente/ente/pull/14898"&gt;manual notes-index updates&lt;/a&gt; are being added across Android, iOS, and desktop.&lt;/li&gt;
-  &lt;li&gt;Additional translation corrections are proposed in &lt;a href="https://github.com/ente/ente/pull/14889"&gt;a second 33-language pass&lt;/a&gt;; the remaining opened changes are dependency and test-infrastructure work.&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
