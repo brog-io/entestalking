@@ -4,7 +4,26 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Sat, 26 Dec 2026 13:37:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:50:45 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 27, 2026 - 31 messages in 4 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 13:50:45 +0000</pubDate>
+      <description>&lt;p&gt;The Ente Community saw light-to-moderate activity, led by an extended off-topic discussion about RSS, Reddit, Mastodon, and Android tablets. Smaller conversations covered photo organization, Ente product ideas, and the purpose of Spaces.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;With 20 messages from five participants, the channel focused on RSS sources and discovery, Mastodon feeds, and Reddit’s decision to discontinue RSS. Members also discussed Reddit alternatives, shared a &lt;a href="https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna"&gt;Futurism article&lt;/a&gt;, considered Android tablets under $700 with stylus support, and exchanged some light personal chatter.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;Eight messages from five participants covered a Lightroom plugin, requests for custom drag-and-drop album sorting, and interest in expanding Ente beyond Photos and Authenticator to services such as mail, sheets, docs, drive, and notes. One participant suggested continuing the broader product discussion in another channel.&lt;/p&gt;
+
+&lt;h3&gt;#space&lt;/h3&gt;
+&lt;p&gt;Two participants asked what Spaces does; it was described as being similar to Instagram, but limited to people you know.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;One new member introduced themselves after installing Ensu.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 26, 2026 - 9 messages in 4 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -543,23 +562,6 @@
 
 &lt;h3&gt;#off-topic&lt;/h3&gt;
 &lt;p&gt;One link was shared to a TechCrunch report about 1Password’s internal systems being breached while customer passwords remained safe.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 25, 2026 - 17 messages in 3 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 17:31:32 +0000</pubDate>
-      <description>&lt;h3&gt;Daily recap&lt;/h3&gt;
-&lt;p&gt;Activity was concentrated in &lt;strong&gt;#photos&lt;/strong&gt;, with follow-up discussion about release timing, Rewind, and shared-photo ownership. &lt;strong&gt;#off-topic&lt;/strong&gt; also had a brief conversation about backup strategies.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;With 11 messages from 8 participants, the channel covered a creation-date fix, the upcoming Rewind release, and plans to treat shared photos as first-party items. The Ente team said Rewind is keeping them busy, shared-photo support has no ETA, and shared items can now be added to personal albums as copies. A participant also asked about the status of a &lt;a href="https://github.com/ente/ente/discussions/790"&gt;GitHub discussion&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;Five messages from 4 participants focused on storing files across laptops, cloud storage, and USB drives. The &lt;strong&gt;3-2-1 backup&lt;/strong&gt; approach—three copies, two media types, and one off-site copy—was recommended.&lt;/p&gt;
-
-&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
-&lt;p&gt;One participant shared a cat-themed reaction.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
