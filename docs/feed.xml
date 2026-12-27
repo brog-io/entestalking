@@ -4,7 +4,27 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Sat, 26 Dec 2026 12:35:18 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 12:47:24 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 27, 2026 - 2 shipped, 3 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:47:24 +0000</pubDate>
+      <description>&lt;p&gt;Ente shipped a smoother Android photo-viewing flow and completed a cleanup of legacy Stripe webhook handling. In progress are server-side reliability and performance fixes, along with support for an additional Register.it logo.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Ente Photos (mobile):&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/14758"&gt;Closing photos opened from another app now removes Ente from recents&lt;/a&gt;, making Ente behave more like Google Photos when used as an external gallery.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Server:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15762"&gt;Legacy Stripe webhook handling was removed&lt;/a&gt;. Stripe events now use signed, release-compatible webhook validation, with expanded coverage for subscription updates.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Server reliability:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15773"&gt;Fix an off-by-one error in metadata cleanup&lt;/a&gt; that could trim a timestamp group incorrectly and leave the cleanup cursor stuck.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Server performance:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15772"&gt;Batch public-album participant lookups&lt;/a&gt; to reduce separate database lookups while preserving existing masking, ordering, and fallback behavior.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Branding:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15774"&gt;Add the Register.it logo&lt;/a&gt; to the available logo entries.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 26, 2026 - 1 shipped, 3 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -725,29 +745,6 @@
 &lt;li&gt;Offline Photos ML results may be carried into uploaded files to avoid re-indexing after sign-in (&lt;a href="https://github.com/ente/ente/pull/14989"&gt;#14989&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;Ensu is unifying and hardening tool calling across desktop and mobile (&lt;a href="https://github.com/ente/ente/pull/14998"&gt;#14998&lt;/a&gt;), while deployment/signing isolation work is also underway (&lt;a href="https://github.com/ente/ente/pull/14995"&gt;#14995&lt;/a&gt;).&lt;/li&gt;
 &lt;li&gt;Auth icon additions are proposed for Mail-in-a-Box and Babel Group (&lt;a href="https://github.com/ente/ente/pull/14990"&gt;#14990&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14967"&gt;#14967&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 25, 2026 - 41 shipped, 6 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 16:54:36 +0000</pubDate>
-      <description>&lt;p&gt;A major focus today was polishing Ente Photos, especially the Rewind experience, while making photo review and sharing workflows more reliable. Several backend, desktop, and Auth improvements also shipped, with more release-focused fixes in progress.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Ente Photos Rewind:&lt;/strong&gt; Rewind now supports Dutch, German, French, Spanish, Italian, and Portuguese copy, catches up after new backups, and remembers the music mute setting (&lt;a href="https://github.com/ente/ente/pull/14965"&gt;#14965&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14964"&gt;#14964&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14952"&gt;#14952&lt;/a&gt;). Its photo-count card has regained the photo burst, the Top % animation is substantially lighter, and the tunnel landing uses sharper images (&lt;a href="https://github.com/ente/ente/pull/14959"&gt;#14959&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14956"&gt;#14956&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14951"&gt;#14951&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Rewind sharing is faster and more dependable: videos can render in the background, exports are about a third faster, and cover images no longer intermittently show incomplete artwork (&lt;a href="https://github.com/ente/ente/pull/14923"&gt;#14923&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14946"&gt;#14946&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14944"&gt;#14944&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14953"&gt;#14953&lt;/a&gt;). Rewind also appears without waiting for ML, with ML cards filling in as indexing progresses (&lt;a href="https://github.com/ente/ente/pull/14924"&gt;#14924&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14943"&gt;#14943&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos workflows:&lt;/strong&gt; Old photo review is now available to everyone, with smoother thumbnail loading and full-gallery viewing (&lt;a href="https://github.com/ente/ente/pull/14945"&gt;#14945&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14939"&gt;#14939&lt;/a&gt;). Android picker selections persist between Photos and Device, and Guest view now hides sharing, deletion, and album actions (&lt;a href="https://github.com/ente/ente/pull/14855"&gt;#14855&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14957"&gt;#14957&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;CLI and platform reliability:&lt;/strong&gt; The CLI now supports family plan management (&lt;a href="https://github.com/ente/ente/pull/14906"&gt;#14906&lt;/a&gt;), while desktop logging no longer loops when its output pipe closes (&lt;a href="https://github.com/ente/ente/pull/14715"&gt;#14715&lt;/a&gt;). Server metadata writes now handle concurrent updates safely (&lt;a href="https://github.com/ente/ente/pull/14931"&gt;#14931&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;Photos public metadata updates are being batched in groups of 1,000, improving large edits and partial-retry behavior (&lt;a href="https://github.com/ente/ente/pull/14955"&gt;#14955&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;A desktop 2.0 release-fix bundle improves archived-album navigation, video download controls, and album sharing badges (&lt;a href="https://github.com/ente/ente/pull/14942"&gt;#14942&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Upcoming reliability and security work includes safer recovery-key handling and clearer TOTP errors (&lt;a href="https://github.com/ente/ente/pull/14932"&gt;#14932&lt;/a&gt;), multipart-upload cleanup and reuse (&lt;a href="https://github.com/ente/ente/pull/14927"&gt;#14927&lt;/a&gt;), and a BIGINT queue migration for high-volume deployments (&lt;a href="https://github.com/ente/ente/pull/14963"&gt;#14963&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Auth is adding a Barberia issuer icon (&lt;a href="https://github.com/ente/ente/pull/14926"&gt;#14926&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
