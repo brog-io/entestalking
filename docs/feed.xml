@@ -4,7 +4,34 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Sun, 27 Dec 2026 12:47:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 15:47:18 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 28, 2026 - 9 shipped, 7 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 15:47:18 +0000</pubDate>
+      <description>&lt;p&gt;Today’s changes improve Photos on iOS and desktop, address several reliability issues, and continue moving album-invitation workflows into Feed. Upcoming work includes mixed-selection actions, subscription messaging fixes, and Space account authentication.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15788"&gt;iOS Photos Lab now browses local photos and videos&lt;/a&gt; with on-device previews first and sharper iCloud images as needed.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15783"&gt;Faster iOS library scans and thumbnail lookups&lt;/a&gt; should make browsing selected libraries more responsive.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15786"&gt;Android compute no longer pauses unnecessarily&lt;/a&gt; when newer devices report an unrecognized battery-health value but thermal status and other readings are healthy.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos desktop:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15779"&gt;TIFF and DNG uploads now work when image metadata is beyond the first file chunk&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos desktop/web:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15743"&gt;The 2.0.1 release candidate restores the internal-user gate for photobook creation&lt;/a&gt; and removes the feature from release notes while QA continues.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos documentation:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15784"&gt;Gallery mode is now documented as discontinued&lt;/a&gt;, with related setup and FAQ content removed; &lt;a href="https://github.com/ente/ente/pull/15785"&gt;its warning was changed to a note&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Auth and server:&lt;/strong&gt; Auth gained a &lt;a href="https://github.com/ente/ente/pull/15776"&gt;SimpleFIN icon&lt;/a&gt;, while &lt;a href="https://github.com/ente/ente/pull/15781"&gt;Hello emails now use a valid ente.io sender address&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15797"&gt;Delete and Edit time for mixed selections&lt;/a&gt; would allow actions on owned items while clearly reporting shared files that were skipped.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile/web:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15792"&gt;Album invitations in Feed&lt;/a&gt; would let users approve or reject invitations, optionally auto-accept future albums, and refresh approved albums; &lt;a href="https://github.com/ente/ente/pull/15795"&gt;the web UI and WASM bindings&lt;/a&gt; extend this to Photos web.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Server:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15791"&gt;Space apps could use Space account tokens&lt;/a&gt; without creating browser sessions, with access restricted to Space features.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Billing and infrastructure:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15796"&gt;preserve subscription upgrade dates&lt;/a&gt; and improve thank-you messages; &lt;a href="https://github.com/ente/ente/pull/15775"&gt;replicate rows to every target bucket&lt;/a&gt; instead of stopping after the first.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15794"&gt;A 3CX icon&lt;/a&gt; is under review.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 27, 2026 - 2 shipped, 3 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -720,31 +747,6 @@
   &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15017"&gt;Cap Rust HEIC decoding at 4096 px on phones with under 5 GB of RAM&lt;/a&gt; to reduce peak memory use.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Documentation:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15011"&gt;Refresh Photos onboarding, backup, swipe-to-select, and sign-up screenshots&lt;/a&gt;.&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15006"&gt;Add custom icons for 14 more services&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 26, 2026 - 41 shipped, 7 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 16:32:10 +0000</pubDate>
-      <description>&lt;p&gt;Ente Photos shipped a broad set of performance, reliability, and Rewind improvements, while Ente Auth gained companion apps for Apple Watch and Wear OS. Several server and desktop changes also improve upload concurrency, syncing, and packaging workflows.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; The viewer and slideshows now load screen-sized JPEG previews, making large photos appear sharp much faster, with lower memory use (&lt;a href="https://github.com/ente/ente/pull/14893"&gt;#14893&lt;/a&gt;). Android now uses the Rust HEIC decoder for everyone, with faster bounded decoding and smaller JPEG hand-offs (&lt;a href="https://github.com/ente/ente/pull/14981"&gt;#14981&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14979"&gt;#14979&lt;/a&gt;); HEIC pixels also travel directly to Flutter without an extra JPEG encode/decode step (&lt;a href="https://github.com/ente/ente/pull/14997"&gt;#14997&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Rewind now supports Dutch, German, French, Spanish, Italian, and Portuguese, refreshes sooner after new backups or ML indexing, reuses shared videos across sessions, and fixes background Favorites lookup (&lt;a href="https://github.com/ente/ente/pull/14965"&gt;#14965&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14964"&gt;#14964&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14972"&gt;#14972&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14966"&gt;#14966&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14970"&gt;#14970&lt;/a&gt;). Selection actions, Android gesture handling, background localization, and offline ML storage also improved (&lt;a href="https://github.com/ente/ente/pull/14902"&gt;#14902&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14594"&gt;#14594&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14975"&gt;#14975&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14996"&gt;#14996&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14978"&gt;#14978&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; Ente Auth now has offline Apple Watch and Wear OS companions for viewing synced TOTP and Steam codes (&lt;a href="https://github.com/ente/ente/pull/14999"&gt;#14999&lt;/a&gt;). Wear OS builds are uploaded to the correct internal testing track (&lt;a href="https://github.com/ente/ente/pull/15000"&gt;#15000&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Server and CLI:&lt;/strong&gt; Upload creation holds fewer database locks, collection diffs have a supporting index, trash processing returns faster, and cleanup no longer holds transactions across S3 calls (&lt;a href="https://github.com/ente/ente/pull/14984"&gt;#14984&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14993"&gt;#14993&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14974"&gt;#14974&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14837"&gt;#14837&lt;/a&gt;). The Rust CLI can list people and filter files by person (&lt;a href="https://github.com/ente/ente/pull/14983"&gt;#14983&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;&lt;strong&gt;Desktop and web:&lt;/strong&gt; Flatpak builds now leave updating to Flathub and no longer show a stray menu separator (&lt;a href="https://github.com/ente/ente/pull/14835"&gt;#14835&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14973"&gt;#14973&lt;/a&gt;). Video volume can be adjusted with the Up and Down keys on web (&lt;a href="https://github.com/ente/ente/pull/14359"&gt;#14359&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Other merged work included accessibility and localization fixes, export metadata preservation, and routine dependency, documentation, and build improvements.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;Upcoming public-album moderation:&lt;/strong&gt; Owners may soon be able to require approval for guest uploads, with server-side pending states and a mobile review interface (&lt;a href="https://github.com/ente/ente/pull/14987"&gt;#14987&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14988"&gt;#14988&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Offline Photos ML results may be carried into uploaded files to avoid re-indexing after sign-in (&lt;a href="https://github.com/ente/ente/pull/14989"&gt;#14989&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Ensu is unifying and hardening tool calling across desktop and mobile (&lt;a href="https://github.com/ente/ente/pull/14998"&gt;#14998&lt;/a&gt;), while deployment/signing isolation work is also underway (&lt;a href="https://github.com/ente/ente/pull/14995"&gt;#14995&lt;/a&gt;).&lt;/li&gt;
-&lt;li&gt;Auth icon additions are proposed for Mail-in-a-Box and Babel Group (&lt;a href="https://github.com/ente/ente/pull/14990"&gt;#14990&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/14967"&gt;#14967&lt;/a&gt;).&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
