@@ -4,7 +4,29 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Sun, 27 Dec 2026 13:50:45 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 17:08:20 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 28, 2026 - 34 messages in 5 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-28</guid>
+      <pubDate>Mon, 28 Dec 2026 17:08:20 +0000</pubDate>
+      <description>&lt;p&gt;Activity was moderate across five channels, led by an extended off-topic discussion and several Ente product questions. Photos and Locker saw the most product-focused conversation, with updates and help resources shared.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;14 messages from 2 participants focused on the risks of relying on a single suite, including centralization, price increases, government pressure, and the difficulty of leaving entrenched services.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;11 messages from 5 participants covered Ente’s storage locations and the discontinuation of the “Continue without an account” flow. Participants discussed how gallery mode behaves for existing logged-out users and shared the &lt;a href="https://github.com/ente/ente/releases/tag/photos-v1.3.73"&gt;Photos v1.3.73 release&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/15784"&gt;related pull request&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3&gt;#locker&lt;/h3&gt;
+&lt;p&gt;Six messages from 2 participants clarified legacy kit creation. The web app does not currently support creating legacy kits, so the mobile app is required; a &lt;a href="https://ente.com/help/locker/features/legacy/legacy-kits#manage-a-legacy-kit"&gt;help page&lt;/a&gt; was also referenced, and trusted contacts are not required.&lt;/p&gt;
+
+&lt;h3&gt;#auth&lt;/h3&gt;
+&lt;p&gt;Two messages highlighted a &lt;a href="https://ente.com/blog/build-day/"&gt;Build Day update&lt;/a&gt; suggesting Ente Auth may get watch clients and a browser extension. The discussion also mentioned the potential for a two-key design combining a secret key and master password.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;One new member introduced herself from Belarus and shared that she has used Ente Photos as a Google Photos replacement for several months.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 27, 2026 - 31 messages in 4 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -549,19 +571,6 @@
 
 &lt;h3&gt;#auth&lt;/h3&gt;
 &lt;p&gt;Two participants exchanged two messages about resolving an iOS issue: uninstalling and reinstalling the app, then importing from a backup.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 26, 2026 - 7 messages in 2 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 17:13:59 +0000</pubDate>
-      <description>&lt;p&gt;Activity was light over the past day, with 7 messages across two channels. Discussion focused mainly on authenticator app improvements and account migration support, alongside one security-related article share.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;Six messages from five participants covered a &lt;a href="https://github.com/ente/ente/discussions/14709"&gt;GitHub feature discussion&lt;/a&gt; involving shared symbols or logos, including copyright and backup-size considerations. A user also asked about moving data from an older phone to a new one; the suggested approach was to reinstall the iOS app and import the backup.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;One link was shared to a TechCrunch report about 1Password’s internal systems being breached while customer passwords remained safe.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
