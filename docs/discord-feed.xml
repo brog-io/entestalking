@@ -4,7 +4,32 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Mon, 28 Dec 2026 17:08:20 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 15:20:49 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 29, 2026 - 51 messages in 6 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 15:20:49 +0000</pubDate>
+      <description>&lt;p&gt;Activity was led by &lt;strong&gt;#photos&lt;/strong&gt;, with discussion around Ente Gallery, long-term reliability, and photo exports. Smaller conversations covered centralization concerns, Locker legacy kits, Auth development, and upcoming Space apps.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;Thirty messages from 12 participants focused on Gallery mode’s business rationale and future native-app direction, alongside concerns about export reliability, offline backups, album folders, and Ente’s longevity. Shared resources included the &lt;a href="https://ente.com/blog/longevity/"&gt;longevity blog post&lt;/a&gt;, a request to send export logs to support, and the &lt;a href="https://github.com/marclawclaw/ente-cell"&gt;ente-cell project&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Eight messages from one participant examined the risks of centralization, provider price increases, government pressure, vendor lock-in, and trusting organizations over long timescales.&lt;/p&gt;
+
+&lt;h3&gt;#locker&lt;/h3&gt;
+&lt;p&gt;Six messages clarified that legacy kits can be created without trusted contacts, but the Locker web app currently lacks creation support; the mobile app is required. The discussion referenced the &lt;a href="https://ente.com/help/locker/features/legacy/legacy-kits#manage-a-legacy-kit"&gt;legacy kit documentation&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3&gt;#auth&lt;/h3&gt;
+&lt;p&gt;Four messages highlighted possible Auth watch clients and a browser extension via the &lt;a href="https://ente.com/blog/build-day/"&gt;Build Day announcement&lt;/a&gt;, discussed a two-key security design, and covered handling light and dark icon themes in the app.&lt;/p&gt;
+
+&lt;h3&gt;#space&lt;/h3&gt;
+&lt;p&gt;Two messages compared Space with Instagram or Pixelfed and shared a commit for native Space apps: &lt;a href="https://github.com/ente/ente/commit/39269b44cc913b9390f9e72d329b44f559bebc8b"&gt;GitHub&lt;/a&gt;.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;One new member, Ocelot, said hello from the US.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 28, 2026 - 34 messages in 5 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -558,19 +583,6 @@
 
 &lt;h3&gt;#introduce-yourself&lt;/h3&gt;
 &lt;p&gt;Three participants introduced themselves, including new users praising Ente Auth’s design while calling for more attention to Ente Photos; the channel also included a brief wave.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 27, 2026 - 13 messages in 2 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 16:55:13 +0000</pubDate>
-      <description>&lt;p&gt;The server saw light activity across two channels, with 13 messages focused on tech news, software concerns, and a brief iOS troubleshooting exchange.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;With 11 messages from five participants, discussion covered reports involving the Pentagon and Nvidia, concerns about Raycast’s perceived “enshittification” and VC funding, and Netherlands–US tensions over ASML export sanctions. Shared links included &lt;a href="https://www.washingtonpost.com/technology/2026/11/25/hegseth-pentagon-officials-floated-using-wartime-law-reappoint-nvidia-ceo/"&gt;a Washington Post report&lt;/a&gt;, &lt;a href="https://www.wsj.com/finance/stocks/nvidia-china-executive-affair-jay-puri-cenly-chen-a42d733b"&gt;a Wall Street Journal article&lt;/a&gt;, and &lt;a href="https://nltimes.nl/2026/11/26/netherlands-draws-line-us-plan-restrict-asml-exports-china"&gt;an NL Times article on ASML exports&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#auth&lt;/h3&gt;
-&lt;p&gt;Two participants exchanged two messages about resolving an iOS issue: uninstalling and reinstalling the app, then importing from a backup.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
