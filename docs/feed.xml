@@ -4,7 +4,32 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Mon, 28 Dec 2026 15:47:18 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 14:40:37 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 29, 2026 - 27 shipped, 10 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 14:40:37 +0000</pubDate>
+      <description>&lt;p&gt;Ente shipped a substantial foundation for native Ente Space apps alongside several Photos and Auth usability improvements. Work in progress focuses on local photo-library integration, album-invitation handling, and reliability fixes across desktop, web, and CLI.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Ente Space:&lt;/strong&gt; Native iOS and Android apps, including home-screen widgets and shared account flows, are now in the repository via &lt;a href="https://github.com/ente/ente/pull/15837"&gt;#15837&lt;/a&gt;. They are powered by the saved-account Rust client and native bindings from &lt;a href="https://github.com/ente/ente/pull/15821"&gt;#15821&lt;/a&gt;, while &lt;a href="https://github.com/ente/ente/pull/15820"&gt;#15820&lt;/a&gt; enables passkey return flows. Space tokens are also handled separately from Photos and Locker sessions through &lt;a href="https://github.com/ente/ente/pull/15791"&gt;#15791&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/15805"&gt;#15805&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photos:&lt;/strong&gt; Photobook now supports book-wide layouts, margins, and multiline cover titles that carry through to print in &lt;a href="https://github.com/ente/ente/pull/15831"&gt;#15831&lt;/a&gt;. Mixed selections can now use Delete and Edit time where appropriate, with clear skipped-file feedback, via &lt;a href="https://github.com/ente/ente/pull/15797"&gt;#15797&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Photos Web and Desktop now provide Legacy account-recovery management, including trusted contacts and recovery waiting periods, in &lt;a href="https://github.com/ente/ente/pull/15804"&gt;#15804&lt;/a&gt;. Places also explains that grouping happens locally while loading in &lt;a href="https://github.com/ente/ente/pull/15813"&gt;#15813&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; The no-account path now clearly says “Continue without an account,” and tag reordering is separated from sorting in &lt;a href="https://github.com/ente/ente/pull/15818"&gt;#15818&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/15817"&gt;#15817&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Locker added Brazilian Portuguese support in &lt;a href="https://github.com/ente/ente/pull/15814"&gt;#15814&lt;/a&gt;. Mobile authentication also consistently normalizes account email casing through &lt;a href="https://github.com/ente/ente/pull/15802"&gt;#15802&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Smaller documentation and maintenance updates corrected import screenshots and guidance in &lt;a href="https://github.com/ente/ente/pull/15832"&gt;#15832&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/15819"&gt;#15819&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Album invitations:&lt;/strong&gt; Photos users will be able to approve or reject album invitations directly in Feed, with optional auto-acceptance and background syncing, through &lt;a href="https://github.com/ente/ente/pull/15792"&gt;#15792&lt;/a&gt; and the web implementation in &lt;a href="https://github.com/ente/ente/pull/15795"&gt;#15795&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Photos Lab:&lt;/strong&gt; A rebuildable local gallery index and native media synchronization are underway in &lt;a href="https://github.com/ente/ente/pull/15826"&gt;#15826&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Linux Desktop will disable problematic hardware video decoding by default, with an Advanced preference to re-enable it, in &lt;a href="https://github.com/ente/ente/pull/15836"&gt;#15836&lt;/a&gt;.&lt;/li&gt;
+&lt;li&gt;Additional reliability work includes avoiding unnecessary face-cluster rewrites in &lt;a href="https://github.com/ente/ente/pull/15810"&gt;#15810&lt;/a&gt;, correctly skipping unrecognized upload files in &lt;a href="https://github.com/ente/ente/pull/15803"&gt;#15803&lt;/a&gt;, and retrying interrupted CLI exports in &lt;a href="https://github.com/ente/ente/pull/15801"&gt;#15801&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 28, 2026 - 9 shipped, 7 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -722,31 +747,6 @@
   &lt;li&gt;&lt;strong&gt;Server:&lt;/strong&gt; Public magic-metadata updates would be limited to 1,000 files per request, matching the private endpoint; deployment is intended after the corresponding mobile release (&lt;a href="https://github.com/ente/ente/pull/15029"&gt;#15029&lt;/a&gt;).&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; Add a custom TheraLume issuer icon (&lt;a href="https://github.com/ente/ente/pull/15034"&gt;#15034&lt;/a&gt;) and replace the StartMail icon with a corrected color SVG (&lt;a href="https://github.com/ente/ente/pull/15024"&gt;#15024&lt;/a&gt;).&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Docs:&lt;/strong&gt; Clarify that public album links do not preserve the original folder hierarchy (&lt;a href="https://github.com/ente/ente/pull/15031"&gt;#15031&lt;/a&gt;).&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 27, 2026 - 18 shipped, 4 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 16:18:07 +0000</pubDate>
-      <description>&lt;p&gt;Today’s shipped work improves Auth organization and Apple Watch sharing, strengthens Photos reliability and image handling, and advances shared Rust infrastructure. In progress, the team is tuning Linux desktop behavior, reducing HEIC memory use on low-RAM phones, and refreshing Photos documentation.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Auth mobile:&lt;/strong&gt; Users can now &lt;a href="https://github.com/ente/ente/pull/15016"&gt;reorder, rename, and delete tags&lt;/a&gt;, with improved chip sizing and text handling. &lt;a href="https://github.com/ente/ente/pull/15021"&gt;Swiping across the code list switches between tags&lt;/a&gt;, Trash, and All.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Auth on Apple Watch:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15009"&gt;Approving watch sharing now sends all compatible accounts&lt;/a&gt; without requiring phone-side tag selection. &lt;a href="https://github.com/ente/ente/pull/15005"&gt;Setup now retries the phone handshake&lt;/a&gt; when application context is missing.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15012"&gt;What’s New now links directly to Review old photos&lt;/a&gt;. People and Memories reads &lt;a href="https://github.com/ente/ente/pull/15013"&gt;retry after temporary failures&lt;/a&gt;, while &lt;a href="https://github.com/ente/ente/pull/15007"&gt;mislabeled JPEGs preserve their EXIF orientation&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos platform:&lt;/strong&gt; Capture-time parsing is now shared between Memories and Rewind in &lt;a href="https://github.com/ente/ente/pull/15008"&gt;one common helper&lt;/a&gt;. The Rive upgrade in &lt;a href="https://github.com/ente/ente/pull/15015"&gt;0.14.11&lt;/a&gt; also includes upstream iOS teardown fixes and scripting support.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Rust and sync:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15019"&gt;Collections diff paging and tombstone handling are hardened&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/15020"&gt;vecdb now releases file locks explicitly&lt;/a&gt; to avoid read-only index failures after compaction. Encrypted ML-store support landed in &lt;a href="https://github.com/ente/ente/pull/15014"&gt;the Rust CLI library&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Security and operations:&lt;/strong&gt; Deployment and CLI signing workflows were isolated in &lt;a href="https://github.com/ente/ente/pull/14995"&gt;one change&lt;/a&gt;, while &lt;a href="https://github.com/ente/ente/pull/15010"&gt;recovery-request redaction and CLI header validation&lt;/a&gt; add safeguards. Smaller maintenance updates include &lt;a href="https://github.com/ente/ente/pull/15023"&gt;autovacuum cleanup&lt;/a&gt; and a &lt;a href="https://github.com/ente/ente/pull/15001"&gt;Dex identity-provider icon&lt;/a&gt;.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Linux desktop:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15018"&gt;Ask before hiding the app to an invisible tray&lt;/a&gt;, addressing cases where users may think closing the window quit Ente.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15017"&gt;Cap Rust HEIC decoding at 4096 px on phones with under 5 GB of RAM&lt;/a&gt; to reduce peak memory use.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Documentation:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15011"&gt;Refresh Photos onboarding, backup, swipe-to-select, and sign-up screenshots&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15006"&gt;Add custom icons for 14 more services&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
