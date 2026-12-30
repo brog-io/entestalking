@@ -4,7 +4,29 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Tue, 29 Dec 2026 15:20:49 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:38:42 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Dec 30, 2026 - 24 messages in 5 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 14:38:42 +0000</pubDate>
+      <description>&lt;p&gt;Activity was light to moderate, led by a 14-message conversation in &lt;strong&gt;#off-topic&lt;/strong&gt;. Other discussions covered photo compression, authentication icon themes, and new native Space apps, with several links shared.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Fourteen messages from five participants focused on trust in privacy companies such as Proton and Ente versus self-hosting. The conversation also touched on self-hosting confidence, future NAS plans, and some casual GIFs and reactions.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;Four participants exchanged four messages about the long-requested possibility of photo compression and how to avoid creating duplicate files. MisterPine shared an &lt;a href="https://github.com/Mr-Pine/ente-federation-proxy"&gt;Ente federation proxy&lt;/a&gt; for public album share links.&lt;/p&gt;
+
+&lt;h3&gt;#auth&lt;/h3&gt;
+&lt;p&gt;Two participants discussed adding auth-app icons and handling light and dark themes. The response explained that Ente Auth manages the theme in code, allowing a single SVG for appropriately configured icons.&lt;/p&gt;
+
+&lt;h3&gt;#space&lt;/h3&gt;
+&lt;p&gt;Two messages included an announcement of &lt;a href="https://github.com/ente/ente/commit/39269b44cc913b9390f9e72d329b44f559bebc8b"&gt;native apps for Space&lt;/a&gt; and a reaction GIF.&lt;/p&gt;
+
+&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
+&lt;p&gt;Two brief introductions: one greeting and one note from a member in China.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 29, 2026 - 51 messages in 6 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -567,22 +589,6 @@
 
 &lt;h3&gt;#memes&lt;/h3&gt;
 &lt;p&gt;One participant shared an attachment.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 28, 2026 - 15 messages in 3 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-28</guid>
-      <pubDate>Sat, 28 Nov 2026 15:45:45 +0000</pubDate>
-      <description>&lt;p&gt;Activity was light, with 15 messages from 10 participants across three channels. Discussion centered on Ente Photos feature ideas and coordination around a community event.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;With 8 messages from 5 participants, members shared links about &lt;a href="https://www.linkedin.com/in/tomblomfield/"&gt;Tom Blomfield&lt;/a&gt; and &lt;a href="https://daringfireball.net/linked/2026/11/27/nvidia-shanghai-alice-huang"&gt;Nvidia and Shanghai&lt;/a&gt;. They also coordinated moving an announcement out of off-topic and created a &lt;a href="https://discord.gg/qsfZZxYZ?event=1576236726131761362"&gt;Discord event&lt;/a&gt; so members could get reminders.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;Four messages from two participants covered missing features for using Ente as a Flickr replacement, questions about what “Device limits” means for shared albums, and an idea for a more appealing, open-source photo app.&lt;/p&gt;
-
-&lt;h3&gt;#introduce-yourself&lt;/h3&gt;
-&lt;p&gt;Three participants introduced themselves, including new users praising Ente Auth’s design while calling for more attention to Ente Photos; the channel also included a brief wave.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
