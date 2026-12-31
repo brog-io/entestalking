@@ -4,7 +4,31 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Wed, 30 Dec 2026 13:47:28 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 13:59:25 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Dec 31, 2026 - 29 shipped, 4 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2026-12-31</guid>
+      <pubDate>Thu, 31 Dec 2026 13:59:25 +0000</pubDate>
+      <description>&lt;p&gt;A busy day across Ente brought encrypted Space notifications and richer mobile reactions, alongside several Photos reliability and performance improvements. The web, desktop, CLI and server also received focused usability and efficiency updates.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Space:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15847"&gt;iOS and Android now support encrypted comment and chat reactions&lt;/a&gt;, including multi-emoji reactions, custom emoji pickers and swipe-down post dismissal.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Space notifications:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15851"&gt;server-side encrypted push support&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/15869"&gt;native Android and iOS delivery&lt;/a&gt; add notification routing, toggles and offline friend avatars. Shared push decryption is now used by Photos and Space through &lt;a href="https://github.com/ente/ente/pull/15887"&gt;common Rust code&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15879"&gt;Map pins are rounded and video durations are shown&lt;/a&gt; in maps and photo details. The Photos Lab also gains a &lt;a href="https://github.com/ente/ente/pull/15826"&gt;persistent local gallery index and native media sync&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos web and desktop:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15857"&gt;trusted-contact invitations now show the 24-word verification ID&lt;/a&gt; before confirmation. Desktop exports &lt;a href="https://github.com/ente/ente/pull/15885"&gt;continue after video decryption failures&lt;/a&gt;, skipping and logging affected files for retry.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos CLI:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15868"&gt;album invitations can be listed, approved and rejected&lt;/a&gt;. The older Go CLI is now &lt;a href="https://github.com/ente/ente/pull/15886"&gt;marked deprecated in favor of the Rust CLI&lt;/a&gt;.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Auth:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15856"&gt;the signed-in email appears in the web and extension More menu&lt;/a&gt;, helping users verify the active account.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Reliability:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15862"&gt;background workers now shut down cleanly&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15872"&gt;their database connections are closed&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/15873"&gt;unused ML models unload after 150 seconds&lt;/a&gt;. Server participant lookups are now batched in &lt;a href="https://github.com/ente/ente/pull/15772"&gt;public albums&lt;/a&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos performance:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15876"&gt;read image dimensions from headers&lt;/a&gt; instead of decoding entire photos, while &lt;a href="https://github.com/ente/ente/pull/15875"&gt;large backup queues&lt;/a&gt; and &lt;a href="https://github.com/ente/ente/pull/15874"&gt;unselecting unavailable photos&lt;/a&gt; are being fixed to avoid freezes.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15870"&gt;backup milestones will be celebrated in the home header&lt;/a&gt; with localized progress messaging and optional confetti and haptics.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Dec 30, 2026 - 22 shipped, 8 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -725,29 +749,6 @@
 &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15062"&gt;Email-code sending is being rate-limited to a 25-second cooldown and three codes per day.&lt;/a&gt;&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15066"&gt;The Rust CLI is gaining the next piece of a read-only ML data replica&lt;/a&gt;, while &lt;a href="https://github.com/ente/ente/pull/15054"&gt;a photobook checkout and fulfillment worker&lt;/a&gt; is also underway.&lt;/li&gt;
 &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15072"&gt;Server-side protections are being added to prevent collecting-link uploads from triggering object rollbacks.&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Nov 29, 2026 - 7 shipped, 4 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 15:14:08 +0000</pubDate>
-      <description>&lt;p&gt;Today’s changes improve Ente Photos performance and usability across mobile and backend systems, while advancing Locker and Wear OS support. Ente Auth also has several new custom issuer icons in progress.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15017"&gt;HEIC decoding is capped at 4096 px on phones with under 5 GB of RAM&lt;/a&gt;, reducing peak memory use and helping prevent viewing failures on lower-memory devices.&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15037"&gt;Selecting OCR text with a long press now hides the photo viewer bars&lt;/a&gt;, making it easier to select text near the edges of screenshots. The bars return when the photo is tapped.&lt;/li&gt;
-  &lt;li&gt;&lt;a href="https://github.com/ente/ente/pull/15033"&gt;Watch tag filters are cleared when watch data is erased or retired&lt;/a&gt;, preventing stale filters from persisting after the associated tag disappears.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Auth and Wear OS:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15032"&gt;independent Android builds now support Wear OS&lt;/a&gt;, including separately packaged watch APKs for non-Google-Play distributions.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Server and infrastructure:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15040"&gt;S3 and replication HTTP connection pooling was tuned&lt;/a&gt; to reuse more connections during concurrent replication, reducing repeated TCP/TLS setup. The server also now &lt;a href="https://github.com/ente/ente/pull/15026"&gt;counts stale collection metadata versions&lt;/a&gt; to measure the impact of enforcing version checks later.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Locker groundwork:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15030"&gt;Rust read-model support for collections, files, and trash&lt;/a&gt; is now in place for upcoming Flutter download and decryption flows; this does not change user behavior yet.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Photos:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15036"&gt;a database lookup optimization&lt;/a&gt; avoids scanning entire collections when syncing recently uploaded files, with the goal of substantially speeding up post-backup syncs in large albums.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Auth:&lt;/strong&gt; new custom icons are proposed for &lt;a href="https://github.com/ente/ente/pull/15038"&gt;Barberia&lt;/a&gt;, &lt;a href="https://github.com/ente/ente/pull/15035"&gt;Defence Housing Australia&lt;/a&gt;, and &lt;a href="https://github.com/ente/ente/pull/15034"&gt;TheraLume&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
