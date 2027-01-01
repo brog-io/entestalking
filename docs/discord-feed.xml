@@ -4,7 +4,29 @@
     <title>Ente Community Discord digest</title>
     <link>https://discord.com/channels/948937918347608085</link>
     <description>AI-generated daily recap of activity in the Ente Community Discord server</description>
-    <lastBuildDate>Thu, 31 Dec 2026 14:49:52 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 15:16:16 +0000</lastBuildDate>
+    <item>
+      <title>Ente Community Discord Jan 01, 2027 - 21 messages in 5 channels</title>
+      <link>https://discord.com/channels/948937918347608085</link>
+      <guid isPermaLink="false">discord-digest-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 15:16:16 +0000</pubDate>
+      <description>&lt;p&gt;Activity was light, with 21 messages across five channels. Discussions focused mainly on app architecture, authentication imports, and the unreleased Space product, alongside New Year greetings.&lt;/p&gt;
+
+&lt;h3&gt;#photos&lt;/h3&gt;
+&lt;p&gt;With 9 messages from 8 participants, the channel discussed what makes an app native and the trade-offs of separate iOS and Android implementations. Members also asked about accessing device media that is not synced to Ente Photos, and shared New Year wishes.&lt;/p&gt;
+
+&lt;h3&gt;#auth&lt;/h3&gt;
+&lt;p&gt;Five messages from 4 participants covered importing 2FA/TOTP secrets from password managers such as Proton Pass into authenticator apps. The discussion included a &lt;a href="https://bitwarden.com/help/import-data/"&gt;Bitwarden import-data link&lt;/a&gt; and clarification that the question concerned TOTP secrets rather than passwords.&lt;/p&gt;
+
+&lt;h3&gt;#off-topic&lt;/h3&gt;
+&lt;p&gt;Four participants exchanged brief New Year greetings and wishes for a peaceful, better year.&lt;/p&gt;
+
+&lt;h3&gt;#space&lt;/h3&gt;
+&lt;p&gt;Two messages clarified that Ente Space has not been publicly released and therefore is not yet listed on the website; members have been using its PWA.&lt;/p&gt;
+
+&lt;h3&gt;#clicks&lt;/h3&gt;
+&lt;p&gt;One participant shared six attachments.&lt;/p&gt;</description>
+    </item>
     <item>
       <title>Ente Community Discord Dec 31, 2026 - 31 messages in 5 channels</title>
       <link>https://discord.com/channels/948937918347608085</link>
@@ -579,22 +601,6 @@
 
 &lt;h3&gt;#ensu&lt;/h3&gt;
 &lt;p&gt;Three messages from two participants discussed improving Ensu’s response formatting and the difficulty of adding graph support.&lt;/p&gt;</description>
-    </item>
-    <item>
-      <title>Ente Community Discord Nov 30, 2026 - 127 messages in 3 channels</title>
-      <link>https://discord.com/channels/948937918347608085</link>
-      <guid isPermaLink="false">discord-digest-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 19:38:46 +0000</pubDate>
-      <description>&lt;p&gt;The server saw solid activity, led by discussion around the Ente Photos desktop v2 redesign. Members also debated international politics in &lt;strong&gt;#off-topic&lt;/strong&gt; and exchanged questions about Ente Auth and related tools.&lt;/p&gt;
-
-&lt;h3&gt;#photos&lt;/h3&gt;
-&lt;p&gt;With 84 messages from 17 participants, members gave detailed feedback on the desktop v2 UI, including scrollbar behavior, hover states, storage indicators, branding, missing lookback views, and multi-selection. The team acknowledged issues, said fixes are planned for upcoming nightly builds, and noted that v2 is still being improved. Members also discussed Flatpak availability and shared a &lt;a href="https://huggingface.co/mistralai/Mistral-Multimodal-Embed-1B"&gt;multimodal embedding model&lt;/a&gt; that could help with videos or duplicate detection.&lt;/p&gt;
-
-&lt;h3&gt;#off-topic&lt;/h3&gt;
-&lt;p&gt;Forty-two messages from nine participants covered a politically charged discussion about alliances, the US, and international interests, with one member asking to keep politics out of the channel. The channel also included questions about storing and retrieving security tools with Ente Auth, including discussion of the &lt;a href="https://github.com/aheimowitz/ente-auth-extension"&gt;Ente Auth browser extension&lt;/a&gt;.&lt;/p&gt;
-
-&lt;h3&gt;#announcements&lt;/h3&gt;
-&lt;p&gt;An announcement introduced Ente Photos desktop v2, highlighting a completely redesigned look and navigation. The release was also mentioned in &lt;strong&gt;#off-topic&lt;/strong&gt;.&lt;/p&gt;</description>
     </item>
   </channel>
 </rss>
