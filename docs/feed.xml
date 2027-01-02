@@ -4,7 +4,31 @@
     <title>Ente development digest</title>
     <link>https://github.com/ente/ente</link>
     <description>AI-generated daily digest of PRs opened and merged in the Ente monorepo</description>
-    <lastBuildDate>Fri, 01 Jan 2027 14:39:00 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 13:11:28 +0000</lastBuildDate>
+    <item>
+      <title>Ente digest Jan 02, 2027 - 3 shipped, 6 in progress</title>
+      <link>https://github.com/ente/ente/pulls</link>
+      <guid isPermaLink="false">ente-digest-2027-01-02</guid>
+      <pubDate>Sat, 02 Jan 2027 13:11:28 +0000</pubDate>
+      <description>&lt;p&gt;Today’s shipped work improves photo downloads, metadata accuracy, and a mobile settings link. In progress, the main focus is stronger Photos Lab galleries and more reliable synchronization across devices.&lt;/p&gt;
+
+&lt;h3&gt;Shipped&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos and CLI:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15902"&gt;Thumbnail downloads&lt;/a&gt; are now supported through &lt;code&gt;ente photos file download --thumbnail&lt;/code&gt;, including decryption of photo and video thumbnails.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos metadata:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15899"&gt;Incorrect dimensions and capture dates&lt;/a&gt; are fixed for RAW files and other formats. Photos now prefer their actual capture time and handle more JPEG, HEIC, GIF, crop, and orientation metadata correctly.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Mobile:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15897"&gt;The Ente Photos link in mobile settings&lt;/a&gt; now points to the correct destination.&lt;/li&gt;
+&lt;/ul&gt;
+
+&lt;h3&gt;In progress&lt;/h3&gt;
+&lt;ul&gt;
+  &lt;li&gt;&lt;strong&gt;Photos Lab:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15898"&gt;Native galleries for iOS and Android&lt;/a&gt; add zoomable grids, collections, and a viewer using native layouts and gestures.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos Lab and CLI:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15904"&gt;Remote catalog syncing per login&lt;/a&gt; would keep collections, album memberships, and trash synchronized in a separate catalog for each Photos Lab login.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos metadata:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15903"&gt;Subsecond capture times and panorama crop metadata&lt;/a&gt; are being preserved.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Mobile Photos:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15900"&gt;Trashed photos reappearing after being viewed in Trash&lt;/a&gt; is being fixed so local metadata checks do not restore trashed items to the gallery.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Photos sync:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15896"&gt;Monotonic sync cursors and trash cleanup&lt;/a&gt; aim to prevent stale photos from remaining visible after deletions or out-of-order sync responses.&lt;/li&gt;
+  &lt;li&gt;&lt;strong&gt;Server sync:&lt;/strong&gt; &lt;a href="https://github.com/ente/ente/pull/15895"&gt;Monotonic collection update times&lt;/a&gt; would make concurrent file edits and deletions less likely to be missed by other devices.&lt;/li&gt;
+&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>Ente digest Jan 01, 2027 - 4 shipped, 4 in progress</title>
       <link>https://github.com/ente/ente/pulls</link>
@@ -706,31 +730,6 @@
   &lt;li&gt;&lt;strong&gt;Photos UX:&lt;/strong&gt; A floating Upload pill, improved album-grid swipe handling, and Escape-key support for Duplicates and Large files are proposed. &lt;a href="https://github.com/ente/ente/pull/15154"&gt;Upload pill&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15148"&gt;Album gestures&lt;/a&gt; · &lt;a href="https://github.com/ente/ente/pull/15131"&gt;Escape-key support&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Desktop:&lt;/strong&gt; New Playwright end-to-end coverage is being added for ignoring people. &lt;a href="https://github.com/ente/ente/pull/15155"&gt;People tests&lt;/a&gt;&lt;/li&gt;
   &lt;li&gt;&lt;strong&gt;Sharing:&lt;/strong&gt; Rust image sharing is being consolidated around a shared EXIF-orientation fallback helper. &lt;a href="https://github.com/ente/ente/pull/15153"&gt;EXIF fallback&lt;/a&gt;&lt;/li&gt;
-&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>Ente digest Dec 02, 2026 - 28 shipped, 10 in progress</title>
-      <link>https://github.com/ente/ente/pulls</link>
-      <guid isPermaLink="false">ente-digest-2026-12-02</guid>
-      <pubDate>Wed, 02 Dec 2026 01:30:00 +0000</pubDate>
-      <description>&lt;p&gt;Today’s shipped work focuses on smoother Photos experiences, safer public-album uploads, and more reliable Auth syncing. Several performance and cleanup changes also improve large-library processing behind the scenes, while Picture-in-Picture and CLI Discover are now in progress.&lt;/p&gt;
-
-&lt;h3&gt;Shipped&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; People can now be selected in bulk and ignored together, with range selection and keyboard-friendly controls in &lt;a href="https://github.com/ente/ente/pull/15110"&gt;#15110&lt;/a&gt;. Right-click menus are also available for people in &lt;a href="https://github.com/ente/ente/pull/15094"&gt;#15094&lt;/a&gt;, and named people can be ignored without deleting their names or faces in &lt;a href="https://github.com/ente/ente/pull/15100"&gt;#15100&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos web:&lt;/strong&gt; The gallery navigation has been refreshed, with a clickable Ente logo, updated album navigation, sticky date headings, and easier access to Upload and scroll-to-top in &lt;a href="https://github.com/ente/ente/pull/15106"&gt;#15106&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Public albums:&lt;/strong&gt; Owners can require approval before guest uploads become visible, then review pending uploads from Photos. The mobile review flow shipped in &lt;a href="https://github.com/ente/ente/pull/14988"&gt;#14988&lt;/a&gt;, with server-side moderation support in &lt;a href="https://github.com/ente/ente/pull/14987"&gt;#14987&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Ente Auth:&lt;/strong&gt; Mobile sync now runs through the shared Rust implementation, avoiding delayed or duplicated codes around page boundaries in &lt;a href="https://github.com/ente/ente/pull/15098"&gt;#15098&lt;/a&gt;. Watch lists also received layout improvements, and Wear OS shows saved codes before phone sync completes in &lt;a href="https://github.com/ente/ente/pull/15096"&gt;#15096&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos mobile:&lt;/strong&gt; Background ML processing now cleans up missing local files correctly, avoiding repeated retries in &lt;a href="https://github.com/ente/ente/pull/15090"&gt;#15090&lt;/a&gt;. App Lock is preserved when restarting Local Gallery in &lt;a href="https://github.com/ente/ente/pull/15089"&gt;#15089&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Performance:&lt;/strong&gt; Restart-marker JPEGs can now decode in parallel bands, reducing measured decode time by roughly 55–59% for the tested device in &lt;a href="https://github.com/ente/ente/pull/15115"&gt;#15115&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;Infrastructure also shipped photobook ordering support in &lt;a href="https://github.com/ente/ente/pull/15054"&gt;#15054&lt;/a&gt; and protection against unwanted object rollbacks for collecting links in &lt;a href="https://github.com/ente/ente/pull/15072"&gt;#15072&lt;/a&gt;. Remaining merged work was primarily internal cleanup, documentation, diagnostics, and icon updates.&lt;/li&gt;
-&lt;/ul&gt;
-
-&lt;h3&gt;In progress&lt;/h3&gt;
-&lt;ul&gt;
-  &lt;li&gt;&lt;strong&gt;iOS Photos:&lt;/strong&gt; Picture-in-Picture video playback, including continued playback after leaving the viewer or backgrounding the app, is proposed in &lt;a href="https://github.com/ente/ente/pull/15116"&gt;#15116&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;&lt;strong&gt;Photos CLI:&lt;/strong&gt; Discover categories and filters are being added, backed by locally downloaded ML results, in &lt;a href="https://github.com/ente/ente/pull/15101"&gt;#15101&lt;/a&gt;.&lt;/li&gt;
-  &lt;li&gt;More reliability and usability fixes are underway: clearer Auth code-entry errors in &lt;a href="https://github.com/ente/ente/pull/15107"&gt;#15107&lt;/a&gt;, faster shared-album social sync in &lt;a href="https://github.com/ente/ente/pull/15087"&gt;#15087&lt;/a&gt;, and safer encryption/decryption cleanup in &lt;a href="https://github.com/ente/ente/pull/15104"&gt;#15104&lt;/a&gt;.&lt;/li&gt;
 &lt;/ul&gt;</description>
     </item>
   </channel>
